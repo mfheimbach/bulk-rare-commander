@@ -258,6 +258,12 @@
   }
 
   // ---------- generic slug-link scanner (Moxfield, TappedOut) ----------
+  // Ban slugs are EDHREC-style (apostrophes dropped: dragons-rage-channeler); Moxfield turns them into
+  // hyphens (dragon-s-rage-channeler). Compare with hyphens removed. Checked against all Scryfall names:
+  // no banned card missed, no legal card hit.
+  const squash = s => s.replace(/-/g, '');
+  const BANNED_SQUASHED = new Set([...BANNED_SLUGS].map(squash));
+  const isBannedSlug = s => BANNED_SLUGS.has(s) || BANNED_SQUASHED.has(squash(s));
   // re: pathname regex whose group 1 is the card slug; container: element to mark for a link
   function scanSlugLinks(selector, re, container, isDeck) {
     const seen = new Set();
@@ -265,13 +271,13 @@
       let path;
       try { path = new URL(a.href, location.origin).pathname; } catch (e) { return; }
       const m = path.match(re);
-      if (!m || !BANNED_SLUGS.has(m[1])) return;
+      if (!m || !isBannedSlug(m[1])) return;
       if (path === location.pathname) return;
       const el = container(a);
       if (el) { mark(el); if (isDeck) seen.add(m[1]); }
     });
     const pm = location.pathname.match(re);
-    if (pm && BANNED_SLUGS.has(pm[1])) banner('Banned in house format (top 10% EDHREC rank)');
+    if (pm && isBannedSlug(pm[1])) banner('Banned in house format (top 10% EDHREC rank)');
     if (isDeck) {
       const n = seen.size;
       if (n !== bannedCount) { bannedCount = n; applyMode(); }
