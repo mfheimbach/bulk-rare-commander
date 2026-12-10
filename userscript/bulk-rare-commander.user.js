@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Bulk Rare Commander – legality marker
 // @namespace    mfheimbach.bulk-rare-commander
-// @version      2026.12.10
+// @version      2026.12.10.1
 // @description  Greys out or hides cards banned in the house format (top 10% EDHREC rank, frozen).
 // @match        https://scryfall.com/*
 // @match        https://edhrec.com/*
@@ -265,8 +265,12 @@
   const BANNED_SQUASHED = new Set([...BANNED_SLUGS].map(squash));
   const isBannedSlug = s => BANNED_SLUGS.has(s) || BANNED_SQUASHED.has(squash(s));
   // re: pathname regex whose group 1 is the card slug; container: element to mark for a link
-  function scanSlugLinks(selector, re, container, isDeck) {
+  // countSel: on deck pages only links inside these elements count toward "N in deck"
+  // (Moxfield deck pages also link cards in Change History and other sections).
+  // Falls back to counting every link if the page has no such element (other view modes).
+  function scanSlugLinks(selector, re, container, isDeck, countSel) {
     const seen = new Set();
+    const rowsOnly = !!(countSel && document.querySelector(countSel));
     document.querySelectorAll(selector).forEach(a => {
       let path;
       try { path = new URL(a.href, location.origin).pathname; } catch (e) { return; }
@@ -274,7 +278,7 @@
       if (!m || !isBannedSlug(m[1])) return;
       if (path === location.pathname) return;
       const el = container(a);
-      if (el) { mark(el); if (isDeck) seen.add(m[1]); }
+      if (el) { mark(el); if (isDeck && (!rowsOnly || a.closest(countSel))) seen.add(m[1]); }
     });
     const pm = location.pathname.match(re);
     if (pm && isBannedSlug(pm[1])) banner('Banned in house format (top 10% EDHREC rank)');
@@ -288,7 +292,8 @@
   function scanMoxfield() {
     const isDeck = /^\/decks\//.test(location.pathname);
     scanSlugLinks('a[href*="/cards/"]', /^\/cards\/[A-Za-z0-9_]+-([a-z0-9-]+)\/?$/,
-      a => a.closest('[data-testid="deck-view-table-row"], [data-row-key], li, tr') || a, isDeck);
+      a => a.closest('[data-testid="deck-view-table-row"], [data-row-key], li, tr') || a, isDeck,
+      '[data-testid="deck-view-table-row"], [data-row-key]');
   }
 
   // TappedOut: /mtg-card/<slug>/
