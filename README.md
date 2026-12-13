@@ -2,12 +2,17 @@
 
 An anti-meta Commander variant: normal Commander rules, minus the most-played cards.
 
-## Rules (draft)
+## Rules
 
-- **Ban list:** the top 10% of Commander-legal cards by Scryfall's EDHREC rank, frozen at each snapshot (every 6 months).
-- **Current snapshot:** 2026-11-15 — 3,264 cards banned (EDHREC rank ≤ 3,275).
-- Anything not on the list is legal, including new releases.
-- New cards: mid-season additions by inclusion rate are being worked out (see `tracker/`).
+- **Ban list:** the top 10% of Commander-legal cards by Scryfall's EDHREC rank, rebuilt at each rotation.
+- **Rotations:** 1 January and 1 July; the current list is from 2026-11-15, the next rotation is **2027-07-01**. Every rotation records which cards came in and went out (`CHANGELOG.md`, `data/rotations/`).
+- **New cards** are decided once, 3 weeks after release, and the decision holds until the next rotation:
+  - ratio = median inclusion in week 3 ÷ median inclusion in week 1 (EDHREC);
+  - ratio ≥ 1.2 (still climbing): projected decks at 6 months = decks at day 21 × 182/21;
+  - otherwise: decks at day 21 + current weekly rate continued to 6 months;
+  - banned if the projection reaches the deck count at the exact 10% mark on decision day (median of the cards ranked around the cutoff; logged in `data/threshold.csv`).
+- Cards released before tracking covered their first week get a provisional catch-up decision (current weekly rate, decaying with a 60-day time constant), re-evaluated in May 2027.
+- All decisions, banned or not: `data/decisions.csv`. Parameters: `add_rule` in `data/banlist.json`.
 
 ## Userscript
 

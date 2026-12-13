@@ -6637,5 +6637,244 @@
 "zuran-orb",
 "zurgo-stormrender"
 ],
-"added": []
+"added": [
+{
+"slug": "gleaming-splendor",
+"oracle_id": "",
+"name": "Gleaming Splendor",
+"set": "hob",
+"date": "2026-12-13",
+"method": "catch-up",
+"projected_182d": 159111,
+"provisional": true
+},
+{
+"slug": "the-queen-of-dale",
+"oracle_id": "",
+"name": "The Queen of Dale",
+"set": "hob",
+"date": "2026-12-13",
+"method": "catch-up",
+"projected_182d": 94224,
+"provisional": true
+},
+{
+"slug": "wizards-staff",
+"oracle_id": "",
+"name": "Wizard's Staff",
+"set": "hob",
+"date": "2026-12-13",
+"method": "catch-up",
+"projected_182d": 95360,
+"provisional": true
+},
+{
+"slug": "smaug-the-magnificent",
+"oracle_id": "",
+"name": "Smaug the Magnificent",
+"set": "hob",
+"date": "2026-12-13",
+"method": "catch-up",
+"projected_182d": 72291,
+"provisional": true
+},
+{
+"slug": "belladonna-took",
+"oracle_id": "",
+"name": "Belladonna Took",
+"set": "hob",
+"date": "2026-12-13",
+"method": "catch-up",
+"projected_182d": 72281,
+"provisional": true
+},
+{
+"slug": "radagast-of-rhosgobel",
+"oracle_id": "",
+"name": "Radagast of Rhosgobel",
+"set": "hob",
+"date": "2026-12-13",
+"method": "catch-up",
+"projected_182d": 58684,
+"provisional": true
+},
+{
+"slug": "bilbos-gambit",
+"oracle_id": "",
+"name": "Bilbo's Gambit",
+"set": "hob",
+"date": "2026-12-13",
+"method": "catch-up",
+"projected_182d": 60392,
+"provisional": true
+},
+{
+"slug": "orcrist-goblin-cleaver",
+"oracle_id": "",
+"name": "Orcrist, Goblin-cleaver",
+"set": "hob",
+"date": "2026-12-13",
+"method": "catch-up",
+"projected_182d": 55746,
+"provisional": true
+},
+{
+"slug": "geist-of-saint-thalia",
+"oracle_id": "",
+"name": "Geist of Saint Thalia",
+"set": "fra",
+"date": "2026-12-13",
+"method": "catch-up",
+"projected_182d": 114957,
+"provisional": true
+},
+{
+"slug": "avacyn-angel-of-horror",
+"oracle_id": "",
+"name": "Avacyn, Angel of Horror",
+"set": "fra",
+"date": "2026-12-13",
+"method": "catch-up",
+"projected_182d": 81024,
+"provisional": true
+},
+{
+"slug": "the-theorist-jace-beleren",
+"oracle_id": "",
+"name": "The Theorist, Jace Beleren",
+"set": "fra",
+"date": "2026-12-13",
+"method": "catch-up",
+"projected_182d": 79996,
+"provisional": true
+},
+{
+"slug": "samut-hazorets-champion",
+"oracle_id": "",
+"name": "Samut, Hazoret's Champion",
+"set": "fra",
+"date": "2026-12-13",
+"method": "catch-up",
+"projected_182d": 77361,
+"provisional": true
+},
+{
+"slug": "liliana-the-faultless",
+"oracle_id": "",
+"name": "Liliana the Faultless",
+"set": "fra",
+"date": "2026-12-13",
+"method": "catch-up",
+"projected_182d": 55176,
+"provisional": true
+},
+{
+"slug": "darksteel-angel",
+"oracle_id": "",
+"name": "Darksteel Angel",
+"set": "fra",
+"date": "2026-12-13",
+"method": "catch-up",
+"projected_182d": 54402,
+"provisional": true
+},
+{
+"slug": "turbulent-shore",
+"oracle_id": "",
+"name": "Turbulent Shore",
+"set": "fra",
+"date": "2026-12-13",
+"method": "catch-up",
+"projected_182d": 59936,
+"provisional": true
+},
+{
+"slug": "turbulent-wetlands",
+"oracle_id": "",
+"name": "Turbulent Wetlands",
+"set": "fra",
+"date": "2026-12-13",
+"method": "catch-up",
+"projected_182d": 60574,
+"provisional": true
+},
+{
+"slug": "hall-of-echoes",
+"oracle_id": "",
+"name": "Hall of Echoes",
+"set": "fra",
+"date": "2026-12-13",
+"method": "catch-up",
+"projected_182d": 58429,
+"provisional": true
+},
+{
+"slug": "pia-aether-ascetic",
+"oracle_id": "",
+"name": "Pia, Aether Ascetic",
+"set": "fra",
+"date": "2026-12-13",
+"method": "catch-up",
+"projected_182d": 58733,
+"provisional": true
+},
+{
+"slug": "deep-space-9",
+"oracle_id": "",
+"name": "Deep Space 9",
+"set": "trk",
+"date": "2026-12-13",
+"method": "standard-flat",
+"projected_182d": 66577,
+"provisional": false
+},
+{
+"slug": "the-unicomplex",
+"oracle_id": "",
+"name": "The Unicomplex",
+"set": "trk",
+"date": "2026-12-13",
+"method": "standard-climbing",
+"projected_182d": 69125,
+"provisional": false
+},
+{
+"slug": "mr-spock-science-officer",
+"oracle_id": "",
+"name": "Mr. Spock, Science Officer",
+"set": "trk",
+"date": "2026-12-13",
+"method": "standard-climbing",
+"projected_182d": 53907,
+"provisional": false
+},
+{
+"slug": "federation-outpost",
+"oracle_id": "",
+"name": "Federation Outpost",
+"set": "trk",
+"date": "2026-12-13",
+"method": "standard-climbing",
+"projected_182d": 54669,
+"provisional": false
+},
+{
+"slug": "the-mind-stone",
+"oracle_id": "",
+"name": "The Mind Stone",
+"set": "msh",
+"date": "2026-12-13",
+"method": "catch-up",
+"projected_182d": 69238,
+"provisional": true
+}
+],
+"next_rotation": "2027-07-01",
+"add_rule": {
+"applies_from": "2026-06-01",
+"decide_day": 21,
+"ratio_cut": 1.2,
+"catchup_decay_days": 60,
+"note": "new cards: decided once at 3 weeks after release (scripts/decide_new_cards.py); banned if projected decks at 6 months >= deck count at the exact 10% mark on decision day (data/threshold.csv); catch-up decisions (no week-1 data) use a damped rate and are provisional, re-evaluated in May 2027"
+}
 }

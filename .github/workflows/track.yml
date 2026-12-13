@@ -26,11 +26,17 @@ jobs:
         env:
           CHECK_ONLY: ${{ inputs.check_only && '1' || '0' }}
         run: python tracker/fetch_daily.py
+      - name: Decide new cards (3 weeks after release)
+        if: ${{ !inputs.check_only }}
+        run: |
+          python scripts/decide_new_cards.py
+          if [ "$(cat .ban_changed)" = "1" ]; then python scripts/build_userscript.py; fi
+          rm -f .ban_changed
       - name: Commit data
         if: ${{ !inputs.check_only }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add tracker/daily.csv tracker/tracked_cards.csv
+          git add tracker/daily.csv tracker/tracked_cards.csv data CHANGELOG.md userscript
           git diff --cached --quiet || git commit -m "tracker: daily snapshot $(date -u +%F)"
           git push
