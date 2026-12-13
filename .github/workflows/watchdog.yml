@@ -8,6 +8,11 @@ on:
     - cron: "41 13 * * *"   # 13:41 UTC: still none -> restart again
     - cron: "41 16 * * *"   # 16:41 UTC: still none -> alert
   workflow_dispatch:
+    inputs:
+      test_alert:
+        description: "Send a test alert issue (from the Actions bot) instead of checking"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -21,7 +26,11 @@ jobs:
       GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
+      - name: Test alert
+        if: ${{ inputs.test_alert }}
+        run: python scripts/alert.py fail "TEST ALERT (please ignore): checking that pipeline alerts reach you. Close this issue by hand."
       - name: Check today's run
+        if: ${{ !inputs.test_alert }}
         run: |
           today=$(date -u +%F)
           status=$(python3 -c "import json;h=json.load(open('tracker/health.json'));print(h['date'], h['status'])" 2>/dev/null || echo "none none")
