@@ -1,0 +1,239 @@
+{
+"updated": "2026-12-13",
+"cards": [
+{
+"oracle_id": "24e3d781-88a2-485f-b86a-3078594ba331",
+"slug": "baron-vladimir-harkonnen",
+"name": "Baron Vladimir Harkonnen",
+"set": "sld",
+"release": "2026-11-30",
+"status": "new",
+"decision": "2026-12-21"
+},
+{
+"oracle_id": "029f91b8-f5da-4ebb-835d-b6e42cffceaa",
+"slug": "chani-blade-of-sietch-tabr",
+"name": "Chani, Blade of Sietch Tabr",
+"set": "sld",
+"release": "2026-11-30",
+"status": "new",
+"decision": "2026-12-21"
+},
+{
+"oracle_id": "6d920b96-eb3e-447a-b6c1-34c3d9cb1403",
+"slug": "mohiam-imperial-truthsayer",
+"name": "Mohiam, Imperial Truthsayer",
+"set": "sld",
+"release": "2026-11-30",
+"status": "new",
+"decision": "2026-12-21"
+},
+{
+"oracle_id": "61a6317a-6abb-4899-a7e4-36035042f8e4",
+"slug": "muaddib-prophet-foretold",
+"name": "Muad'Dib, Prophet Foretold",
+"set": "sld",
+"release": "2026-11-30",
+"status": "new",
+"decision": "2026-12-21"
+},
+{
+"oracle_id": "9726cf0e-5fd2-4699-8192-2fafa2b36963",
+"slug": "padishah-emperor-shaddam-iv",
+"name": "Padishah Emperor Shaddam IV",
+"set": "sld",
+"release": "2026-11-30",
+"status": "new",
+"decision": "2026-12-21"
+},
+{
+"oracle_id": "c23ecf92-eda4-43b3-a5e7-7235b936b02b",
+"slug": "paul-atreides-ducal-heir",
+"name": "Paul Atreides, Ducal Heir",
+"set": "sld",
+"release": "2026-11-30",
+"status": "new",
+"decision": "2026-12-21"
+},
+{
+"oracle_id": "85f20d9d-588a-4b18-8cc3-3796150630ba",
+"slug": "princess-irulan-corrino",
+"name": "Princess Irulan Corrino",
+"set": "sld",
+"release": "2026-11-30",
+"status": "new",
+"decision": "2026-12-21"
+},
+{
+"oracle_id": "eb947d87-fa06-438c-93d2-7d681468b2f1",
+"slug": "reverend-mother-jessica",
+"name": "Reverend Mother Jessica",
+"set": "sld",
+"release": "2026-11-30",
+"status": "new",
+"decision": "2026-12-21"
+},
+{
+"oracle_id": "155ee70b-898c-472f-a5e7-71f14da94894",
+"slug": "shai-hulud",
+"name": "Shai-Hulud",
+"set": "sld",
+"release": "2026-11-30",
+"status": "new",
+"decision": "2026-12-21"
+},
+{
+"oracle_id": "3424cd7f-4fe8-4ab5-8e24-fb2eb2478d1b",
+"slug": "abyssal-lotus",
+"name": "Abyssal Lotus",
+"set": "nau",
+"release": "2027-02-05",
+"status": "spoiled",
+"decision": "2027-02-26"
+},
+{
+"oracle_id": "eebefab5-1a8f-40d1-989f-0267a101d39d",
+"slug": "calmwater-mentor",
+"name": "Calmwater Mentor",
+"set": "nau",
+"release": "2027-02-05",
+"status": "spoiled",
+"decision": "2027-02-26"
+},
+{
+"oracle_id": "2b77b14d-7c85-4eb5-87b4-542a88957242",
+"slug": "goramou-the-coral-taken",
+"name": "Goramou the Coral-Taken",
+"set": "nau",
+"release": "2027-02-05",
+"status": "spoiled",
+"decision": "2027-02-26"
+},
+{
+"oracle_id": "27833a39-7a80-4cb4-9c57-88c4b323709a",
+"slug": "ring-of-unity",
+"name": "Ring of Unity",
+"set": "nau",
+"release": "2027-02-05",
+"status": "spoiled",
+"decision": "2027-02-26"
+},
+{
+"oracle_id": "763382f5-146b-45aa-a306-03406dd6abd6",
+"slug": "salinae-the-ocean-mother",
+"name": "Salinae, the Ocean Mother",
+"set": "nau",
+"release": "2027-02-05",
+"status": "spoiled",
+"decision": "2027-02-26"
+},
+{
+"oracle_id": "e6a4df4b-9670-4b20-b7df-120ded6206e3",
+"slug": "shimmering-citadel",
+"name": "Shimmering Citadel",
+"set": "nau",
+"release": "2027-02-05",
+"status": "spoiled",
+"decision": "2027-02-26"
+},
+{
+"oracle_id": "2ffc69c3-04bf-4f28-8739-fffd13350300",
+"slug": "tecton-malignant-ruin",
+"name": "Tecton, Malignant Ruin",
+"set": "nau",
+"release": "2027-02-05",
+"status": "spoiled",
+"decision": "2027-02-26"
+},
+{
+"oracle_id": "71112e61-a9af-47a9-9798-5bace5b2886c",
+"slug": "the-noble-serpent",
+"name": "The Noble Serpent",
+"set": "nac",
+"release": "2027-02-05",
+"status": "spoiled",
+"decision": "2027-02-26"
+},
+{
+"oracle_id": "b08dc5e4-04fc-48ae-a5f8-7d6cbad00a74",
+"slug": "xeketh-revenist-faithful",
+"name": "Xeketh, Revenist Faithful",
+"set": "nac",
+"release": "2027-02-05",
+"status": "spoiled",
+"decision": "2027-02-26"
+},
+{
+"oracle_id": "759e7e44-a082-419f-abd3-aabc45c47334",
+"slug": "gargantos-the-endbringer",
+"name": "Gargantos, the Endbringer",
+"set": "mdc",
+"release": "2027-04-09",
+"status": "spoiled",
+"decision": "2027-04-30"
+},
+{
+"oracle_id": "4332a59b-f4b5-45c9-8a59-5baa59b46153",
+"slug": "helas-arcanum",
+"name": "Hela's Arcanum",
+"set": "mdd",
+"release": "2027-04-09",
+"status": "spoiled",
+"decision": "2027-04-30"
+},
+{
+"oracle_id": "203f6f4a-1cf5-4ddc-b60f-676832eeff6b",
+"slug": "hela-mistress-of-darkness",
+"name": "Hela, Mistress of Darkness // Dark Tutor",
+"set": "mdd",
+"release": "2027-04-09",
+"status": "spoiled",
+"decision": "2027-04-30"
+},
+{
+"oracle_id": "72d85d61-6bc3-4028-97c0-d5c34204a1df",
+"slug": "magik-illyana-rasputin",
+"name": "Magik, Illyana Rasputin // Darkchild, Demon Uncaged",
+"set": "mdd",
+"release": "2027-04-09",
+"status": "spoiled",
+"decision": "2027-04-30"
+},
+{
+"oracle_id": "e21a1ad5-bf31-425f-92c2-7818bdb1cef8",
+"slug": "penance-stare",
+"name": "Penance Stare",
+"set": "mdd",
+"release": "2027-04-09",
+"status": "spoiled",
+"decision": "2027-04-30"
+},
+{
+"oracle_id": "cc8c0234-a355-435d-b3de-8a6fc024c628",
+"slug": "rise-from-the-nether",
+"name": "Rise from the Nether",
+"set": "mdd",
+"release": "2027-04-09",
+"status": "spoiled",
+"decision": "2027-04-30"
+},
+{
+"oracle_id": "34916c4b-fc1b-4864-bb3f-968977fd533d",
+"slug": "temple-of-khonshu",
+"name": "Temple of Khonshu",
+"set": "mdd",
+"release": "2027-04-09",
+"status": "spoiled",
+"decision": "2027-04-30"
+},
+{
+"oracle_id": "3981970f-b332-49b7-9698-3296830ac399",
+"slug": "the-darkhold",
+"name": "The Darkhold",
+"set": "mdd",
+"release": "2027-04-09",
+"status": "spoiled",
+"decision": "2027-04-30"
+}
+]
+}

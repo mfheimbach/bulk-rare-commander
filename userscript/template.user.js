@@ -32,10 +32,13 @@
 
   const BANNED_IDS = new Set(__IDS__);
   const BANNED_SLUGS = new Set(__SLUGS__);
+  // pending: spoiled or new cards before their day-21 decision; banned for now. key (oracle id or slug) -> decision date
+  const PENDING = new Map(Object.entries(__PENDING__));
   const H = location.hostname;
   const SITE = H.includes('edhrec') ? 'edhrec' : H.includes('moxfield') ? 'moxfield'
              : H.includes('tappedout') ? 'tappedout' : 'scryfall';
   let bannedCount = null;   // shown in the toggle on deck pages
+  let pendingCount = 0;
 
   // ---------- mode toggle: grey / hide / off ----------
   const MODES = ['grey', 'hide', 'off'];
@@ -57,6 +60,11 @@
     .pc-combo-badge { display: inline-block; margin: 4px 0; padding: 0 6px; border-radius: 4px; background: #555; color: #fff;
                       font: 700 11px/1.6 system-ui, sans-serif; pointer-events: none; }
     html[data-pc-mode="off"] .pc-badge, html[data-pc-mode="off"] .pc-banner { display: none !important; }
+    html[data-pc-mode="grey"] .pc-banned.pc-pending { opacity: .55 !important; filter: sepia(1) saturate(1.6) !important; }
+    html[data-pc-mode="grey"] .pc-banned.pc-pending:hover { opacity: .9 !important; }
+    html[data-pc-mode="grey"] .pc-ccard.pc-pending { filter: sepia(1) saturate(1.6) brightness(1.1) contrast(.7) !important; }
+    .pc-badge.pc-badge-pending { background: #b26a00; }
+    .pc-banner.pc-banner-pending { background: #b26a00; }
     .pc-banned { position: relative; }
     .pc-badge { position: absolute; top: 6px; left: 6px; z-index: 5; background: #b3261e; color: #fff;
                 font: 700 11px/1.6 system-ui, sans-serif; padding: 0 6px; border-radius: 4px; pointer-events: none; }
@@ -71,7 +79,8 @@
   function applyMode() {
     document.documentElement.dataset.pcMode = mode;
     const b = document.getElementById('pc-toggle');
-    if (b) b.textContent = LABEL[mode] + (bannedCount !== null ? ` · ${bannedCount} in deck` : '');
+    if (b) b.textContent = LABEL[mode] + (bannedCount !== null ? ` · ${bannedCount} in deck` : '')
+      + (bannedCount !== null && pendingCount ? ` (${pendingCount} pending)` : '');
   }
   const btn = document.createElement('button');
   btn.id = 'pc-toggle';
@@ -95,10 +104,21 @@
   applyMode();
 
   // ---------- marking ----------
-  function mark(el) {
+  // kind: 'banned' or a pending decision date (string)
+  function mark(el, kind = 'banned') {
     if (!el) return;
+    const isPending = kind !== 'banned';
     // only touch the class when missing: re-adding queues a mutation and would re-trigger the scan forever
     if (!el.classList.contains('pc-banned')) el.classList.add('pc-banned');
+    if (isPending && !el.classList.contains('pc-pending')) el.classList.add('pc-pending');
+    if (isPending && el.tagName !== 'TR' && !el.querySelector(':scope > .pc-badge')) {
+      const b = document.createElement('span');
+      b.className = 'pc-badge pc-badge-pending';
+      b.textContent = 'PENDING · ' + new Date(kind + 'T12:00:00').toLocaleDateString(undefined, { day: 'numeric', month: 'short' });
+      b.title = 'New card: counts as banned until its decision on ' + kind;
+      el.appendChild(b);
+      return;
+    }
     if (el.classList.contains('pc-combo') && !el.querySelector(':scope > .pc-badge')) {
       const b = document.createElement('span'); b.className = 'pc-badge'; b.textContent = 'COMBO BANNED';
       el.appendChild(b); return;
@@ -110,10 +130,11 @@
       el.appendChild(b);
     }
   }
-  function banner(text) {
+  function banner(text, kind = 'banned') {
     if (document.querySelector('.pc-banner')) return;
     const bar = document.createElement('div');
-    bar.className = 'pc-banner';
+    bar.className = 'pc-banner' + (kind !== 'banned' ? ' pc-banner-pending' : '');
+    if (kind !== 'banned') text = `Pending in house format: new card, banned until its decision on ${kind}`;
     bar.textContent = text;
     document.body.prepend(bar);
   }
@@ -121,6 +142,16 @@
     const b = document.querySelector('.pc-banner');
     if (b) b.remove();
   }
+
+  // ---------- status: 'banned', a pending decision date, or null ----------
+  const squashKey = s => s.replace(/-/g, '');
+  const PENDING_SQUASHED = new Map([...PENDING].map(([k, v]) => [squashKey(k), v]));
+  const idStatus = oid => BANNED_IDS.has(oid) ? 'banned' : (PENDING.get(oid) || null);
+  const slugStatus = s => {
+    if (BANNED_SLUGS.has(s) || BANNED_SQUASHED_ALL.has(squashKey(s))) return 'banned';
+    return PENDING.get(s) || PENDING_SQUASHED.get(squashKey(s)) || null;
+  };
+  const BANNED_SQUASHED_ALL = new Set([...BANNED_SLUGS].map(squashKey));
 
   // ---------- Scryfall ----------
   const CACHE_KEY = 'pc_print_to_oracle_v1';
@@ -165,14 +196,14 @@
       if (!m) return;
       const k = keyOf(m[1], m[2]);
       const oid = cache[k];
-      if (oid) { if (BANNED_IDS.has(oid)) mark(a.closest('.card-grid-item, tr, .card-profile, .card-text, li') || a); }
+      if (oid) { const st = idStatus(oid); if (st) mark(a.closest('.card-grid-item, tr, .card-profile, .card-text, li') || a, st); }
       else if (!pending.has(k)) { pending.add(k); missing.push(k); }
     });
     const pm = location.pathname.match(CARD_RE);
     if (pm) {
       const k = keyOf(pm[1], pm[2]);
       const oid = cache[k];
-      if (oid && BANNED_IDS.has(oid)) banner('Banned in house format (top 10% EDHREC rank)');
+      if (oid && idStatus(oid)) banner('Banned in house format (top 10% EDHREC rank)', idStatus(oid));
       else if (!oid && !pending.has(k)) { pending.add(k); missing.push(k); }
     }
     if (missing.length) fetchOracle(missing);
@@ -230,13 +261,15 @@
       if (!name) return;
       const slug = slugify(name);
       const front = name.includes(' // ') ? slugify(name.split(' // ')[0]) : slug;
-      if (!BANNED_SLUGS.has(slug) && !BANNED_SLUGS.has(front)) return;
+      const st = slugStatus(slug) || slugStatus(front);
+      if (!st) return;
       const tile = a.closest('li') || a.closest('[class*="_container"]');
       if (!tile) return;
       markCombo(tile);
-      // grey only the banned card itself (its wrapper carries style="--num:N")
+      // grey only the banned card itself (its wrapper carries style="--num:N"); pending cards in amber
       const card = a.closest('[style*="--num"]') || a.closest('[class*="_card"]:not([class*="_cards"])') || a;
       if (!card.classList.contains('pc-ccard')) card.classList.add('pc-ccard');
+      if (st !== 'banned' && !card.classList.contains('pc-pending')) card.classList.add('pc-pending');
     });
   }
 
@@ -245,15 +278,16 @@
     const links = document.querySelectorAll('a[href*="/cards/"], a[href*="/commanders/"]');
     links.forEach(a => {
       const s = slugOf(a);
-      if (!s || !BANNED_SLUGS.has(s.slug)) return;
+      const st = s && slugStatus(s.slug);
+      if (!st) return;
       // skip nav/breadcrumb links that point at the page we're already on
       if (s.path === location.pathname) return;
       // cards inside an already-marked combo tile: the tile carries the mark
       if (a.closest('.pc-combo')) return;
-      mark(edhContainer(a));
+      mark(edhContainer(a), st);
     });
     const pm = location.pathname.match(EDH_RE);
-    if (pm && BANNED_SLUGS.has(pm[1])) banner('Banned in house format (top 10% EDHREC rank)');
+    if (pm && slugStatus(pm[1])) banner('Banned in house format (top 10% EDHREC rank)', slugStatus(pm[1]));
     else clearBanner();
   }
 
@@ -269,22 +303,27 @@
   // (Moxfield deck pages also link cards in Change History and other sections).
   // Falls back to counting every link if the page has no such element (other view modes).
   function scanSlugLinks(selector, re, container, isDeck, countSel) {
-    const seen = new Set();
+    const seen = new Set(), seenPending = new Set();
     const rowsOnly = !!(countSel && document.querySelector(countSel));
     document.querySelectorAll(selector).forEach(a => {
       let path;
       try { path = new URL(a.href, location.origin).pathname; } catch (e) { return; }
       const m = path.match(re);
-      if (!m || !isBannedSlug(m[1])) return;
+      const st = m && (isBannedSlug(m[1]) ? 'banned' : slugStatus(m[1]));
+      if (!st) return;
       if (path === location.pathname) return;
       const el = container(a);
-      if (el) { mark(el); if (isDeck && (!rowsOnly || a.closest(countSel))) seen.add(m[1]); }
+      if (el) {
+        mark(el, st);
+        if (isDeck && (!rowsOnly || a.closest(countSel))) { seen.add(m[1]); if (st !== 'banned') seenPending.add(m[1]); }
+      }
     });
     const pm = location.pathname.match(re);
-    if (pm && isBannedSlug(pm[1])) banner('Banned in house format (top 10% EDHREC rank)');
+    const pst = pm && (isBannedSlug(pm[1]) ? 'banned' : slugStatus(pm[1]));
+    if (pst) banner('Banned in house format (top 10% EDHREC rank)', pst);
     if (isDeck) {
       const n = seen.size;
-      if (n !== bannedCount) { bannedCount = n; applyMode(); }
+      if (n !== bannedCount || seenPending.size !== pendingCount) { bannedCount = n; pendingCount = seenPending.size; applyMode(); }
     }
   }
 

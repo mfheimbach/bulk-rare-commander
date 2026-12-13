@@ -198,6 +198,55 @@ if new_bans:
         text = top + "\n\n" + head + lines + "\n" + rest
     cl.write_text(text)
 
+# ---------- pending list: spoiled and young cards count as banned until their day-21 decision ----------
+def pending_list():
+    import time, urllib.parse, urllib.request
+    banned_now = SNAPSHOT | {a["oracle_id"] for a in ban["added"] if a.get("oracle_id")}
+    done = decided | {r["slug"] for r in new_rows}
+    out = {}
+    for slug, c in cards.items():  # released, tracked, not decided yet, at most 4 weeks old
+        rel = dt.date.fromisoformat(c["release"])
+        age = (TODAY - rel).days
+        if slug in done or c.get("oracle_id") in banned_now or rel < APPLIES_FROM or not 0 <= age < DECIDE_DAY + 7:
+            continue
+        out[slug] = {"oracle_id": c.get("oracle_id", ""), "slug": slug, "name": c["name"], "set": c["set"],
+                     "release": c["release"], "status": "new",
+                     "decision": (rel + dt.timedelta(days=DECIDE_DAY)).isoformat()}
+    # spoiler season: previewed cards with a future release date
+    url = "https://api.scryfall.com/cards/search?" + urllib.parse.urlencode(
+        {"q": f"not:reprint date>{TODAY.isoformat()} -is:digital -is:funny", "unique": "cards"})
+    hdr = {"User-Agent": "bulk-rare-commander/1.0 (github.com/mfheimbach/bulk-rare-commander)", "Accept": "application/json"}
+    while url:
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=hdr), timeout=60) as r:
+                d = json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code == 404:  # no upcoming cards
+                break
+            raise
+        for c in d["data"]:
+            sl = re.sub(r"[^a-z0-9]+", "-", re.sub(r"['\u2019.]", "", unicodedata.normalize("NFKD", c["name"].split(" // ")[0])
+                        .encode("ascii", "ignore").decode().lower())).strip("-")
+            if sl in out or c.get("oracle_id") in banned_now:
+                continue
+            rel = dt.date.fromisoformat(c["released_at"])
+            out[sl] = {"oracle_id": c.get("oracle_id", ""), "slug": sl, "name": c["name"], "set": c["set"],
+                       "release": c["released_at"], "status": "spoiled",
+                       "decision": (rel + dt.timedelta(days=DECIDE_DAY)).isoformat()}
+        url = d.get("next_page") if d.get("has_more") else None
+        time.sleep(0.15)
+    return sorted(out.values(), key=lambda x: (x["release"], x["name"]))
+
+
+import re, unicodedata, urllib.error
+pend_path = ROOT / "data/pending.json"
+old_pending = json.loads(pend_path.read_text())["cards"] if pend_path.exists() else []
+pending = pending_list()
+pend_path.write_text(json.dumps({"updated": TODAY.isoformat(), "cards": pending}, indent=0))
+pending_changed = {p["slug"] for p in pending} != {p["slug"] for p in old_pending}
+print(f"pending: {len(pending)} cards ({sum(p['status'] == 'spoiled' for p in pending)} spoiled, "
+      f"{sum(p['status'] == 'new' for p in pending)} released <4 weeks)")
+
 print(f"{TODAY}: {len(new_rows)} cards decided, {len(new_bans)} added to the ban list"
       + (": " + "; ".join(b["name"] for b in new_bans) if new_bans else ""))
-(ROOT / ".ban_changed").write_text("1" if new_bans else "0")
+(ROOT / ".ban_changed").write_text("1" if new_bans or pending_changed else "0")

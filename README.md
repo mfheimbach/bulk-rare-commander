@@ -11,6 +11,7 @@ An anti-meta Commander variant: normal Commander rules, minus the most-played ca
   - ratio ≥ 1.2 (still climbing): projected decks at 6 months = decks at day 21 × 182/21;
   - otherwise: decks at day 21 + current weekly rate continued to 6 months;
   - banned if the projection reaches the deck count at the exact 10% mark on decision day (median of the cards ranked around the cutoff; logged in `data/threshold.csv`).
+- **Pending:** from spoiler season until its day-21 decision, every new card counts as banned. The userscript shows these in amber with a `PENDING · <decision date>` badge (hidden in hide mode like any ban); the list is `data/pending.json`, refreshed daily.
 - Cards released before tracking covered their first week get a provisional catch-up decision (current weekly rate, decaying with a 60-day time constant), re-evaluated in May 2027.
 - All decisions, banned or not: `data/decisions.csv`. Parameters: `add_rule` in `data/banlist.json`.
 
