@@ -2,10 +2,6 @@
 
 ## Mid-season additions (season 2026-11-15)
 
-- 2026-12-13: **Gleaming Splendor** (hob, catch-up, provisional; projected 159,111 decks at 6 months)
-- 2026-12-13: **The Queen of Dale** (hob, catch-up, provisional; projected 94,224 decks at 6 months)
-- 2026-12-13: **Wizard's Staff** (hob, catch-up, provisional; projected 95,360 decks at 6 months)
-- 2026-12-13: **Smaug the Magnificent** (hob, catch-up, provisional; projected 72,291 decks at 6 months)
 - 2026-12-13: **Belladonna Took** (hob, catch-up, provisional; projected 72,281 decks at 6 months)
 - 2026-12-13: **Radagast of Rhosgobel** (hob, catch-up, provisional; projected 58,684 decks at 6 months)
 - 2026-12-13: **Bilbo's Gambit** (hob, catch-up, provisional; projected 60,392 decks at 6 months)
@@ -24,7 +20,6 @@
 - 2026-12-13: **The Unicomplex** (trk, standard-climbing; projected 69,125 decks at 6 months)
 - 2026-12-13: **Mr. Spock, Science Officer** (trk, standard-climbing; projected 53,907 decks at 6 months)
 - 2026-12-13: **Federation Outpost** (trk, standard-climbing; projected 54,669 decks at 6 months)
-- 2026-12-13: **The Mind Stone** (msh, catch-up, provisional; projected 69,238 decks at 6 months)
 
 ## Snapshot 2026-11-15
 

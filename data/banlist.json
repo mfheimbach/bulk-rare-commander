@@ -6639,46 +6639,6 @@
 ],
 "added": [
 {
-"slug": "gleaming-splendor",
-"oracle_id": "c01aeaa5-1d3b-4493-9575-30175dcd780d",
-"name": "Gleaming Splendor",
-"set": "hob",
-"date": "2026-12-13",
-"method": "catch-up",
-"projected_182d": 159111,
-"provisional": true
-},
-{
-"slug": "the-queen-of-dale",
-"oracle_id": "a2ec1dd0-86c7-423d-b562-ed95b79bf8f7",
-"name": "The Queen of Dale",
-"set": "hob",
-"date": "2026-12-13",
-"method": "catch-up",
-"projected_182d": 94224,
-"provisional": true
-},
-{
-"slug": "wizards-staff",
-"oracle_id": "30c3c700-46f4-4a77-8c45-5c7e3a21bd62",
-"name": "Wizard's Staff",
-"set": "hob",
-"date": "2026-12-13",
-"method": "catch-up",
-"projected_182d": 95360,
-"provisional": true
-},
-{
-"slug": "smaug-the-magnificent",
-"oracle_id": "c53b7602-5e36-4900-896c-844bf6eac22e",
-"name": "Smaug the Magnificent",
-"set": "hob",
-"date": "2026-12-13",
-"method": "catch-up",
-"projected_182d": 72291,
-"provisional": true
-},
-{
 "slug": "belladonna-took",
 "oracle_id": "011da9c5-aa8a-4fa0-b1f2-62b9f3760476",
 "name": "Belladonna Took",
@@ -6857,16 +6817,6 @@
 "method": "standard-climbing",
 "projected_182d": 54669,
 "provisional": false
-},
-{
-"slug": "the-mind-stone",
-"oracle_id": "b175e826-09e8-4fae-9f2e-b902f95b282d",
-"name": "The Mind Stone",
-"set": "msh",
-"date": "2026-12-13",
-"method": "catch-up",
-"projected_182d": 69238,
-"provisional": true
 }
 ],
 "next_rotation": "2027-07-01",

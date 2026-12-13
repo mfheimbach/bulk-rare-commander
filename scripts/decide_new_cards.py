@@ -35,6 +35,7 @@ DEC_FIELDS = ["decided", "slug", "name", "set", "release", "method", "age_days",
 ban = json.loads(BAN.read_text())
 rule = ban["add_rule"]
 RATIO_CUT, DECIDE_DAY = rule["ratio_cut"], rule["decide_day"]
+SNAPSHOT = set(ban["oracle_ids"])
 APPLIES_FROM = dt.date.fromisoformat(rule["applies_from"])
 DECAY = rule.get("catchup_decay_days")  # None = constant rate; else rate decays with this time constant
 import math
@@ -132,7 +133,10 @@ for slug, s in series.items():
         ratio, method, proj, provisional = None, "catch-up", s[t][0] + r7 * grow, True
     else:
         continue
-    banned = proj >= THRESHOLD
+    in_snapshot = c.get("oracle_id") in SNAPSHOT
+    if in_snapshot:
+        method += " (already banned by snapshot)"
+    banned = proj >= THRESHOLD and not in_snapshot
     new_rows.append({"decided": TODAY.isoformat(), "slug": slug, "name": c["name"], "set": c["set"],
                      "release": c["release"], "method": method, "age_days": t, "decks": s[t][0],
                      "ratio": "" if ratio is None else round(ratio, 3), "rate_7d": "" if r7 is None else round(r7, 1),

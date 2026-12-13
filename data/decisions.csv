@@ -1,14 +1,14 @@
 decided,slug,name,set,release,method,age_days,decks,ratio,rate_7d,projected_182d,threshold,banned,provisional
-2026-12-13,gleaming-splendor,Gleaming Splendor,hob,2026-08-14,catch-up,121,125835,,869.0,159111,53812,1,1
+2026-12-13,gleaming-splendor,Gleaming Splendor,hob,2026-08-14,catch-up (already banned by snapshot),121,125835,,869.0,159111,53812,0,1
 2026-12-13,geist-of-saint-thalia,Geist of Saint Thalia,fra,2026-10-02,catch-up,72,70318,,885.6,114957,53812,1,1
-2026-12-13,wizards-staff,Wizard's Staff,hob,2026-08-14,catch-up,121,76575,,490.6,95360,53812,1,1
-2026-12-13,the-queen-of-dale,The Queen of Dale,hob,2026-08-14,catch-up,121,75171,,497.6,94224,53812,1,1
+2026-12-13,wizards-staff,Wizard's Staff,hob,2026-08-14,catch-up (already banned by snapshot),121,76575,,490.6,95360,53812,0,1
+2026-12-13,the-queen-of-dale,The Queen of Dale,hob,2026-08-14,catch-up (already banned by snapshot),121,75171,,497.6,94224,53812,0,1
 2026-12-13,avacyn-angel-of-horror,"Avacyn, Angel of Horror",fra,2026-10-02,catch-up,72,54711,,522.0,81024,53812,1,1
 2026-12-13,the-theorist-jace-beleren,"The Theorist, Jace Beleren",fra,2026-10-02,catch-up,72,53921,,517.3,79996,53812,1,1
 2026-12-13,samut-hazorets-champion,"Samut, Hazoret's Champion",fra,2026-10-02,catch-up,72,50026,,542.3,77361,53812,1,1
-2026-12-13,smaug-the-magnificent,Smaug the Magnificent,hob,2026-08-14,catch-up,121,59846,,325.0,72291,53812,1,1
+2026-12-13,smaug-the-magnificent,Smaug the Magnificent,hob,2026-08-14,catch-up (already banned by snapshot),121,59846,,325.0,72291,53812,0,1
 2026-12-13,belladonna-took,Belladonna Took,hob,2026-08-14,catch-up,121,58157,,368.9,72281,53812,1,1
-2026-12-13,the-mind-stone,The Mind Stone,msh,2026-06-26,catch-up,170,65772,,318.7,69238,53812,1,1
+2026-12-13,the-mind-stone,The Mind Stone,msh,2026-06-26,catch-up (already banned by snapshot),170,65772,,318.7,69238,53812,0,1
 2026-12-13,the-unicomplex,The Unicomplex,trk,2026-11-13,standard-climbing,21,7976,1.366,265.9,69125,53812,1,0
 2026-12-13,deep-space-9,Deep Space 9,trk,2026-11-13,standard-flat,21,12573,1.154,335.4,66577,53812,1,0
 2026-12-13,turbulent-wetlands,Turbulent Wetlands,fra,2026-10-02,catch-up,72,40397,,400.3,60574,53812,1,1
