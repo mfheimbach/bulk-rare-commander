@@ -1,4 +1,4 @@
-"""Daily EDHREC snapshot for every new Commander-legal card during its first weeks after release.
+"""Daily EDHREC snapshot for every new Commander-legal card during its first ~6 months after release.
 
 1. Discovery: asks Scryfall for all new (non-reprint) Commander-legal cards released in the last
    WINDOW_DAYS days and adds any not yet listed to tracker/tracked_cards.csv.
@@ -26,7 +26,7 @@ import urllib.request
 
 ROOT = pathlib.Path(__file__).resolve().parent
 TODAY = dt.date.today()
-WINDOW_DAYS = int(os.environ.get("WINDOW_DAYS", "84"))  # track each card for 12 weeks after release
+WINDOW_DAYS = int(os.environ.get("WINDOW_DAYS", "183"))  # track each card for ~6 months after release
 UA = "bulk-rare-commander/1.0 (github.com/mfheimbach/bulk-rare-commander)"
 REC = re.compile(r'"rec\\?":\{\\?"inclusion\\?":([0-9.eE-]+),\\?"numDecks\\?":(\d+),\\?"potentialDecks\\?":(\d+)')
 FIELDS = ["set", "set_name", "release", "name", "slug", "oracle_id", "rarity", "color_identity",
@@ -88,10 +88,9 @@ def discover():
 
 tracked_path = ROOT / "tracked_cards.csv"
 tracked = list(csv.DictReader(tracked_path.open())) if tracked_path.exists() else []
-for t in tracked:  # cards from the first (fixed-list) phase have no window: give them one
+for t in tracked:  # window always follows WINDOW_DAYS, so changing it applies to every card
     t.setdefault("oracle_id", "")
-    if not t.get("track_until"):
-        t["track_until"] = (dt.date.fromisoformat(t["release"]) + dt.timedelta(days=WINDOW_DAYS)).isoformat()
+    t["track_until"] = (dt.date.fromisoformat(t["release"]) + dt.timedelta(days=WINDOW_DAYS)).isoformat()
 
 if os.environ.get("CHECK_ONLY") == "1":
     ok = sum(isinstance(edhrec(t["slug"]), tuple) for t in tracked[:5])
