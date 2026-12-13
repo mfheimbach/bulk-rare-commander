@@ -9,7 +9,7 @@ It isn't a budget format. A card isn't banned for being expensive. It's banned b
 ## The rules
 
 1. **It's Commander.** 100 cards, singleton, a legendary commander, color identity, 40 life, 21 commander damage. Everything follows the official Commander rules and ban list.
-2. **The top 10% are banned.** A card is banned if it's among the 10% most-played Commander cards, measured by EDHREC rank (as Scryfall shows it). Right now that's 3,264 cards from the last snapshot (everything ranked 3,275 or better), plus new cards added since.
+2. **The top 10% are banned.** A card is banned if it's among the 10% most-played Commander cards, measured by EDHREC rank (as Scryfall shows it). In December 2026 that removes a little over 3,000 cards from the pool. This number is naturally increasing, as new cards get released.
 3. **The list is frozen for a season.** It's rebuilt twice a year, on 1 January and 1 July. In between, an old card that gets popular stays legal until the next rotation. The current list is from 2026-11-15, and the next rotation is on **2027-07-01**.
 4. **New cards are judged early** (see below).
 
@@ -56,8 +56,8 @@ Without the script: the ban list is in `data/banlist.json`, the pending cards ar
 
 **Can I play Game Changers?** If they aren't in the top 10%, yes. Brackets and the Game Changer list don't apply here.
 
-**Can I proxy?** That's up to your table. We do, especially while trying decks out.
+**Can I proxy?** That's up to your table. The format is meant to be proxied, so little played old cards get a chance as well.
 
 ## Who we are
 
-A small team that plays a lot of Commander and got tired of sleeving the same 60 cards into every deck. The format is a work in progress; the details of how the list is made are in [How it works](docs/how-it-works.md), along with the data behind it.
+A small team that plays a lot of Commander and got tired of sleeving the same 99 cards into every deck. The format is a work in progress; the details of how the list is made are in [How it works](docs/how-it-works.md), along with the data behind it.
