@@ -1,181 +1,943 @@
-set,set_name,release,name,slug,rarity,color_identity,edhrec_rank_at_start
-tmt,TMNT,2026-03-06,"Krang, Utrom Warlord",krang-utrom-warlord,mythic,,2993
-tmt,TMNT,2026-03-06,"Irma, Part-Time Mutant",irma-part-time-mutant,rare,U,3249
-tmt,TMNT,2026-03-06,Hidden Hideout,hidden-hideout,rare,,3321
-tmt,TMNT,2026-03-06,Level Up,level-up,rare,G,3780
-tmt,TMNT,2026-03-06,Ninja Pizza,ninja-pizza,rare,G,3918
-tmt,TMNT,2026-03-06,The Ooze,the-ooze,rare,,3973
-tmt,TMNT,2026-03-06,Cool but Rude,cool-but-rude,rare,R,4202
-tmt,TMNT,2026-03-06,Coin of Mastery,coin-of-mastery,rare,,4370
-tmt,TMNT,2026-03-06,Endless Foot Assault,endless-foot-assault,rare,W,4494
-tmt,TMNT,2026-03-06,High Score,high-score,rare,G,4562
-tmt,TMNT,2026-03-06,Big Mother Mouser,big-mother-mouser,rare,,4573
-tmt,TMNT,2026-03-06,"Michelangelo, Weirdness to 11",michelangelo-weirdness-to-11,rare,G,4613
-tmt,TMNT,2026-03-06,Super Shredder,super-shredder,mythic,B,4864
-tmt,TMNT,2026-03-06,Splinter's Technique,splinters-technique,rare,B,5009
-tmt,TMNT,2026-03-06,Lessons from Life,lessons-from-life,uncommon,GU,5238
-tmt,TMNT,2026-03-06,South Wind Avatar,south-wind-avatar,rare,B,5266
-tmt,TMNT,2026-03-06,Continue?,continue,rare,W,5293
-tmt,TMNT,2026-03-06,"Shredder, Shadow Master",shredder-shadow-master,rare,B,5306
-tmt,TMNT,2026-03-06,Turtle Lair,turtle-lair,uncommon,,5407
-tmt,TMNT,2026-03-06,"Mona Lisa, Science Geek",mona-lisa-science-geek,uncommon,G,5608
-tmt,TMNT,2026-03-06,"Mutagen Man, Living Ooze",mutagen-man-living-ooze,rare,G,5844
-tmt,TMNT,2026-03-06,"Raph & Mikey, Troublemakers",raph-mikey-troublemakers,rare,GR,5924
-tmt,TMNT,2026-03-06,Frog Butler,frog-butler,common,G,6151
-tmt,TMNT,2026-03-06,Ninja Teen,ninja-teen,rare,B,6461
-tmt,TMNT,2026-03-06,"Krang, the All-Powerful",krang-the-all-powerful,rare,U,6514
-tmt,TMNT,2026-03-06,"Raphael, the Nightwatcher",raphael-the-nightwatcher,rare,R,6539
-tmt,TMNT,2026-03-06,"Big Apple, 3 a.m.",big-apple-3-am,rare,,6563
-tmt,TMNT,2026-03-06,Chrome Dome,chrome-dome,rare,,6759
-tmt,TMNT,2026-03-06,Ravenous Robots,ravenous-robots,rare,R,6776
-tmt,TMNT,2026-03-06,"Donatello, the Brains",donatello-the-brains,mythic,U,6790
-sos,Strixhaven II,2026-04-24,Erode,erode,rare,W,1595
-sos,Strixhaven II,2026-04-24,Flashback,flashback,rare,R,1698
-sos,Strixhaven II,2026-04-24,Cauldron of Essence,cauldron-of-essence,rare,BG,1912
-sos,Strixhaven II,2026-04-24,Grave Researcher // Reanimate,grave-researcher,rare,B,1950
-sos,Strixhaven II,2026-04-24,Scorched Geyser,scorched-geyser,rare,RU,2024
-sos,Strixhaven II,2026-04-24,Improvisation Capstone,improvisation-capstone,mythic,R,2246
-sos,Strixhaven II,2026-04-24,Resonating Lute,resonating-lute,rare,RU,2432
-sos,Strixhaven II,2026-04-24,Studious First-Year // Rampant Growth,studious-first-year,common,G,2569
-sos,Strixhaven II,2026-04-24,Emeritus of Woe // Demonic Tutor,emeritus-of-woe,mythic,B,2653
-sos,Strixhaven II,2026-04-24,Turbulent Springs,turbulent-springs,rare,RU,2914
-sos,Strixhaven II,2026-04-24,Planar Engineering,planar-engineering,rare,G,2930
-sos,Strixhaven II,2026-04-24,Germination Practicum,germination-practicum,mythic,G,2962
-sos,Strixhaven II,2026-04-24,Turbulent Fen,turbulent-fen,rare,BG,2965
-sos,Strixhaven II,2026-04-24,Eclipsed Steppe,eclipsed-steppe,rare,BW,2984
-sos,Strixhaven II,2026-04-24,Turbulent Moor,turbulent-moor,rare,BW,3004
-sos,Strixhaven II,2026-04-24,Decorum Dissertation,decorum-dissertation,mythic,B,3113
-sos,Strixhaven II,2026-04-24,Mana Sculpt,mana-sculpt,rare,U,3114
-sos,Strixhaven II,2026-04-24,Tablet of Discovery,tablet-of-discovery,uncommon,R,3248
-sos,Strixhaven II,2026-04-24,Scheming Silvertongue // Sign in Blood,scheming-silvertongue,rare,B,3318
-sos,Strixhaven II,2026-04-24,Turbulent Steppe,turbulent-steppe,rare,RW,3319
-sos,Strixhaven II,2026-04-24,Turbulent Wilderness,turbulent-wilderness,rare,GU,3361
-sos,Strixhaven II,2026-04-24,"Prismari, the Inspiration",prismari-the-inspiration,mythic,RU,3764
-sos,Strixhaven II,2026-04-24,"Moseo, Vein's New Dean",moseo-veins-new-dean,rare,B,3841
-sos,Strixhaven II,2026-04-24,Restoration Seminar,restoration-seminar,mythic,W,3885
-sos,Strixhaven II,2026-04-24,Echocasting Symposium,echocasting-symposium,mythic,U,4032
-sos,Strixhaven II,2026-04-24,Harmonized Trio // Brainstorm,harmonized-trio,rare,U,4039
-sos,Strixhaven II,2026-04-24,Flow State,flow-state,uncommon,U,4075
-sos,Strixhaven II,2026-04-24,Stensian Sanguinist // Exsanguinate,stensian-sanguinist,rare,B,4146
-sos,Strixhaven II,2026-04-24,Dina's Guidance,dinas-guidance,rare,BG,4194
-sos,Strixhaven II,2026-04-24,Mathemagics,mathemagics,mythic,U,4284
-msh,Marvel Super Heroes,2026-06-26,The Mind Stone,the-mind-stone,mythic,W,2996
-msh,Marvel Super Heroes,2026-06-26,The Ten Rings,the-ten-rings,mythic,,3737
-msh,Marvel Super Heroes,2026-06-26,"Mjölnir, Hammer of Thor",mjolnir-hammer-of-thor,mythic,R,3815
-msh,Marvel Super Heroes,2026-06-26,"Ultron, Artificial Malevolence",ultron-artificial-malevolence,mythic,,3970
-msh,Marvel Super Heroes,2026-06-26,"Shang-Chi, Master of Kung Fu",shang-chi-master-of-kung-fu,mythic,G,4217
-msh,Marvel Super Heroes,2026-06-26,"Mole Man, Moloid Master",mole-man-moloid-master,rare,G,4263
-msh,Marvel Super Heroes,2026-06-26,Captain America's Shield,captain-americas-shield,rare,,4642
-msh,Marvel Super Heroes,2026-06-26,"Mister Fantastic, Reed Richards",mister-fantastic-reed-richards,uncommon,U,4850
-msh,Marvel Super Heroes,2026-06-26,Dark Fortress,dark-fortress,rare,BR,4906
-msh,Marvel Super Heroes,2026-06-26,Cosmic Cube,cosmic-cube,mythic,,4936
-msh,Marvel Super Heroes,2026-06-26,"King T'Challa // Black Panther, Hope Enduring",king-tchalla,mythic,UW,4971
-msh,Marvel Super Heroes,2026-06-26,"Shuri, Wakandan Inventor",shuri-wakandan-inventor,uncommon,U,5003
-msh,Marvel Super Heroes,2026-06-26,Arc Reactor,arc-reactor,rare,,5143
-msh,Marvel Super Heroes,2026-06-26,Gleaming Bastion,gleaming-bastion,rare,UW,5470
-msh,Marvel Super Heroes,2026-06-26,Hex Magic,hex-magic,uncommon,R,5509
-msh,Marvel Super Heroes,2026-06-26,The Unbeatable Squirrel Girl,the-unbeatable-squirrel-girl,rare,G,5581
-msh,Marvel Super Heroes,2026-06-26,Hidden Lair,hidden-lair,rare,BU,5878
-msh,Marvel Super Heroes,2026-06-26,Gathering Place,gathering-place,rare,GW,6168
-msh,Marvel Super Heroes,2026-06-26,"Captain America, Living Legend",captain-america-living-legend,uncommon,UW,6390
-msh,Marvel Super Heroes,2026-06-26,Training Compound,training-compound,rare,GR,6449
-msh,Marvel Super Heroes,2026-06-26,Avengers Tower,avengers-tower,uncommon,,6661
-msh,Marvel Super Heroes,2026-06-26,The Vision,the-vision,rare,,6680
-msh,Marvel Super Heroes,2026-06-26,World War Hulk,world-war-hulk,rare,G,6695
-msh,Marvel Super Heroes,2026-06-26,Jennifer Walters // The Sensational She-Hulk,jennifer-walters,mythic,GW,6738
-msh,Marvel Super Heroes,2026-06-26,Loki's Scepter,lokis-scepter,rare,R,6812
-msh,Marvel Super Heroes,2026-06-26,"Iron Man, Armored Avenger",iron-man-armored-avenger,rare,U,6950
-msh,Marvel Super Heroes,2026-06-26,Molecule Man,molecule-man,rare,,7106
-msh,Marvel Super Heroes,2026-06-26,Vision of Love,vision-of-love,common,R,7122
-msh,Marvel Super Heroes,2026-06-26,Villainous Hideout,villainous-hideout,uncommon,,7255
-msh,Marvel Super Heroes,2026-06-26,Baxter Building,baxter-building,uncommon,,7365
-hob,The Hobbit,2026-08-14,Gleaming Splendor,gleaming-splendor,mythic,W,1608
-hob,The Hobbit,2026-08-14,The Queen of Dale,the-queen-of-dale,mythic,W,2656
-hob,The Hobbit,2026-08-14,Wizard's Staff,wizards-staff,rare,U,2680
-hob,The Hobbit,2026-08-14,Smaug the Magnificent,smaug-the-magnificent,mythic,R,3028
-hob,The Hobbit,2026-08-14,Belladonna Took,belladonna-took,rare,W,3451
-hob,The Hobbit,2026-08-14,Radagast of Rhosgobel,radagast-of-rhosgobel,rare,G,3682
-hob,The Hobbit,2026-08-14,Bilbo's Gambit,bilbos-gambit,rare,W,4033
-hob,The Hobbit,2026-08-14,"Orcrist, Goblin-cleaver",orcrist-goblin-cleaver,mythic,,4050
-hob,The Hobbit,2026-08-14,My Precious // Allure of Power,my-precious,rare,B,4629
-hob,The Hobbit,2026-08-14,Troop of Ponies,troop-of-ponies,uncommon,,4665
-hob,The Hobbit,2026-08-14,"Smaug, Wicked Worm",smaug-wicked-worm,rare,BR,5100
-hob,The Hobbit,2026-08-14,The Arkenstone // Seek the Heart,the-arkenstone,mythic,W,5381
-hob,The Hobbit,2026-08-14,Dancing from Dark to Dawn,dancing-from-dark-to-dawn,mythic,G,5705
-hob,The Hobbit,2026-08-14,Kíli the Resourceful,kili-the-resourceful,rare,W,5888
-hob,The Hobbit,2026-08-14,Hobbit Hole,hobbit-hole,common,,6054
-hob,The Hobbit,2026-08-14,Dragon-Cursed Halls,dragon-cursed-halls,rare,,6184
-hob,The Hobbit,2026-08-14,"Bard, King of Dale",bard-king-of-dale,mythic,UW,6333
-hob,The Hobbit,2026-08-14,Through the Forest Gate,through-the-forest-gate,rare,G,6368
-hob,The Hobbit,2026-08-14,Fateful Discovery,fateful-discovery,mythic,U,6389
-hob,The Hobbit,2026-08-14,The Misty Mountains Cold,the-misty-mountains-cold,rare,R,6794
-hob,The Hobbit,2026-08-14,The Lonely Mountain,the-lonely-mountain,rare,R,6978
-hob,The Hobbit,2026-08-14,Elven Passage,elven-passage,rare,,7045
-hob,The Hobbit,2026-08-14,Glóin the Mighty // Easy Pickings,gloin-the-mighty,uncommon,R,7351
-hob,The Hobbit,2026-08-14,Beorn the Fierce,beorn-the-fierce,mythic,G,7361
-hob,The Hobbit,2026-08-14,"Gandalf, Goblins' Bane // Flameshape",gandalf-goblins-bane,mythic,R,7397
-hob,The Hobbit,2026-08-14,Necklace of Girion,necklace-of-girion,rare,G,7415
-hob,The Hobbit,2026-08-14,The Sackville-Bagginses,the-sackville-bagginses,rare,B,7527
-hob,The Hobbit,2026-08-14,The Master of Lake-town,the-master-of-lake-town,rare,B,7550
-hob,The Hobbit,2026-08-14,"Glamdring, Foe-hammer // Gleam of Death",glamdring-foe-hammer,rare,U,7864
-hob,The Hobbit,2026-08-14,"Bofur, Reliable Guardian // Concerted Care",bofur-reliable-guardian,uncommon,W,7946
-fra,Reality Fracture,2026-10-02,Geist of Saint Thalia,geist-of-saint-thalia,uncommon,U,3629
-fra,Reality Fracture,2026-10-02,"Avacyn, Angel of Horror",avacyn-angel-of-horror,rare,B,3935
-fra,Reality Fracture,2026-10-02,"The Theorist, Jace Beleren",the-theorist-jace-beleren,mythic,U,4262
-fra,Reality Fracture,2026-10-02,"Samut, Hazoret's Champion",samut-hazorets-champion,rare,R,4778
-fra,Reality Fracture,2026-10-02,Liliana the Faultless,liliana-the-faultless,rare,W,5464
-fra,Reality Fracture,2026-10-02,Darksteel Angel,darksteel-angel,rare,,5553
-fra,Reality Fracture,2026-10-02,Turbulent Shore,turbulent-shore,rare,UW,5578
-fra,Reality Fracture,2026-10-02,Turbulent Wetlands,turbulent-wetlands,rare,BU,5638
-fra,Reality Fracture,2026-10-02,Turbulent Crater,turbulent-crater,rare,BR,6053
-fra,Reality Fracture,2026-10-02,"Samut, Tyrant of Naktamun",samut-tyrant-of-naktamun,rare,U,6157
-fra,Reality Fracture,2026-10-02,Hall of Echoes,hall-of-echoes,rare,,6188
-fra,Reality Fracture,2026-10-02,"Pia, Aether Ascetic",pia-aether-ascetic,uncommon,G,6192
-fra,Reality Fracture,2026-10-02,Flickering Hound,flickering-hound,rare,W,6281
-fra,Reality Fracture,2026-10-02,Craterclaw Colossus,craterclaw-colossus,mythic,R,6910
-fra,Reality Fracture,2026-10-02,"Ob Nixilis, the Ascended",ob-nixilis-the-ascended,rare,W,6964
-fra,Reality Fracture,2026-10-02,"Jace, Multiverse Architect",jace-multiverse-architect,mythic,BRUW,7040
-fra,Reality Fracture,2026-10-02,Verdant Kraken,verdant-kraken,rare,G,7056
-fra,Reality Fracture,2026-10-02,"Memnarch, the Warden",memnarch-the-warden,rare,,7113
-fra,Reality Fracture,2026-10-02,Hexhaven Invigorator,hexhaven-invigorator,mythic,G,7144
-fra,Reality Fracture,2026-10-02,Ghalta the Unstoppable,ghalta-the-unstoppable,uncommon,G,7296
-fra,Reality Fracture,2026-10-02,"Emrakul, the Exigent Doom",emrakul-the-exigent-doom,mythic,,7363
-fra,Reality Fracture,2026-10-02,Ajani Unrelenting,ajani-unrelenting,mythic,R,7693
-fra,Reality Fracture,2026-10-02,"Niv-Mizzet, Ghost Counsel",niv-mizzet-ghost-counsel,rare,BW,7774
-fra,Reality Fracture,2026-10-02,Draconic Visitor,draconic-visitor,rare,R,7868
-fra,Reality Fracture,2026-10-02,"Omnath, Locus of the Void",omnath-locus-of-the-void,rare,,7920
-fra,Reality Fracture,2026-10-02,Sanctum Lurker,sanctum-lurker,rare,B,8128
-fra,Reality Fracture,2026-10-02,Loyal Tutor,loyal-tutor,rare,W,8166
-fra,Reality Fracture,2026-10-02,"Chandra, Chill of Compliance",chandra-chill-of-compliance,mythic,U,8217
-fra,Reality Fracture,2026-10-02,Ajani Resolute,ajani-resolute,mythic,W,8256
-fra,Reality Fracture,2026-10-02,Kindred Judgment,kindred-judgment,rare,W,8668
-trk,Star Trek,2026-11-13,Deep Space 9,deep-space-9,mythic,,14712
-trk,Star Trek,2026-11-13,Type-03 Borg Vessel,type-03-borg-vessel,rare,W,17013
-trk,Star Trek,2026-11-13,"One, Borg Evolved",one-borg-evolved,rare,BUW,17243
-trk,Star Trek,2026-11-13,Starship Enterprise,starship-enterprise,rare,,17497
-trk,Star Trek,2026-11-13,Locutus of Borg,locutus-of-borg,mythic,BUW,17498
-trk,Star Trek,2026-11-13,Co-Option Adjutant,co-option-adjutant,rare,U,17823
-trk,Star Trek,2026-11-13,The Borg Queen,the-borg-queen,mythic,BUW,17833
-trk,Star Trek,2026-11-13,"U.S.S. Enterprise-D, Galaxy-Class",uss-enterprise-d-galaxy-class,rare,,17876
-trk,Star Trek,2026-11-13,Dr. Beverly Crusher,dr-beverly-crusher,mythic,W,17912
-trk,Star Trek,2026-11-13,Command Subadjunct,command-subadjunct,uncommon,W,17950
-trk,Star Trek,2026-11-13,Crystalline Entity,crystalline-entity,mythic,,18031
-trk,Star Trek,2026-11-13,Emergency Regeneration,emergency-regeneration,rare,W,18230
-trk,Star Trek,2026-11-13,"Jurati, Cordial Queen",jurati-cordial-queen,rare,UW,18263
-trk,Star Trek,2026-11-13,Shore Leave Planet,shore-leave-planet,rare,U,18292
-trk,Star Trek,2026-11-13,Battle of Wolf 359,battle-of-wolf-359,rare,B,18500
-trk,Star Trek,2026-11-13,Borg Scout Sphere,borg-scout-sphere,rare,U,18564
-trk,Star Trek,2026-11-13,The Unicomplex,the-unicomplex,rare,B,18667
-trk,Star Trek,2026-11-13,"Hugh, First of Many",hugh-first-of-many,rare,BUW,18727
-trk,Star Trek,2026-11-13,Captain Kathryn Janeway,captain-kathryn-janeway,mythic,G,18912
-trk,Star Trek,2026-11-13,"Mr. Spock, Science Officer",mr-spock-science-officer,mythic,U,18974
-trk,Star Trek,2026-11-13,Ambulatory Reactor,ambulatory-reactor,rare,U,19029
-trk,Star Trek,2026-11-13,Primary Unimatrix Adjunct,primary-unimatrix-adjunct,rare,W,19076
-trk,Star Trek,2026-11-13,Conquest Mission,conquest-mission,uncommon,W,19124
-trk,Star Trek,2026-11-13,Queen's Diamond,queens-diamond,rare,,19307
-trk,Star Trek,2026-11-13,Class-4 Tactical Cube,class-4-tactical-cube,rare,,19369
-trk,Star Trek,2026-11-13,Federation Outpost,federation-outpost,rare,W,19463
-trk,Star Trek,2026-11-13,Extraction Integrant,extraction-integrant,rare,B,19492
-trk,Star Trek,2026-11-13,Captain Jean-Luc Picard,captain-jean-luc-picard,mythic,W,19502
-trk,Star Trek,2026-11-13,"Locutus, the One Who Speaks",locutus-the-one-who-speaks,uncommon,BW,19528
-trk,Star Trek,2026-11-13,Borg Cube,borg-cube,mythic,BW,19698
+set,set_name,release,name,slug,oracle_id,rarity,color_identity,edhrec_rank_at_start,track_until
+tmt,TMNT,2026-03-06,"Krang, Utrom Warlord",krang-utrom-warlord,,mythic,,2993,2026-05-29
+tmt,TMNT,2026-03-06,"Irma, Part-Time Mutant",irma-part-time-mutant,,rare,U,3249,2026-05-29
+tmt,TMNT,2026-03-06,Hidden Hideout,hidden-hideout,,rare,,3321,2026-05-29
+tmt,TMNT,2026-03-06,Level Up,level-up,,rare,G,3780,2026-05-29
+tmt,TMNT,2026-03-06,Ninja Pizza,ninja-pizza,,rare,G,3918,2026-05-29
+tmt,TMNT,2026-03-06,The Ooze,the-ooze,,rare,,3973,2026-05-29
+tmt,TMNT,2026-03-06,Cool but Rude,cool-but-rude,,rare,R,4202,2026-05-29
+tmt,TMNT,2026-03-06,Coin of Mastery,coin-of-mastery,,rare,,4370,2026-05-29
+tmt,TMNT,2026-03-06,Endless Foot Assault,endless-foot-assault,,rare,W,4494,2026-05-29
+tmt,TMNT,2026-03-06,High Score,high-score,,rare,G,4562,2026-05-29
+tmt,TMNT,2026-03-06,Big Mother Mouser,big-mother-mouser,,rare,,4573,2026-05-29
+tmt,TMNT,2026-03-06,"Michelangelo, Weirdness to 11",michelangelo-weirdness-to-11,,rare,G,4613,2026-05-29
+tmt,TMNT,2026-03-06,Super Shredder,super-shredder,,mythic,B,4864,2026-05-29
+tmt,TMNT,2026-03-06,Splinter's Technique,splinters-technique,,rare,B,5009,2026-05-29
+tmt,TMNT,2026-03-06,Lessons from Life,lessons-from-life,,uncommon,GU,5238,2026-05-29
+tmt,TMNT,2026-03-06,South Wind Avatar,south-wind-avatar,,rare,B,5266,2026-05-29
+tmt,TMNT,2026-03-06,Continue?,continue,,rare,W,5293,2026-05-29
+tmt,TMNT,2026-03-06,"Shredder, Shadow Master",shredder-shadow-master,,rare,B,5306,2026-05-29
+tmt,TMNT,2026-03-06,Turtle Lair,turtle-lair,,uncommon,,5407,2026-05-29
+tmt,TMNT,2026-03-06,"Mona Lisa, Science Geek",mona-lisa-science-geek,,uncommon,G,5608,2026-05-29
+tmt,TMNT,2026-03-06,"Mutagen Man, Living Ooze",mutagen-man-living-ooze,,rare,G,5844,2026-05-29
+tmt,TMNT,2026-03-06,"Raph & Mikey, Troublemakers",raph-mikey-troublemakers,,rare,GR,5924,2026-05-29
+tmt,TMNT,2026-03-06,Frog Butler,frog-butler,,common,G,6151,2026-05-29
+tmt,TMNT,2026-03-06,Ninja Teen,ninja-teen,,rare,B,6461,2026-05-29
+tmt,TMNT,2026-03-06,"Krang, the All-Powerful",krang-the-all-powerful,,rare,U,6514,2026-05-29
+tmt,TMNT,2026-03-06,"Raphael, the Nightwatcher",raphael-the-nightwatcher,,rare,R,6539,2026-05-29
+tmt,TMNT,2026-03-06,"Big Apple, 3 a.m.",big-apple-3-am,,rare,,6563,2026-05-29
+tmt,TMNT,2026-03-06,Chrome Dome,chrome-dome,,rare,,6759,2026-05-29
+tmt,TMNT,2026-03-06,Ravenous Robots,ravenous-robots,,rare,R,6776,2026-05-29
+tmt,TMNT,2026-03-06,"Donatello, the Brains",donatello-the-brains,,mythic,U,6790,2026-05-29
+sos,Strixhaven II,2026-04-24,Erode,erode,,rare,W,1595,2026-07-17
+sos,Strixhaven II,2026-04-24,Flashback,flashback,,rare,R,1698,2026-07-17
+sos,Strixhaven II,2026-04-24,Cauldron of Essence,cauldron-of-essence,,rare,BG,1912,2026-07-17
+sos,Strixhaven II,2026-04-24,Grave Researcher // Reanimate,grave-researcher,,rare,B,1950,2026-07-17
+sos,Strixhaven II,2026-04-24,Scorched Geyser,scorched-geyser,,rare,RU,2024,2026-07-17
+sos,Strixhaven II,2026-04-24,Improvisation Capstone,improvisation-capstone,,mythic,R,2246,2026-07-17
+sos,Strixhaven II,2026-04-24,Resonating Lute,resonating-lute,,rare,RU,2432,2026-07-17
+sos,Strixhaven II,2026-04-24,Studious First-Year // Rampant Growth,studious-first-year,,common,G,2569,2026-07-17
+sos,Strixhaven II,2026-04-24,Emeritus of Woe // Demonic Tutor,emeritus-of-woe,,mythic,B,2653,2026-07-17
+sos,Strixhaven II,2026-04-24,Turbulent Springs,turbulent-springs,,rare,RU,2914,2026-07-17
+sos,Strixhaven II,2026-04-24,Planar Engineering,planar-engineering,,rare,G,2930,2026-07-17
+sos,Strixhaven II,2026-04-24,Germination Practicum,germination-practicum,,mythic,G,2962,2026-07-17
+sos,Strixhaven II,2026-04-24,Turbulent Fen,turbulent-fen,,rare,BG,2965,2026-07-17
+sos,Strixhaven II,2026-04-24,Eclipsed Steppe,eclipsed-steppe,,rare,BW,2984,2026-07-17
+sos,Strixhaven II,2026-04-24,Turbulent Moor,turbulent-moor,,rare,BW,3004,2026-07-17
+sos,Strixhaven II,2026-04-24,Decorum Dissertation,decorum-dissertation,,mythic,B,3113,2026-07-17
+sos,Strixhaven II,2026-04-24,Mana Sculpt,mana-sculpt,,rare,U,3114,2026-07-17
+sos,Strixhaven II,2026-04-24,Tablet of Discovery,tablet-of-discovery,,uncommon,R,3248,2026-07-17
+sos,Strixhaven II,2026-04-24,Scheming Silvertongue // Sign in Blood,scheming-silvertongue,,rare,B,3318,2026-07-17
+sos,Strixhaven II,2026-04-24,Turbulent Steppe,turbulent-steppe,,rare,RW,3319,2026-07-17
+sos,Strixhaven II,2026-04-24,Turbulent Wilderness,turbulent-wilderness,,rare,GU,3361,2026-07-17
+sos,Strixhaven II,2026-04-24,"Prismari, the Inspiration",prismari-the-inspiration,,mythic,RU,3764,2026-07-17
+sos,Strixhaven II,2026-04-24,"Moseo, Vein's New Dean",moseo-veins-new-dean,,rare,B,3841,2026-07-17
+sos,Strixhaven II,2026-04-24,Restoration Seminar,restoration-seminar,,mythic,W,3885,2026-07-17
+sos,Strixhaven II,2026-04-24,Echocasting Symposium,echocasting-symposium,,mythic,U,4032,2026-07-17
+sos,Strixhaven II,2026-04-24,Harmonized Trio // Brainstorm,harmonized-trio,,rare,U,4039,2026-07-17
+sos,Strixhaven II,2026-04-24,Flow State,flow-state,,uncommon,U,4075,2026-07-17
+sos,Strixhaven II,2026-04-24,Stensian Sanguinist // Exsanguinate,stensian-sanguinist,,rare,B,4146,2026-07-17
+sos,Strixhaven II,2026-04-24,Dina's Guidance,dinas-guidance,,rare,BG,4194,2026-07-17
+sos,Strixhaven II,2026-04-24,Mathemagics,mathemagics,,mythic,U,4284,2026-07-17
+msh,Marvel Super Heroes,2026-06-26,The Mind Stone,the-mind-stone,,mythic,W,2996,2026-09-18
+msh,Marvel Super Heroes,2026-06-26,The Ten Rings,the-ten-rings,,mythic,,3737,2026-09-18
+msh,Marvel Super Heroes,2026-06-26,"Mjölnir, Hammer of Thor",mjolnir-hammer-of-thor,,mythic,R,3815,2026-09-18
+msh,Marvel Super Heroes,2026-06-26,"Ultron, Artificial Malevolence",ultron-artificial-malevolence,,mythic,,3970,2026-09-18
+msh,Marvel Super Heroes,2026-06-26,"Shang-Chi, Master of Kung Fu",shang-chi-master-of-kung-fu,,mythic,G,4217,2026-09-18
+msh,Marvel Super Heroes,2026-06-26,"Mole Man, Moloid Master",mole-man-moloid-master,,rare,G,4263,2026-09-18
+msh,Marvel Super Heroes,2026-06-26,Captain America's Shield,captain-americas-shield,,rare,,4642,2026-09-18
+msh,Marvel Super Heroes,2026-06-26,"Mister Fantastic, Reed Richards",mister-fantastic-reed-richards,,uncommon,U,4850,2026-09-18
+msh,Marvel Super Heroes,2026-06-26,Dark Fortress,dark-fortress,,rare,BR,4906,2026-09-18
+msh,Marvel Super Heroes,2026-06-26,Cosmic Cube,cosmic-cube,,mythic,,4936,2026-09-18
+msh,Marvel Super Heroes,2026-06-26,"King T'Challa // Black Panther, Hope Enduring",king-tchalla,,mythic,UW,4971,2026-09-18
+msh,Marvel Super Heroes,2026-06-26,"Shuri, Wakandan Inventor",shuri-wakandan-inventor,,uncommon,U,5003,2026-09-18
+msh,Marvel Super Heroes,2026-06-26,Arc Reactor,arc-reactor,,rare,,5143,2026-09-18
+msh,Marvel Super Heroes,2026-06-26,Gleaming Bastion,gleaming-bastion,,rare,UW,5470,2026-09-18
+msh,Marvel Super Heroes,2026-06-26,Hex Magic,hex-magic,,uncommon,R,5509,2026-09-18
+msh,Marvel Super Heroes,2026-06-26,The Unbeatable Squirrel Girl,the-unbeatable-squirrel-girl,,rare,G,5581,2026-09-18
+msh,Marvel Super Heroes,2026-06-26,Hidden Lair,hidden-lair,,rare,BU,5878,2026-09-18
+msh,Marvel Super Heroes,2026-06-26,Gathering Place,gathering-place,,rare,GW,6168,2026-09-18
+msh,Marvel Super Heroes,2026-06-26,"Captain America, Living Legend",captain-america-living-legend,,uncommon,UW,6390,2026-09-18
+msh,Marvel Super Heroes,2026-06-26,Training Compound,training-compound,,rare,GR,6449,2026-09-18
+msh,Marvel Super Heroes,2026-06-26,Avengers Tower,avengers-tower,,uncommon,,6661,2026-09-18
+msh,Marvel Super Heroes,2026-06-26,The Vision,the-vision,,rare,,6680,2026-09-18
+msh,Marvel Super Heroes,2026-06-26,World War Hulk,world-war-hulk,,rare,G,6695,2026-09-18
+msh,Marvel Super Heroes,2026-06-26,Jennifer Walters // The Sensational She-Hulk,jennifer-walters,,mythic,GW,6738,2026-09-18
+msh,Marvel Super Heroes,2026-06-26,Loki's Scepter,lokis-scepter,,rare,R,6812,2026-09-18
+msh,Marvel Super Heroes,2026-06-26,"Iron Man, Armored Avenger",iron-man-armored-avenger,,rare,U,6950,2026-09-18
+msh,Marvel Super Heroes,2026-06-26,Molecule Man,molecule-man,,rare,,7106,2026-09-18
+msh,Marvel Super Heroes,2026-06-26,Vision of Love,vision-of-love,,common,R,7122,2026-09-18
+msh,Marvel Super Heroes,2026-06-26,Villainous Hideout,villainous-hideout,,uncommon,,7255,2026-09-18
+msh,Marvel Super Heroes,2026-06-26,Baxter Building,baxter-building,,uncommon,,7365,2026-09-18
+hob,The Hobbit,2026-08-14,Gleaming Splendor,gleaming-splendor,,mythic,W,1608,2026-11-06
+hob,The Hobbit,2026-08-14,The Queen of Dale,the-queen-of-dale,,mythic,W,2656,2026-11-06
+hob,The Hobbit,2026-08-14,Wizard's Staff,wizards-staff,,rare,U,2680,2026-11-06
+hob,The Hobbit,2026-08-14,Smaug the Magnificent,smaug-the-magnificent,,mythic,R,3028,2026-11-06
+hob,The Hobbit,2026-08-14,Belladonna Took,belladonna-took,,rare,W,3451,2026-11-06
+hob,The Hobbit,2026-08-14,Radagast of Rhosgobel,radagast-of-rhosgobel,,rare,G,3682,2026-11-06
+hob,The Hobbit,2026-08-14,Bilbo's Gambit,bilbos-gambit,,rare,W,4033,2026-11-06
+hob,The Hobbit,2026-08-14,"Orcrist, Goblin-cleaver",orcrist-goblin-cleaver,,mythic,,4050,2026-11-06
+hob,The Hobbit,2026-08-14,My Precious // Allure of Power,my-precious,,rare,B,4629,2026-11-06
+hob,The Hobbit,2026-08-14,Troop of Ponies,troop-of-ponies,,uncommon,,4665,2026-11-06
+hob,The Hobbit,2026-08-14,"Smaug, Wicked Worm",smaug-wicked-worm,,rare,BR,5100,2026-11-06
+hob,The Hobbit,2026-08-14,The Arkenstone // Seek the Heart,the-arkenstone,,mythic,W,5381,2026-11-06
+hob,The Hobbit,2026-08-14,Dancing from Dark to Dawn,dancing-from-dark-to-dawn,,mythic,G,5705,2026-11-06
+hob,The Hobbit,2026-08-14,Kíli the Resourceful,kili-the-resourceful,,rare,W,5888,2026-11-06
+hob,The Hobbit,2026-08-14,Hobbit Hole,hobbit-hole,,common,,6054,2026-11-06
+hob,The Hobbit,2026-08-14,Dragon-Cursed Halls,dragon-cursed-halls,,rare,,6184,2026-11-06
+hob,The Hobbit,2026-08-14,"Bard, King of Dale",bard-king-of-dale,,mythic,UW,6333,2026-11-06
+hob,The Hobbit,2026-08-14,Through the Forest Gate,through-the-forest-gate,,rare,G,6368,2026-11-06
+hob,The Hobbit,2026-08-14,Fateful Discovery,fateful-discovery,,mythic,U,6389,2026-11-06
+hob,The Hobbit,2026-08-14,The Misty Mountains Cold,the-misty-mountains-cold,,rare,R,6794,2026-11-06
+hob,The Hobbit,2026-08-14,The Lonely Mountain,the-lonely-mountain,,rare,R,6978,2026-11-06
+hob,The Hobbit,2026-08-14,Elven Passage,elven-passage,,rare,,7045,2026-11-06
+hob,The Hobbit,2026-08-14,Glóin the Mighty // Easy Pickings,gloin-the-mighty,,uncommon,R,7351,2026-11-06
+hob,The Hobbit,2026-08-14,Beorn the Fierce,beorn-the-fierce,,mythic,G,7361,2026-11-06
+hob,The Hobbit,2026-08-14,"Gandalf, Goblins' Bane // Flameshape",gandalf-goblins-bane,,mythic,R,7397,2026-11-06
+hob,The Hobbit,2026-08-14,Necklace of Girion,necklace-of-girion,,rare,G,7415,2026-11-06
+hob,The Hobbit,2026-08-14,The Sackville-Bagginses,the-sackville-bagginses,,rare,B,7527,2026-11-06
+hob,The Hobbit,2026-08-14,The Master of Lake-town,the-master-of-lake-town,,rare,B,7550,2026-11-06
+hob,The Hobbit,2026-08-14,"Glamdring, Foe-hammer // Gleam of Death",glamdring-foe-hammer,,rare,U,7864,2026-11-06
+hob,The Hobbit,2026-08-14,"Bofur, Reliable Guardian // Concerted Care",bofur-reliable-guardian,,uncommon,W,7946,2026-11-06
+fra,Reality Fracture,2026-10-02,Geist of Saint Thalia,geist-of-saint-thalia,,uncommon,U,3629,2026-12-25
+fra,Reality Fracture,2026-10-02,"Avacyn, Angel of Horror",avacyn-angel-of-horror,,rare,B,3935,2026-12-25
+fra,Reality Fracture,2026-10-02,"The Theorist, Jace Beleren",the-theorist-jace-beleren,,mythic,U,4262,2026-12-25
+fra,Reality Fracture,2026-10-02,"Samut, Hazoret's Champion",samut-hazorets-champion,,rare,R,4778,2026-12-25
+fra,Reality Fracture,2026-10-02,Liliana the Faultless,liliana-the-faultless,,rare,W,5464,2026-12-25
+fra,Reality Fracture,2026-10-02,Darksteel Angel,darksteel-angel,,rare,,5553,2026-12-25
+fra,Reality Fracture,2026-10-02,Turbulent Shore,turbulent-shore,,rare,UW,5578,2026-12-25
+fra,Reality Fracture,2026-10-02,Turbulent Wetlands,turbulent-wetlands,,rare,BU,5638,2026-12-25
+fra,Reality Fracture,2026-10-02,Turbulent Crater,turbulent-crater,,rare,BR,6053,2026-12-25
+fra,Reality Fracture,2026-10-02,"Samut, Tyrant of Naktamun",samut-tyrant-of-naktamun,,rare,U,6157,2026-12-25
+fra,Reality Fracture,2026-10-02,Hall of Echoes,hall-of-echoes,,rare,,6188,2026-12-25
+fra,Reality Fracture,2026-10-02,"Pia, Aether Ascetic",pia-aether-ascetic,,uncommon,G,6192,2026-12-25
+fra,Reality Fracture,2026-10-02,Flickering Hound,flickering-hound,,rare,W,6281,2026-12-25
+fra,Reality Fracture,2026-10-02,Craterclaw Colossus,craterclaw-colossus,,mythic,R,6910,2026-12-25
+fra,Reality Fracture,2026-10-02,"Ob Nixilis, the Ascended",ob-nixilis-the-ascended,,rare,W,6964,2026-12-25
+fra,Reality Fracture,2026-10-02,"Jace, Multiverse Architect",jace-multiverse-architect,,mythic,BRUW,7040,2026-12-25
+fra,Reality Fracture,2026-10-02,Verdant Kraken,verdant-kraken,,rare,G,7056,2026-12-25
+fra,Reality Fracture,2026-10-02,"Memnarch, the Warden",memnarch-the-warden,,rare,,7113,2026-12-25
+fra,Reality Fracture,2026-10-02,Hexhaven Invigorator,hexhaven-invigorator,,mythic,G,7144,2026-12-25
+fra,Reality Fracture,2026-10-02,Ghalta the Unstoppable,ghalta-the-unstoppable,,uncommon,G,7296,2026-12-25
+fra,Reality Fracture,2026-10-02,"Emrakul, the Exigent Doom",emrakul-the-exigent-doom,,mythic,,7363,2026-12-25
+fra,Reality Fracture,2026-10-02,Ajani Unrelenting,ajani-unrelenting,,mythic,R,7693,2026-12-25
+fra,Reality Fracture,2026-10-02,"Niv-Mizzet, Ghost Counsel",niv-mizzet-ghost-counsel,,rare,BW,7774,2026-12-25
+fra,Reality Fracture,2026-10-02,Draconic Visitor,draconic-visitor,,rare,R,7868,2026-12-25
+fra,Reality Fracture,2026-10-02,"Omnath, Locus of the Void",omnath-locus-of-the-void,,rare,,7920,2026-12-25
+fra,Reality Fracture,2026-10-02,Sanctum Lurker,sanctum-lurker,,rare,B,8128,2026-12-25
+fra,Reality Fracture,2026-10-02,Loyal Tutor,loyal-tutor,,rare,W,8166,2026-12-25
+fra,Reality Fracture,2026-10-02,"Chandra, Chill of Compliance",chandra-chill-of-compliance,,mythic,U,8217,2026-12-25
+fra,Reality Fracture,2026-10-02,Ajani Resolute,ajani-resolute,,mythic,W,8256,2026-12-25
+fra,Reality Fracture,2026-10-02,Kindred Judgment,kindred-judgment,,rare,W,8668,2026-12-25
+trk,Star Trek,2026-11-13,Deep Space 9,deep-space-9,,mythic,,14712,2027-02-05
+trk,Star Trek,2026-11-13,Type-03 Borg Vessel,type-03-borg-vessel,,rare,W,17013,2027-02-05
+trk,Star Trek,2026-11-13,"One, Borg Evolved",one-borg-evolved,,rare,BUW,17243,2027-02-05
+trk,Star Trek,2026-11-13,Starship Enterprise,starship-enterprise,,rare,,17497,2027-02-05
+trk,Star Trek,2026-11-13,Locutus of Borg,locutus-of-borg,,mythic,BUW,17498,2027-02-05
+trk,Star Trek,2026-11-13,Co-Option Adjutant,co-option-adjutant,,rare,U,17823,2027-02-05
+trk,Star Trek,2026-11-13,The Borg Queen,the-borg-queen,,mythic,BUW,17833,2027-02-05
+trk,Star Trek,2026-11-13,"U.S.S. Enterprise-D, Galaxy-Class",uss-enterprise-d-galaxy-class,,rare,,17876,2027-02-05
+trk,Star Trek,2026-11-13,Dr. Beverly Crusher,dr-beverly-crusher,,mythic,W,17912,2027-02-05
+trk,Star Trek,2026-11-13,Command Subadjunct,command-subadjunct,,uncommon,W,17950,2027-02-05
+trk,Star Trek,2026-11-13,Crystalline Entity,crystalline-entity,,mythic,,18031,2027-02-05
+trk,Star Trek,2026-11-13,Emergency Regeneration,emergency-regeneration,,rare,W,18230,2027-02-05
+trk,Star Trek,2026-11-13,"Jurati, Cordial Queen",jurati-cordial-queen,,rare,UW,18263,2027-02-05
+trk,Star Trek,2026-11-13,Shore Leave Planet,shore-leave-planet,,rare,U,18292,2027-02-05
+trk,Star Trek,2026-11-13,Battle of Wolf 359,battle-of-wolf-359,,rare,B,18500,2027-02-05
+trk,Star Trek,2026-11-13,Borg Scout Sphere,borg-scout-sphere,,rare,U,18564,2027-02-05
+trk,Star Trek,2026-11-13,The Unicomplex,the-unicomplex,,rare,B,18667,2027-02-05
+trk,Star Trek,2026-11-13,"Hugh, First of Many",hugh-first-of-many,,rare,BUW,18727,2027-02-05
+trk,Star Trek,2026-11-13,Captain Kathryn Janeway,captain-kathryn-janeway,,mythic,G,18912,2027-02-05
+trk,Star Trek,2026-11-13,"Mr. Spock, Science Officer",mr-spock-science-officer,,mythic,U,18974,2027-02-05
+trk,Star Trek,2026-11-13,Ambulatory Reactor,ambulatory-reactor,,rare,U,19029,2027-02-05
+trk,Star Trek,2026-11-13,Primary Unimatrix Adjunct,primary-unimatrix-adjunct,,rare,W,19076,2027-02-05
+trk,Star Trek,2026-11-13,Conquest Mission,conquest-mission,,uncommon,W,19124,2027-02-05
+trk,Star Trek,2026-11-13,Queen's Diamond,queens-diamond,,rare,,19307,2027-02-05
+trk,Star Trek,2026-11-13,Class-4 Tactical Cube,class-4-tactical-cube,,rare,,19369,2027-02-05
+trk,Star Trek,2026-11-13,Federation Outpost,federation-outpost,,rare,W,19463,2027-02-05
+trk,Star Trek,2026-11-13,Extraction Integrant,extraction-integrant,,rare,B,19492,2027-02-05
+trk,Star Trek,2026-11-13,Captain Jean-Luc Picard,captain-jean-luc-picard,,mythic,W,19502,2027-02-05
+trk,Star Trek,2026-11-13,"Locutus, the One Who Speaks",locutus-the-one-who-speaks,,uncommon,BW,19528,2027-02-05
+trk,Star Trek,2026-11-13,Borg Cube,borg-cube,,mythic,BW,19698,2027-02-05
+sld,Secret Lair Drop,2026-11-30,Shai-Hulud,shai-hulud,155ee70b-898c-472f-a5e7-71f14da94894,mythic,G,19581,2027-02-22
+sld,Secret Lair Drop,2026-11-30,Princess Irulan Corrino,princess-irulan-corrino,85f20d9d-588a-4b18-8cc3-3796150630ba,mythic,BUW,19237,2027-02-22
+sld,Secret Lair Drop,2026-11-30,"Muad'Dib, Prophet Foretold",muaddib-prophet-foretold,61a6317a-6abb-4899-a7e4-36035042f8e4,mythic,GRU,18662,2027-02-22
+sld,Secret Lair Drop,2026-11-30,"Mohiam, Imperial Truthsayer",mohiam-imperial-truthsayer,6d920b96-eb3e-447a-b6c1-34c3d9cb1403,mythic,BU,24740,2027-02-22
+sld,Secret Lair Drop,2026-11-30,"Chani, Blade of Sietch Tabr",chani-blade-of-sietch-tabr,029f91b8-f5da-4ebb-835d-b6e42cffceaa,mythic,GR,19645,2027-02-22
+sld,Secret Lair Drop,2026-11-30,Baron Vladimir Harkonnen,baron-vladimir-harkonnen,24e3d781-88a2-485f-b86a-3078594ba331,mythic,BRU,29378,2027-02-22
+sld,Secret Lair Drop,2026-11-30,Padishah Emperor Shaddam IV,padishah-emperor-shaddam-iv,9726cf0e-5fd2-4699-8192-2fafa2b36963,mythic,B,25938,2027-02-22
+sld,Secret Lair Drop,2026-11-30,Reverend Mother Jessica,reverend-mother-jessica,eb947d87-fa06-438c-93d2-7d681468b2f1,mythic,U,23027,2027-02-22
+sld,Secret Lair Drop,2026-11-30,"Paul Atreides, Ducal Heir",paul-atreides-ducal-heir,c23ecf92-eda4-43b3-a5e7-7235b936b02b,mythic,W,28557,2027-02-22
+trk,Star Trek,2026-11-13,Vulcan,vulcan,c7b6bc1f-9161-415e-a097-d9c8cd81d4ae,common,UW,17960,2027-02-05
+trk,Star Trek,2026-11-13,Unexplored Territory,unexplored-territory,6e5d4bbd-4999-4acd-8775-25e02d901035,common,,18862,2027-02-05
+trk,Star Trek,2026-11-13,Temporal Anomaly,temporal-anomaly,cf0d1859-699e-47d4-bc91-7c5ff61fabe9,uncommon,G,21117,2027-02-05
+trk,Star Trek,2026-11-13,Subspace Anomaly,subspace-anomaly,1a28a83a-de27-4aaa-b35f-1e7075fc1e43,uncommon,W,21096,2027-02-05
+trk,Star Trek,2026-11-13,Starfleet Academy,starfleet-academy,de8ebef9-fa0e-42df-a1bc-5c4b86d1bdd1,mythic,,19175,2027-02-05
+trk,Star Trek,2026-11-13,Spatial Anomaly,spatial-anomaly,a4f31512-a91c-42e0-9929-5069386c3c71,uncommon,R,24058,2027-02-05
+trk,Star Trek,2026-11-13,Romulus,romulus,14c4ad24-7f38-409b-8ef0-341f233982da,common,BU,22880,2027-02-05
+trk,Star Trek,2026-11-13,Risa,risa,365a4644-74f4-4af9-81ab-0d328ca5edce,common,GW,18403,2027-02-05
+trk,Star Trek,2026-11-13,Quark's Bar,quarks-bar,800d0f33-31c9-43da-a649-8860646eca1f,rare,R,13735,2027-02-05
+trk,Star Trek,2026-11-13,Qo'noS,qonos,cab718af-8e6f-4766-856e-3a61ba98f94d,common,BR,23148,2027-02-05
+trk,Star Trek,2026-11-13,Q Continuum,q-continuum,457cf958-8129-4bf6-b4d5-211eb8c58763,rare,G,16247,2027-02-05
+trk,Star Trek,2026-11-13,Orion,orion,47e3aa22-8806-408f-b93e-0d0b800866f6,common,GR,23129,2027-02-05
+trk,Star Trek,2026-11-13,Ni'Var Science Academy,nivar-science-academy,45bf09bb-4141-4166-bdae-6dac39e7f316,rare,U,13542,2027-02-05
+trk,Star Trek,2026-11-13,Gaseous Anomaly,gaseous-anomaly,1fb736bf-c9bd-45ab-86ce-7f138f1724b2,uncommon,U,21480,2027-02-05
+trk,Star Trek,2026-11-13,Ferenginar,ferenginar,2e0753ad-7f76-4d26-8e87-6f201378f333,common,BG,22300,2027-02-05
+trk,Star Trek,2026-11-13,"Earth, Sector 001",earth-sector-001,c75d87b0-7de9-4c50-b781-9749d67c1e07,common,GU,18272,2027-02-05
+trk,Star Trek,2026-11-13,Cardassia Prime,cardassia-prime,aff720b4-b8ef-46ea-9a3d-e101999e6526,common,BW,21175,2027-02-05
+trk,Star Trek,2026-11-13,Bajor,bajor,93d7f6e7-b6b0-48f3-891a-73970826af3b,common,RW,21330,2027-02-05
+trk,Star Trek,2026-11-13,Artificial Anomaly,artificial-anomaly,7e550295-eaf4-4962-bc52-261d7c2d71ae,uncommon,B,22462,2027-02-05
+trk,Star Trek,2026-11-13,Andoria,andoria,79134f5e-94db-4a40-ba75-2569b839cf35,common,RU,21426,2027-02-05
+trk,Star Trek,2026-11-13,Warp Core,warp-core,6a2df97a-341d-4bc4-9f5c-661b6ca78fd0,common,,18684,2027-02-05
+trk,Star Trek,2026-11-13,"U.S.S. Cerritos, Following Up",uss-cerritos-following-up,472eac8f-2b82-4fa9-a40c-af11ec40f19e,uncommon,,20768,2027-02-05
+trk,Star Trek,2026-11-13,Type-2 Phaser,type-2-phaser,9d4d3682-e904-412d-b8ae-734962865dfb,uncommon,,27540,2027-02-05
+trk,Star Trek,2026-11-13,Tricorder,tricorder,1385679f-bdcd-4d7e-8266-1df0e36cc2da,common,,24788,2027-02-05
+trk,Star Trek,2026-11-13,"Tea, Earl Grey, Hot",tea-earl-grey-hot,6f2e8083-29af-4cdb-a2cb-216b2f3f5616,common,,22309,2027-02-05
+trk,Star Trek,2026-11-13,Sickbay,sickbay,1d4163d9-ca02-4f25-9f53-01f6d7cc4b70,uncommon,,23003,2027-02-05
+trk,Star Trek,2026-11-13,Replicator,replicator,a91b8eb4-d4f7-4e24-ae49-1f51e610c7ca,rare,,15408,2027-02-05
+trk,Star Trek,2026-11-13,Isolinear Processor,isolinear-processor,ef5d7b38-b782-4fb0-b6cd-3da36995ab39,uncommon,,22987,2027-02-05
+trk,Star Trek,2026-11-13,The Holodeck,the-holodeck,ecf28b5d-a719-47d4-8ad9-d24b6297ebde,rare,,21865,2027-02-05
+trk,Star Trek,2026-11-13,Cybernetic Specialist,cybernetic-specialist,9fc49a69-f80c-478f-b237-66f155c0c09a,common,,25964,2027-02-05
+trk,Star Trek,2026-11-13,Combadge,combadge,ccd0e613-17c1-4a97-b519-de0376d596f0,uncommon,,22870,2027-02-05
+trk,Star Trek,2026-11-13,Class-F Shuttlecraft,class-f-shuttlecraft,4ccc91f2-4d6e-4d64-b438-3d8b4361040a,common,,17005,2027-02-05
+trk,Star Trek,2026-11-13,"Zero, Incorporeal Sensate",zero-incorporeal-sensate,746e494e-fdc4-415e-8a82-d35e11ebeccb,uncommon,BW,31465,2027-02-05
+trk,Star Trek,2026-11-13,Year of Hell,year-of-hell,83f426db-3b25-4407-afd0-0465e3900c24,rare,RU,26229,2027-02-05
+trk,Star Trek,2026-11-13,"Worf, Honor-Bound Warrior",worf-honor-bound-warrior,2ecda53d-ac24-4b28-aed8-2a5fb1449f85,uncommon,RW,25712,2027-02-05
+trk,Star Trek,2026-11-13,"Vash, Freelance Archaeologist",vash-freelance-archaeologist,ec5a9dde-b89d-4c54-8563-4a7170f5cefd,uncommon,BG,23843,2027-02-05
+trk,Star Trek,2026-11-13,The Traveler,the-traveler,b61718eb-dc6a-4199-b7c7-42eccf4158e8,uncommon,GU,25738,2027-02-05
+trk,Star Trek,2026-11-13,"Spock, Always Your Friend",spock-always-your-friend,bdfe5809-17d4-4239-a9ee-6accdef99035,uncommon,RU,28837,2027-02-05
+trk,Star Trek,2026-11-13,Seven of Nine,seven-of-nine,3c037865-d38c-48da-aee9-308975e12638,uncommon,BU,20993,2027-02-05
+trk,Star Trek,2026-11-13,"Sarek, Federation Ambassador",sarek-federation-ambassador,72c51539-5f15-4636-8cb8-b688cf53f431,rare,GUW,24511,2027-02-05
+trk,Star Trek,2026-11-13,"Phlox, Unorthodox Doctor",phlox-unorthodox-doctor,b04cb333-ca7a-464f-a084-03cf8f468baf,uncommon,GW,23852,2027-02-05
+trk,Star Trek,2026-11-13,"Nog, Ambitious Cadet",nog-ambitious-cadet,5a8ae1c0-1935-4d03-aa94-9e9088650821,rare,BG,22982,2027-02-05
+trk,Star Trek,2026-11-13,Mirror Universe Intrusion,mirror-universe-intrusion,007d08e8-4db2-47d1-ba39-8bb8efa491a1,rare,BU,26429,2027-02-05
+trk,Star Trek,2026-11-13,"L'Rell, Fierce Visionary",lrell-fierce-visionary,ea684e78-483c-4b89-b184-b2aeede83cc7,uncommon,BR,22866,2027-02-05
+trk,Star Trek,2026-11-13,"Lore, Positronic Provocateur",lore-positronic-provocateur,ee712451-01de-4486-9048-fafb5aa5a584,uncommon,BU,28919,2027-02-05
+trk,Star Trek,2026-11-13,Live Long and Prosper,live-long-and-prosper,ff6bc9f5-5a83-42d9-b1a4-f0979aed28ad,rare,UW,20849,2027-02-05
+trk,Star Trek,2026-11-13,"Kirk, Commanding Officer",kirk-commanding-officer,e85ad29a-ebd6-4f81-af99-556deaedbfe0,uncommon,RW,26134,2027-02-05
+trk,Star Trek,2026-11-13,"Kira Nerys, Firebrand",kira-nerys-firebrand,ff9f5bbb-43c4-481e-9bd7-db9f246355ae,rare,RW,22609,2027-02-05
+trk,Star Trek,2026-11-13,The Inner Light,the-inner-light,0de3aad2-5f4c-4437-b0b3-4b867309528d,rare,GW,25963,2027-02-05
+trk,Star Trek,2026-11-13,Hit It!,hit-it,62361438-3da4-4ce9-95b8-fc361b824f58,rare,GR,16882,2027-02-05
+trk,Star Trek,2026-11-13,"Hemmer, Fixing What Is Broken",hemmer-fixing-what-is-broken,83d8e98d-ab97-40b1-820a-2d193a5ed261,uncommon,UW,21847,2027-02-05
+trk,Star Trek,2026-11-13,"Gray and Adira, Forever Joined",gray-and-adira-forever-joined,34a39862-c18b-4c1b-8920-207627c40934,uncommon,RU,25620,2027-02-05
+trk,Star Trek,2026-11-13,"Gowron, Eager for Battle",gowron-eager-for-battle,40616029-e1a8-4e7c-bc7b-e381779c57cc,rare,BR,25244,2027-02-05
+trk,Star Trek,2026-11-13,"D'Vana Tendi, Optimistic Ensign",dvana-tendi-optimistic-ensign,6bb42689-b169-43cb-b787-f0e348063cd6,uncommon,GU,26629,2027-02-05
+trk,Star Trek,2026-11-13,The Duras Sisters,the-duras-sisters,03973bad-1b3c-4488-a23e-232b192c95cc,uncommon,BR,26989,2027-02-05
+trk,Star Trek,2026-11-13,"The Doctor, EMH",the-doctor-emh,3b04f5b9-40d9-49aa-a38d-0f946401263c,uncommon,GW,26675,2027-02-05
+trk,Star Trek,2026-11-13,"Dathon, His Heart Open",dathon-his-heart-open,8de259a9-99d0-4f07-8dbc-f065e3af352b,rare,GRU,21373,2027-02-05
+trk,Star Trek,2026-11-13,"Daniels, Temporal Agent",daniels-temporal-agent,2e44a02f-af94-4696-b979-cdf68285c87a,uncommon,BG,31512,2027-02-05
+trk,Star Trek,2026-11-13,"Dal R'El, Augment Orphan",dal-rel-augment-orphan,7cecf129-3df9-4ebf-b194-28d1b34faaab,uncommon,GR,16599,2027-02-05
+trk,Star Trek,2026-11-13,Constable Odo,constable-odo,74b58f31-7634-4b51-a900-6fbfccfb3cd2,uncommon,UW,25959,2027-02-05
+trk,Star Trek,2026-11-13,"Cleveland Booker, Empath",cleveland-booker-empath,b80879d3-5abd-47e5-8b8c-61db120854e4,uncommon,GR,25130,2027-02-05
+trk,Star Trek,2026-11-13,The City on the Edge of Forever,the-city-on-the-edge-of-forever,47c9ef8c-7ba7-4702-bd8c-5fedc59c8166,rare,BW,28183,2027-02-05
+trk,Star Trek,2026-11-13,All Good Things...,all-good-things,61dc9770-1e29-49fa-a31b-b63b5f0496fb,rare,GU,29359,2027-02-05
+trk,Star Trek,2026-11-13,Xindi Surveyors,xindi-surveyors,5fdff691-686d-4ce0-bd12-eea676a648b4,common,G,26933,2027-02-05
+trk,Star Trek,2026-11-13,Xenobotanist,xenobotanist,a9df60bf-f327-4d50-ab4d-99324fc2dcfe,common,G,23492,2027-02-05
+trk,Star Trek,2026-11-13,Warp Speed,warp-speed,5a824931-2b65-42b1-8653-d4313a6693d2,uncommon,GU,17517,2027-02-05
+trk,Star Trek,2026-11-13,"U.S.S. Voyager, Lone Wanderer",uss-voyager-lone-wanderer,33e8904a-9285-4031-900c-0a5c8f0bf6c0,uncommon,G,16367,2027-02-05
+trk,Star Trek,2026-11-13,"U.S.S. Discovery, at Black Alert",uss-discovery-at-black-alert,13dbfe3f-1e04-4c4f-953c-7c949dba9d33,rare,G,15216,2027-02-05
+trk,Star Trek,2026-11-13,Test of Courage,test-of-courage,101b2387-58a1-4ef9-8395-0024713e217b,uncommon,G,23276,2027-02-05
+trk,Star Trek,2026-11-13,Temporal Conqueror,temporal-conqueror,306002e6-d68d-47ad-879b-e6060efebeff,common,G,29561,2027-02-05
+trk,Star Trek,2026-11-13,Syndicate Liquidators,syndicate-liquidators,2f32de5c-4d85-42bc-b1bf-f762a46e5efc,uncommon,G,21749,2027-02-05
+trk,Star Trek,2026-11-13,"Sylvia Tilly, Joy of Discovery",sylvia-tilly-joy-of-discovery,d4c1dbc8-23d8-49e0-bc2d-d005e9215172,uncommon,G,30982,2027-02-05
+trk,Star Trek,2026-11-13,Support Mission,support-mission,59a4c4cf-07b4-4009-bbea-7da7b31f09a1,uncommon,G,22433,2027-02-05
+trk,Star Trek,2026-11-13,Stable Wormhole,stable-wormhole,dba55309-cb21-42db-8968-8da07227a1be,rare,G,14389,2027-02-05
+trk,Star Trek,2026-11-13,Species 8472,species-8472,645a5619-d0b2-4153-aae0-ca2adc6f5e3d,uncommon,G,28891,2027-02-05
+trk,Star Trek,2026-11-13,Saurian Explorer,saurian-explorer,00f4cab8-b135-4118-8e3a-92097178abb6,common,G,24901,2027-02-05
+trk,Star Trek,2026-11-13,"Saru, Unthreatened",saru-unthreatened,b6a21e53-6f62-4874-b9cc-84ae177a0da6,uncommon,G,28939,2027-02-05
+trk,Star Trek,2026-11-13,"Rok-Tahk, Budding Scientist",rok-tahk-budding-scientist,ef919269-043f-45ab-a5da-403cdaa4da23,mythic,G,21842,2027-02-05
+trk,Star Trek,2026-11-13,Photosynthetic Physician,photosynthetic-physician,08787942-456f-4c71-a821-1c90b5639ca1,common,G,30984,2027-02-05
+trk,Star Trek,2026-11-13,"Neelix, Moral Support",neelix-moral-support,7fba522b-a292-4d1f-9999-f787ba2d5fd1,uncommon,G,28936,2027-02-05
+trk,Star Trek,2026-11-13,Mugato,mugato,eb9a3b52-62ad-467f-b62a-0273ceee48e5,uncommon,G,24005,2027-02-05
+trk,Star Trek,2026-11-13,Moopsy,moopsy,89b9efc8-d1cd-4b2a-acf3-4f0dd1629167,common,G,25453,2027-02-05
+trk,Star Trek,2026-11-13,MACO Strike Team,maco-strike-team,0d60cfb1-dd77-4013-b862-41e95fdb53ae,rare,G,30032,2027-02-05
+trk,Star Trek,2026-11-13,"Jake Sisko, War Correspondent",jake-sisko-war-correspondent,f0c1c97f-b8e1-49ec-b369-3d2694c33f29,uncommon,G,23585,2027-02-05
+trk,Star Trek,2026-11-13,"Jadzia Dax, Living Legacy",jadzia-dax-living-legacy,67601646-f906-4824-9269-3cf89766d25f,mythic,G,16321,2027-02-05
+trk,Star Trek,2026-11-13,"I'm a Doctor, Not a . . .",im-a-doctor-not-a,ad1d8eca-e3bf-479f-a442-bcd8c31bfe7f,common,G,26233,2027-02-05
+trk,Star Trek,2026-11-13,Hologram Stalker,hologram-stalker,8f91e7aa-a2d4-42ed-a959-3acd621679a5,uncommon,G,29466,2027-02-05
+trk,Star Trek,2026-11-13,Holo-Engineer,holo-engineer,0d830d0c-3339-49cc-8527-4f4edf787925,rare,G,29431,2027-02-05
+trk,Star Trek,2026-11-13,Genesis Device,genesis-device,bb86849c-fdec-4ca5-a8c0-ed682d921759,rare,G,14616,2027-02-05
+trk,Star Trek,2026-11-13,First Contact,first-contact,81229e0a-8413-40cf-8087-9d580cbb21c3,common,G,27214,2027-02-05
+trk,Star Trek,2026-11-13,Final Frontier,final-frontier,26f7e903-2a00-4878-b8b7-d5abe35c9526,common,G,20011,2027-02-05
+trk,Star Trek,2026-11-13,"Dr. Leonard ""Bones"" McCoy",dr-leonard-bones-mccoy,0157faee-f307-43c0-b308-bbf36ce02e32,rare,G,21050,2027-02-05
+trk,Star Trek,2026-11-13,Dr. Joseph M'Benga,dr-joseph-mbenga,046c4052-4c3c-4207-b44e-e9a98a8c017f,mythic,G,14172,2027-02-05
+trk,Star Trek,2026-11-13,Dominion Supervisor,dominion-supervisor,d151c8ed-58bf-4b82-a993-1d81f789aa0e,common,G,22081,2027-02-05
+trk,Star Trek,2026-11-13,Dominion Assault Force,dominion-assault-force,b093916c-cc0a-4b3b-9de6-8a2db53cdfe0,common,G,30828,2027-02-05
+trk,Star Trek,2026-11-13,"David and Carol Marcus, Creators",david-and-carol-marcus-creators,15885e58-76a9-49fa-ae67-a0482aacd81c,uncommon,G,22709,2027-02-05
+trk,Star Trek,2026-11-13,Dathon and Picard at El-Adrel,dathon-and-picard-at-el-adrel,76b7e1ee-43f0-4b56-822a-71b064c9201b,common,G,24815,2027-02-05
+trk,Star Trek,2026-11-13,"Culber and Stamets, Star-Crossed",culber-and-stamets-star-crossed,5b8e8ef2-2f04-4485-ae12-08f52dac81a2,uncommon,G,28285,2027-02-05
+trk,Star Trek,2026-11-13,Common Goal,common-goal,d4030d30-4c24-458c-87a9-c2f80bb68d27,common,G,27531,2027-02-05
+trk,Star Trek,2026-11-13,Cold-Blooded Crew,cold-blooded-crew,d5e9b04f-4a97-4da1-bf86-3715fc75ab23,common,G,27665,2027-02-05
+trk,Star Trek,2026-11-13,"Captain Pike, Fullness of Time",captain-pike-fullness-of-time,745633e6-8635-4d99-8a4e-edc5d500bb3d,rare,G,19834,2027-02-05
+trk,Star Trek,2026-11-13,Captain Jonathan Archer,captain-jonathan-archer,85df3564-5134-4dc2-9021-40ec84ee6d08,rare,G,24684,2027-02-05
+trk,Star Trek,2026-11-13,Branching Timeline,branching-timeline,6e13c619-706d-4c77-bc7d-187df0fd054a,rare,G,20507,2027-02-05
+trk,Star Trek,2026-11-13,Astute Terraformer,astute-terraformer,c5a7a82e-3c13-4fa1-8bf5-bb85b2890f75,common,G,31320,2027-02-05
+trk,Star Trek,2026-11-13,Amok Time,amok-time,98a752ff-f041-4032-9f3f-c6c4007f10f1,uncommon,G,25213,2027-02-05
+trk,Star Trek,2026-11-13,Adversary by Algorithm,adversary-by-algorithm,37f3eda9-3242-4d62-846f-935543d8f4fd,uncommon,G,32042,2027-02-05
+trk,Star Trek,2026-11-13,The Wrath of Khan,the-wrath-of-khan,22249955-0741-470e-bc2b-f32d4510849b,rare,R,24733,2027-02-05
+trk,Star Trek,2026-11-13,"Worf, Intelligence Contractor",worf-intelligence-contractor,dfff6f8f-b038-4619-8190-7a6918afab1e,rare,R,21974,2027-02-05
+trk,Star Trek,2026-11-13,"Will Riker, First in the Field",will-riker-first-in-the-field,7c1fd7c6-2f3d-496f-9f09-660a13ef923f,rare,R,18073,2027-02-05
+trk,Star Trek,2026-11-13,Transporter Malfunction,transporter-malfunction,6eb9865e-513c-43c6-81e1-6ad000e9c48e,uncommon,R,30831,2027-02-05
+trk,Star Trek,2026-11-13,Test of Identity,test-of-identity,8cb700bb-daa5-4a26-bb84-e22bc11bdaff,uncommon,R,25071,2027-02-05
+trk,Star Trek,2026-11-13,"Tasha Yar, Out of Time",tasha-yar-out-of-time,1a9607a2-58cb-4bb8-b454-4813528221f8,rare,R,28323,2027-02-05
+trk,Star Trek,2026-11-13,Targ Wrangler,targ-wrangler,a066eeb1-61fc-448b-bbab-650d672652ad,uncommon,R,30913,2027-02-05
+trk,Star Trek,2026-11-13,Tal Shiar Analyst,tal-shiar-analyst,bca4d45d-cae4-46f3-b5ac-22fbac59fe56,common,R,25576,2027-02-05
+trk,Star Trek,2026-11-13,Starfleet Security,starfleet-security,896077f9-b26e-4964-9279-03ee284a3e89,common,R,29815,2027-02-05
+trk,Star Trek,2026-11-13,Silicate Surveyor,silicate-surveyor,1b248ef5-ec57-481d-b47a-357d3867054f,common,R,32086,2027-02-05
+trk,Star Trek,2026-11-13,Savvy Profiteer,savvy-profiteer,e96a9f9a-9326-4f0b-98ad-23210c97299f,common,R,21173,2027-02-05
+trk,Star Trek,2026-11-13,"Sarcophagus, Ship of the Dead",sarcophagus-ship-of-the-dead,22b86863-c992-405b-949a-bdf8859884ef,uncommon,R,24312,2027-02-05
+trk,Star Trek,2026-11-13,Red Alert!,red-alert,4636afb5-453a-4f27-8916-1cbc32459ba6,uncommon,R,30934,2027-02-05
+trk,Star Trek,2026-11-13,Ravenous Cosmozoan,ravenous-cosmozoan,5cbe6066-07f8-45de-b3b4-b8590d111b0d,uncommon,R,32329,2027-02-05
+trk,Star Trek,2026-11-13,"Quark, Humble Proprietor",quark-humble-proprietor,61703e94-cb57-44d8-b37b-7b14b3cfd86d,mythic,R,17137,2027-02-05
+trk,Star Trek,2026-11-13,"Q, Stacking the Deck",q-stacking-the-deck,6866f0a4-5fe6-40d9-bbfc-6f116f4e415d,mythic,R,18167,2027-02-05
+trk,Star Trek,2026-11-13,Plasma Cascade,plasma-cascade,46ce40e9-b7fb-4f40-a7ab-f8a2234d1d63,common,R,28124,2027-02-05
+trk,Star Trek,2026-11-13,Planetary Patrol,planetary-patrol,fba54c2d-a664-4e4c-b9d4-e24cf2523ab9,common,R,30850,2027-02-05
+trk,Star Trek,2026-11-13,Planetary Bombardment,planetary-bombardment,2c2fdeff-a0c6-44cb-9603-4a9865f62985,common,R,30003,2027-02-05
+trk,Star Trek,2026-11-13,Perils of the Past,perils-of-the-past,f1f77fb4-2c83-4cbf-894e-624abe6cd95f,common,R,25527,2027-02-05
+trk,Star Trek,2026-11-13,Pah-Wraith,pah-wraith,e47c340d-b20b-4103-955b-3f76424c43f8,rare,R,27791,2027-02-05
+trk,Star Trek,2026-11-13,The Naked Time,the-naked-time,2cf79dd0-c9db-403e-969d-6c09e7aaa575,uncommon,R,23176,2027-02-05
+trk,Star Trek,2026-11-13,Munitions Enthusiast,munitions-enthusiast,0013f005-2b49-48a4-8a74-9bbdadc88c9f,uncommon,R,28875,2027-02-05
+trk,Star Trek,2026-11-13,"Lwaxana Troi, Charming Guest",lwaxana-troi-charming-guest,e56472ec-6ae8-48b2-a4ce-0ed154161c06,rare,R,14934,2027-02-05
+trk,Star Trek,2026-11-13,"La'An Noonien-Singh, Security",laan-noonien-singh-security,ed3b80eb-8915-4428-89b8-90f4278f2733,uncommon,R,30916,2027-02-05
+trk,Star Trek,2026-11-13,"Khan, Despot by Design",khan-despot-by-design,b7ea2089-abcd-4e60-8201-93801eae5084,uncommon,R,30145,2027-02-05
+trk,Star Trek,2026-11-13,Khaaaaaaaaaaaannn!,khaaaaaaaaaaaannn,45b1a19b-6a0c-4534-9106-99c2e5fc30d6,uncommon,R,26380,2027-02-05
+trk,Star Trek,2026-11-13,Infinite Diversity,infinite-diversity,c7d8ed66-d66e-42fd-9c3e-8c2d8194e009,mythic,R,25338,2027-02-05
+trk,Star Trek,2026-11-13,Horta,horta,e8ac0742-15f5-4cf0-888f-f1c2c97fc144,common,R,29611,2027-02-05
+trk,Star Trek,2026-11-13,Genesis Effect,genesis-effect,ec763f36-3504-4bfe-8481-1a7d0bff8d8e,common,R,27264,2027-02-05
+trk,Star Trek,2026-11-13,Exploratory Mission,exploratory-mission,3fdba8ee-6dfe-480d-b84a-43922229d9b4,uncommon,R,20249,2027-02-05
+trk,Star Trek,2026-11-13,"Erica Ortegas, Plucky Pilot",erica-ortegas-plucky-pilot,8b2514e5-4124-4f6c-b6b7-24c0ab3d3971,uncommon,R,26507,2027-02-05
+trk,Star Trek,2026-11-13,Encounter the Unknown,encounter-the-unknown,78c423ad-1f8b-4262-b64f-a98899da9372,rare,R,22263,2027-02-05
+trk,Star Trek,2026-11-13,Dominion Infiltration,dominion-infiltration,30597aff-ebb6-4927-b350-fe559fb92c8f,rare,R,25524,2027-02-05
+trk,Star Trek,2026-11-13,Dahar Master,dahar-master,c9bc1a28-8d3c-4d9f-a67d-b044cfe9d6c1,common,R,30694,2027-02-05
+trk,Star Trek,2026-11-13,D-7 Battle Cruiser,d-7-battle-cruiser,5e696f9a-425c-470a-870e-10d2ba3bb27d,rare,R,21419,2027-02-05
+trk,Star Trek,2026-11-13,Captain's Tutelage,captains-tutelage,1d41aacf-e15d-4457-b12a-c71bcdb7b5de,common,R,30909,2027-02-05
+trk,Star Trek,2026-11-13,Captain Michael Burnham,captain-michael-burnham,9a71aa6c-2d5f-468d-b588-252fae37ccbb,uncommon,R,17940,2027-02-05
+trk,Star Trek,2026-11-13,Captain James T. Kirk,captain-james-t-kirk,19edde54-153f-46b8-8a8d-a20fdef0667f,mythic,R,20752,2027-02-05
+trk,Star Trek,2026-11-13,Cantankerous Captain,cantankerous-captain,2375e6e4-bea2-4fa2-b0d5-467e3076962c,common,R,30646,2027-02-05
+trk,Star Trek,2026-11-13,Brazen Bluff,brazen-bluff,9ac20f38-adc4-40a9-95c9-bbdc689b928b,rare,R,13723,2027-02-05
+trk,Star Trek,2026-11-13,Boarding Action,boarding-action,f9f70fb6-953e-40e8-a15d-ea3ee62d09e3,common,R,28656,2027-02-05
+trk,Star Trek,2026-11-13,"Beckett Mariner, Impetuous Ensign",beckett-mariner-impetuous-ensign,1033a0cb-1a00-46c4-83d5-68a6eac85feb,uncommon,R,27814,2027-02-05
+trk,Star Trek,2026-11-13,Academy Instructor,academy-instructor,8802b7f0-1ed1-4872-9939-182afb8441ca,uncommon,R,21846,2027-02-05
+trk,Star Trek,2026-11-13,Vengeance Mission,vengeance-mission,eae07535-487b-48ac-b99e-b4b62286254c,uncommon,B,22999,2027-02-05
+trk,Star Trek,2026-11-13,"U.S.S. Reliant, From Hell's Heart",uss-reliant-from-hells-heart,edaa05ba-8b15-4156-b725-1e0c418a9ae5,rare,B,24326,2027-02-05
+trk,Star Trek,2026-11-13,Test of Loyalty,test-of-loyalty,6cb1c3fb-033a-4de5-ad07-69d9ad0ca5ae,uncommon,B,21953,2027-02-05
+trk,Star Trek,2026-11-13,Tenacious Drone,tenacious-drone,af6351a9-ac01-4fed-9ea9-a352d21a8312,common,B,26734,2027-02-05
+trk,Star Trek,2026-11-13,Tell Me What You See,tell-me-what-you-see,abfdfae5-61aa-42d6-9c8e-83fda59de233,uncommon,B,23958,2027-02-05
+trk,Star Trek,2026-11-13,Tal Shiar Operative,tal-shiar-operative,53641cda-7093-4fed-97f1-380f771e00b0,common,B,24856,2027-02-05
+trk,Star Trek,2026-11-13,Stray from History,stray-from-history,adbbb968-5721-427c-a15a-320d49ab4c3e,common,B,25493,2027-02-05
+trk,Star Trek,2026-11-13,Storied Veteran,storied-veteran,b1012ac3-77f8-4384-b947-84c094d6b59e,uncommon,B,28484,2027-02-05
+trk,Star Trek,2026-11-13,"Sela, Tal Shiar Paradox",sela-tal-shiar-paradox,0cbf0f7a-7f5e-4819-9a9f-f655f92fd5f1,rare,B,27215,2027-02-05
+trk,Star Trek,2026-11-13,Salt Vampire,salt-vampire,31c7453e-33b8-4eb6-abac-28cdb35fb993,rare,B,27093,2027-02-05
+trk,Star Trek,2026-11-13,Rogue Artificial Intelligence,rogue-artificial-intelligence,4849f2f8-0c0e-470d-a4f5-76547a9570a0,common,B,26601,2027-02-05
+trk,Star Trek,2026-11-13,Resistance Is Futile,resistance-is-futile,49975689-85f8-4221-bb11-3d3f68a1a7ac,uncommon,B,17971,2027-02-05
+trk,Star Trek,2026-11-13,Relentless Drednok,relentless-drednok,98cbac1d-7896-4c63-a265-03bc5d670fa6,common,B,28428,2027-02-05
+trk,Star Trek,2026-11-13,Pattern Buffer Preservation,pattern-buffer-preservation,690d0d8f-48b9-40a6-b881-6f17ac19bf3b,common,B,28382,2027-02-05
+trk,Star Trek,2026-11-13,Overflow Submatrix,overflow-submatrix,523c244b-7292-40c7-8b12-27106fffe63f,rare,B,19396,2027-02-05
+trk,Star Trek,2026-11-13,Organic Avulsion Unit,organic-avulsion-unit,f1e28022-b06b-4efb-9f85-c36d8302ef99,uncommon,B,22226,2027-02-05
+trk,Star Trek,2026-11-13,Obsidian Order Operative,obsidian-order-operative,7145e1b7-b991-4651-b21d-0620cb017090,common,B,22716,2027-02-05
+trk,Star Trek,2026-11-13,"Khan, Vengeful Heart",khan-vengeful-heart,d2a86d0c-a4fe-434c-a45c-812cdec9169f,mythic,B,21220,2027-02-05
+trk,Star Trek,2026-11-13,"Kai Winn, Faithless Leader",kai-winn-faithless-leader,16a5ed42-ee86-4dcb-b8ea-239ac2b13d67,rare,B,29901,2027-02-05
+trk,Star Trek,2026-11-13,In the Pale Moonlight,in-the-pale-moonlight,90c78f79-982f-4acd-a8ba-0c6ce115a248,uncommon,B,27962,2027-02-05
+trk,Star Trek,2026-11-13,Impossible Choice,impossible-choice,e277ed07-2113-4465-a45c-a64490814c1d,uncommon,B,18519,2027-02-05
+trk,Star Trek,2026-11-13,Hive Mind Coprocessor,hive-mind-coprocessor,8e6ae6ed-065c-47bd-a3c6-69b2608e7ddc,uncommon,B,15682,2027-02-05
+trk,Star Trek,2026-11-13,"He's Dead, Jim",hes-dead-jim,ee7150d1-8b38-4387-9b9c-a40180430170,common,B,28121,2027-02-05
+trk,Star Trek,2026-11-13,"Gul Dukat, Colonial Prefect",gul-dukat-colonial-prefect,f41f0290-0f9d-4c51-935e-f69d2120e4a7,mythic,B,20058,2027-02-05
+trk,Star Trek,2026-11-13,Grand Nagus Zek,grand-nagus-zek,654ce8c5-b329-4046-9728-7fa276bc8695,rare,B,22670,2027-02-05
+trk,Star Trek,2026-11-13,A Good Day to Die,a-good-day-to-die,4c4559a5-a7a4-4a40-8a8f-e7375c741748,common,B,25912,2027-02-05
+trk,Star Trek,2026-11-13,"Georgiou, Terran Emperor",georgiou-terran-emperor,31932df4-0be8-45c4-8b22-84119d9c20ba,mythic,B,20588,2027-02-05
+trk,Star Trek,2026-11-13,"General Chang, Cold Warrior",general-chang-cold-warrior,72217c2e-4f6b-41da-8de1-bb6892d3c452,rare,B,26085,2027-02-05
+trk,Star Trek,2026-11-13,"Gabriel Lorca, Mirror Menace",gabriel-lorca-mirror-menace,6349eecb-dabd-4dcb-a8fb-c8ee66f61461,uncommon,B,28944,2027-02-05
+trk,Star Trek,2026-11-13,Fugitive Listener,fugitive-listener,e6939d1e-6ff8-4559-8526-0e4d0e749e20,common,B,30279,2027-02-05
+trk,Star Trek,2026-11-13,"Elim Garak, Simple Tailor",elim-garak-simple-tailor,c83465bd-f95f-4c57-b9ce-925a85b45276,rare,B,21284,2027-02-05
+trk,Star Trek,2026-11-13,Eject the Warp Core,eject-the-warp-core,c06c17c2-203c-4b4a-8564-f29bc41c9eb5,common,B,27712,2027-02-05
+trk,Star Trek,2026-11-13,De-evolve,de-evolve,663e120a-a74f-47fb-aa0a-9d1a75db626e,uncommon,B,28728,2027-02-05
+trk,Star Trek,2026-11-13,The Destruction of Praxis,the-destruction-of-praxis,028d6812-55db-40df-9288-89c2e478c76c,rare,B,27245,2027-02-05
+trk,Star Trek,2026-11-13,Death Is Irrelevant,death-is-irrelevant,aeec05f1-43ea-4012-82d8-cded5494535d,mythic,B,16022,2027-02-05
+trk,Star Trek,2026-11-13,D'Ghor Bloodletter,dghor-bloodletter,ae5ee92a-5915-49ce-aa4c-611ab711b2ef,uncommon,B,21541,2027-02-05
+trk,Star Trek,2026-11-13,Commander Raffi Musiker,commander-raffi-musiker,4f8a70cb-2487-4e6d-9a3f-c6c5313b8e82,uncommon,B,27536,2027-02-05
+trk,Star Trek,2026-11-13,Collective Drone,collective-drone,d9806ba7-8af4-4e8e-9238-7bc40c6bee0b,uncommon,B,22508,2027-02-05
+trk,Star Trek,2026-11-13,Collation Trimatrix,collation-trimatrix,4042ab14-c579-4d82-a642-576b88508ec7,rare,B,17900,2027-02-05
+trk,Star Trek,2026-11-13,Cha'DIch Investigator,chadich-investigator,cfdef803-6f7a-4055-8d51-8e8c60953928,common,B,28493,2027-02-05
+trk,Star Trek,2026-11-13,Blastoneuron,blastoneuron,87bcc935-e7e7-4e98-a23c-01c5a9b7cfcd,uncommon,B,27106,2027-02-05
+trk,Star Trek,2026-11-13,Battle-Scarred Survivalist,battle-scarred-survivalist,0e0e15d9-bd29-495a-9975-d1bd2ebb4bff,common,B,27537,2027-02-05
+trk,Star Trek,2026-11-13,Bat'leth,batleth,1000d26e-7a29-48df-806f-9eb7d4e1082d,uncommon,B,29526,2027-02-05
+trk,Star Trek,2026-11-13,Automated Warfare System,automated-warfare-system,b28b4fe9-1a35-48c1-8818-f6f786b04e3e,common,B,26883,2027-02-05
+trk,Star Trek,2026-11-13,Assault Drone,assault-drone,18832d7a-9a1f-45f1-a0f9-8e768a36af07,common,B,24833,2027-02-05
+trk,Star Trek,2026-11-13,"Armus, Skin of Evil",armus-skin-of-evil,42c77c4d-90bb-45d6-a9e0-36704b5a2b11,rare,B,25098,2027-02-05
+trk,Star Trek,2026-11-13,"Zefram Cochrane, Warp Pioneer",zefram-cochrane-warp-pioneer,fea67446-f413-4a8c-b79a-49172e798fff,uncommon,U,20336,2027-02-05
+trk,Star Trek,2026-11-13,"Wesley Crusher, Starfleet Cadet",wesley-crusher-starfleet-cadet,5c3cbb08-cbe1-42f5-9ac7-e558b85648bb,rare,U,22720,2027-02-05
+trk,Star Trek,2026-11-13,Vulcan Mind-Meld,vulcan-mind-meld,a6aa204a-0be9-4a38-b54c-82538adfe7f1,uncommon,U,27833,2027-02-05
+trk,Star Trek,2026-11-13,"V'Ger, the Intruder",vger-the-intruder,f50ec16b-13f5-4e20-ae09-9c7dee9d223b,uncommon,U,25535,2027-02-05
+trk,Star Trek,2026-11-13,Those Old Scientists,those-old-scientists,5ca4e8c4-8358-49be-bafb-85849bf9bd01,uncommon,U,26845,2027-02-05
+trk,Star Trek,2026-11-13,Test of Priorities,test-of-priorities,cd24de4f-ce88-4fbb-9e8d-93ea7c260b4c,uncommon,U,18460,2027-02-05
+trk,Star Trek,2026-11-13,Suus Mahna Practitioner,suus-mahna-practitioner,e7d22ef6-a926-4964-bfd6-f7345b20e74e,common,U,30678,2027-02-05
+trk,Star Trek,2026-11-13,Suurok-Class Science Vessel,suurok-class-science-vessel,5d2016ed-3ea0-4938-b95e-ee582307e475,common,U,23384,2027-02-05
+trk,Star Trek,2026-11-13,Subcommander T'Pol,subcommander-tpol,e6973668-4ea7-4920-82a5-73abfc1c9fd5,rare,U,23098,2027-02-05
+trk,Star Trek,2026-11-13,Starfleet Spanner Jockey,starfleet-spanner-jockey,d41ff489-7d74-4b06-b3a1-638f3e3303d1,common,U,32301,2027-02-05
+trk,Star Trek,2026-11-13,"Seven of Nine, Unassimilated",seven-of-nine-unassimilated,af9c9b8a-0713-4904-8e86-2b3331ec5495,mythic,U,18317,2027-02-05
+trk,Star Trek,2026-11-13,"Scotty, Miracle Worker",scotty-miracle-worker,8e5057ae-165c-4fe4-b712-a638b7eea038,mythic,U,24179,2027-02-05
+trk,Star Trek,2026-11-13,Rules of Acquisition,rules-of-acquisition,5068eba6-ccf0-45f2-b0db-40f787ee3308,uncommon,U,23560,2027-02-05
+trk,Star Trek,2026-11-13,Romulan Bird-of-Prey,romulan-bird-of-prey,e614f97b-da8e-4569-9bdd-f76371c66836,rare,U,22964,2027-02-05
+trk,Star Trek,2026-11-13,Open Communications,open-communications,b08c5b86-4f84-46a3-877f-bbf71ec17adb,common,U,23872,2027-02-05
+trk,Star Trek,2026-11-13,"Nyota Uhura, Communications",nyota-uhura-communications,d89f34e4-8628-4faf-89e6-c9c16023ae8b,rare,U,21743,2027-02-05
+trk,Star Trek,2026-11-13,Melkotian Adjudicator,melkotian-adjudicator,1fdcdb1c-a140-40ee-b711-5ea539eb1084,common,U,25949,2027-02-05
+trk,Star Trek,2026-11-13,Marooned,marooned,74e02bdf-a074-4356-9d06-0df01dd2df66,common,U,28299,2027-02-05
+trk,Star Trek,2026-11-13,Make It So,make-it-so,a9368972-4697-4a10-97e3-324149a26fba,common,U,21326,2027-02-05
+trk,Star Trek,2026-11-13,Lt. Cmdr. Geordi La Forge,lt-cmdr-geordi-la-forge,cb3b4cfe-fd8d-4a26-905e-8ccd30f033a3,rare,U,17082,2027-02-05
+trk,Star Trek,2026-11-13,Lieutenant Commander Data,lieutenant-commander-data,ebe988c1-96e0-4a99-86b5-d948837545de,mythic,U,18410,2027-02-05
+trk,Star Trek,2026-11-13,Kobayashi Maru Scenario,kobayashi-maru-scenario,2b7ac3e8-0a7d-4b8a-a6a6-4cacc9b4f9de,mythic,U,23267,2027-02-05
+trk,Star Trek,2026-11-13,"Jett Reno, Problem Solver",jett-reno-problem-solver,492ba01e-c0fa-414c-95fd-df5b59212d2a,uncommon,U,24200,2027-02-05
+trk,Star Trek,2026-11-13,Interstellar Effigy,interstellar-effigy,76f52fad-8db2-42f0-8e12-f4341e4c8680,common,U,31376,2027-02-05
+trk,Star Trek,2026-11-13,Humpback Whales,humpback-whales,a7285536-6cc1-448e-839a-606d585fbd9d,common,U,26648,2027-02-05
+trk,Star Trek,2026-11-13,"Hoshi Sato, Exolinguist",hoshi-sato-exolinguist,39426cd1-8c0d-4ec6-8747-f0693080f8f2,uncommon,U,29637,2027-02-05
+trk,Star Trek,2026-11-13,"H.M.S. Bounty, Unlikely Timeship",hms-bounty-unlikely-timeship,eaa47a9b-79ad-4f42-a98b-dcf76138207c,rare,U,23333,2027-02-05
+trk,Star Trek,2026-11-13,Highly Illogical,highly-illogical,38c43f30-0e01-4dcd-88fc-f1de318a5e29,uncommon,U,26098,2027-02-05
+trk,Star Trek,2026-11-13,"Gwyndala, the Progeny",gwyndala-the-progeny,852c38fe-8bfa-420b-b961-7b91af9b38d1,rare,U,25451,2027-02-05
+trk,Star Trek,2026-11-13,Guidance Failure,guidance-failure,6c18f853-684b-42f6-8bc6-e86596131ab1,common,U,31205,2027-02-05
+trk,Star Trek,2026-11-13,Federation Probe,federation-probe,6fc7401f-66fe-4d17-be2f-afcf892be740,common,U,22158,2027-02-05
+trk,Star Trek,2026-11-13,Enterprise NX-01,enterprise-nx-01,947729a8-f8b0-4e08-9a87-6602af0e3c0a,uncommon,U,23709,2027-02-05
+trk,Star Trek,2026-11-13,Ensign Pavel Chekov,ensign-pavel-chekov,7d7e232f-e4f9-41db-a2d9-cfe88721b7a9,uncommon,U,23053,2027-02-05
+trk,Star Trek,2026-11-13,Energize,energize,275257ea-3c72-4ca9-b2fc-e50efa071bdb,uncommon,U,29287,2027-02-05
+trk,Star Trek,2026-11-13,Emergency Holographic Crew,emergency-holographic-crew,0b74d7de-8b9e-4a75-870e-230536fa8d79,common,U,26880,2027-02-05
+trk,Star Trek,2026-11-13,Dominion Saboteur,dominion-saboteur,af03149b-9307-443c-aefa-69bda52607ba,uncommon,U,16947,2027-02-05
+trk,Star Trek,2026-11-13,Deep Space Scan,deep-space-scan,5dabb7c1-8937-42b0-87c6-1cc7af46aaae,rare,U,22755,2027-02-05
+trk,Star Trek,2026-11-13,"Data, New Life",data-new-life,010630c6-5d7b-43e0-90a9-3e3cef9a4e6b,uncommon,U,20121,2027-02-05
+trk,Star Trek,2026-11-13,Consider the Prime Directive,consider-the-prime-directive,9f1d416c-60de-4796-a513-097d1d9a2305,common,U,19350,2027-02-05
+trk,Star Trek,2026-11-13,Cloistered Telepath,cloistered-telepath,8656291d-8de7-4341-b1ee-0fcd65d629a4,common,U,29088,2027-02-05
+trk,Star Trek,2026-11-13,Cloak and Phaser,cloak-and-phaser,668a9b6b-731c-4127-9c88-1c6112ffd590,uncommon,U,29732,2027-02-05
+trk,Star Trek,2026-11-13,Cetacean Ops,cetacean-ops,64e39ec9-358a-4aa0-a7e9-164e8aa0b236,common,U,27328,2027-02-05
+trk,Star Trek,2026-11-13,The Caretaker,the-caretaker,f77ea393-4142-4c06-8bb3-589ca74a7338,rare,U,22032,2027-02-05
+trk,Star Trek,2026-11-13,Anthropological Mission,anthropological-mission,535c0280-fdb5-4ff8-8608-c2f98b8a7ffc,uncommon,U,11657,2027-02-05
+trk,Star Trek,2026-11-13,Vexing Drone,vexing-drone,8e90e417-65ca-48bc-a32d-b93976519fe9,common,W,28578,2027-02-05
+trk,Star Trek,2026-11-13,"U.S.S. Excelsior, Cutting Edge",uss-excelsior-cutting-edge,9f4ae54b-f77d-43df-87d5-792ac0905058,uncommon,W,21294,2027-02-05
+trk,Star Trek,2026-11-13,"U.S.S. Enterprise-A, Free Spirit",uss-enterprise-a-free-spirit,5e2958fd-ede6-4563-babc-4924d3e95754,mythic,W,16039,2027-02-05
+trk,Star Trek,2026-11-13,"Una Chin-Riley, Number One",una-chin-riley-number-one,0529c6fa-a35f-4d33-b274-93446ce68419,uncommon,W,28878,2027-02-05
+trk,Star Trek,2026-11-13,Troubling Tribbles,troubling-tribbles,fc76eddd-8f2a-45e3-95d2-3074d971effb,rare,W,17258,2027-02-05
+trk,Star Trek,2026-11-13,There's Coffee in that Nebula,theres-coffee-in-that-nebula,887614f9-f12f-47bc-ae56-1438cd7cad10,uncommon,W,24257,2027-02-05
+trk,Star Trek,2026-11-13,Test of Conviction,test-of-conviction,beffaea5-beeb-4d4e-aca3-82c698caf6f8,uncommon,W,20366,2027-02-05
+trk,Star Trek,2026-11-13,Tactical Officer,tactical-officer,1397e7d5-4aa4-4c8d-8957-845579b775f7,common,W,25023,2027-02-05
+trk,Star Trek,2026-11-13,"Sulu, Space Swashbuckler",sulu-space-swashbuckler,d090131d-428c-4a98-afc5-595b9bc7adce,rare,W,23701,2027-02-05
+trk,Star Trek,2026-11-13,Shuttle Ace,shuttle-ace,4b5b0864-7ddd-497d-a7d6-a31c49bb9c7b,common,W,30336,2027-02-05
+trk,Star Trek,2026-11-13,Shields Up!,shields-up,0e14940b-87e1-4139-8f30-3629b3ad3a59,common,W,18756,2027-02-05
+trk,Star Trek,2026-11-13,Set Phasers to . . .,set-phasers-to,4da9b548-898d-431b-8aa5-9cb7bf579219,common,W,22171,2027-02-05
+trk,Star Trek,2026-11-13,"Saavik, Stoic Student",saavik-stoic-student,53aaa919-d08f-4b76-8583-bc2d4635f991,uncommon,W,28930,2027-02-05
+trk,Star Trek,2026-11-13,"Rutherford, Upgraded Ensign",rutherford-upgraded-ensign,42258216-fe2b-42d0-a6ce-76ecf8104c10,uncommon,W,24088,2027-02-05
+trk,Star Trek,2026-11-13,Pure Energy,pure-energy,f4831eee-fef6-4fef-a174-400a25d0837d,common,W,29054,2027-02-05
+trk,Star Trek,2026-11-13,"Picard, Leading by Example",picard-leading-by-example,4b36f8e2-ba7d-4bc7-890f-dd6ab73eef17,uncommon,W,25137,2027-02-05
+trk,Star Trek,2026-11-13,Pet Sehlat,pet-sehlat,509f255f-c3ee-4836-a583-d018060d0c4d,common,W,32312,2027-02-05
+trk,Star Trek,2026-11-13,Peace in Our Time,peace-in-our-time,b19ce6f2-7778-4779-8173-973eb7ee0b02,rare,W,18713,2027-02-05
+trk,Star Trek,2026-11-13,Oberth-Class Starship,oberth-class-starship,fb5e53cf-e12e-469b-b9ea-9debc967e77e,common,W,21657,2027-02-05
+trk,Star Trek,2026-11-13,The Needs of the Many,the-needs-of-the-many,984e0426-10ba-4c17-b26e-ce21100ec398,rare,W,14610,2027-02-05
+trk,Star Trek,2026-11-13,"Miles O'Brien, Transporter Ops",miles-obrien-transporter-ops,31e3f39f-8b18-4316-984f-4d57d2d480ca,rare,W,26621,2027-02-05
+trk,Star Trek,2026-11-13,The Measure of a Man,the-measure-of-a-man,727e98cc-b295-47f9-9d3d-bcf38c9f56d2,uncommon,W,28074,2027-02-05
+trk,Star Trek,2026-11-13,Malfunctioning Holodeck,malfunctioning-holodeck,3f04c38b-d6bd-405f-b69c-009df87801dd,common,W,20677,2027-02-05
+trk,Star Trek,2026-11-13,Hologram Janeway,hologram-janeway,b572be16-ad13-4f9f-bcf6-085f81e5292c,uncommon,W,26521,2027-02-05
+trk,Star Trek,2026-11-13,Ghost of Illyria,ghost-of-illyria,e705b055-14b3-4de0-b4a7-39626839dea8,uncommon,W,29624,2027-02-05
+trk,Star Trek,2026-11-13,Free Borg Revolutionaries,free-borg-revolutionaries,28914782-92f4-407f-beb6-5e290a49000c,common,W,28701,2027-02-05
+trk,Star Trek,2026-11-13,Federation Resupply,federation-resupply,4450d4e0-2825-4536-bb0f-f3a36f1f682c,rare,W,14974,2027-02-05
+trk,Star Trek,2026-11-13,Federation Field Medic,federation-field-medic,3759f1de-eda1-4f09-b12b-ea5f5fc731d7,common,W,26396,2027-02-05
+trk,Star Trek,2026-11-13,Excalbian Gamemaster,excalbian-gamemaster,f409e869-ea1a-4e08-b19e-949436d01cc1,mythic,W,22150,2027-02-05
+trk,Star Trek,2026-11-13,Emergency Medical Hologram,emergency-medical-hologram,8170dcbb-9879-414c-819d-ea2658ff770c,common,W,25477,2027-02-05
+trk,Star Trek,2026-11-13,"Dr. McCoy, Surly Surgeon",dr-mccoy-surly-surgeon,df8a0737-5841-4c17-b567-e9296541c3c9,uncommon,W,20623,2027-02-05
+trk,Star Trek,2026-11-13,DOT-7 Repair Squad,dot-7-repair-squad,b860f64c-e830-49ea-a478-5dc87e8a3be1,common,W,28550,2027-02-05
+trk,Star Trek,2026-11-13,"Deanna Troi, Psychic Counsel",deanna-troi-psychic-counsel,cf612cbe-7af8-48fd-875e-a669e05cfb49,rare,W,17561,2027-02-05
+trk,Star Trek,2026-11-13,Command Decision,command-decision,1c4afb0d-6d6e-4d21-9fe0-5621cd2fd27c,common,W,21513,2027-02-05
+trk,Star Trek,2026-11-13,Captain Benjamin Sisko,captain-benjamin-sisko,f997ad8a-6903-47b1-83af-837b3b55a3d4,rare,BGRUW,23119,2027-02-05
+trk,Star Trek,2026-11-13,"Brad Boimler, Eager Ensign",brad-boimler-eager-ensign,10af9cd9-1700-48f9-97e1-61e239536fef,uncommon,W,17992,2027-02-05
+trk,Star Trek,2026-11-13,Assembly Specialist,assembly-specialist,deb26a1b-2b83-4da2-a2e5-31c17a57eb1e,uncommon,W,24156,2027-02-05
+trk,Star Trek,2026-11-13,Antagonist Incorporator,antagonist-incorporator,6f0b814b-94e6-48f2-9ccf-c376ca03bba3,rare,W,17269,2027-02-05
+trk,Star Trek,2026-11-13,Andromedan Automatons,andromedan-automatons,2da322e6-a8e2-4d7a-bd34-54a3dfa85940,common,W,32548,2027-02-05
+trk,Star Trek,2026-11-13,"70,000 Light-Years from Home",70-000-light-years-from-home,9356aee1-3d2b-4d17-8863-663e1ddf56f3,uncommon,W,22504,2027-02-05
+trc,Star Trek Commander,2026-11-13,Tenacious Tosk,tenacious-tosk,48c2dc82-7bed-4730-8b8b-1970b743414f,rare,G,32340,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Benjamin Sisko, Besieged",benjamin-sisko-besieged,f1416577-97d0-4d6c-afd2-455798556d4c,mythic,G,27056,2027-02-05
+trc,Star Trek Commander,2026-11-13,Klingon Strike Force,klingon-strike-force,847efb61-5933-43c1-93ff-e8375f9469a9,rare,R,30476,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Kirk, Enterprising Captain",kirk-enterprising-captain,6a70e571-6932-45d8-9f14-ede4a561cc49,mythic,R,30160,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Borg Queen, Perfection Manifest",borg-queen-perfection-manifest,f9b46a1a-474f-4fac-8d71-131c1720e4c0,mythic,B,19806,2027-02-05
+trc,Star Trek Commander,2026-11-13,Bio-Asset Allocator,bio-asset-allocator,1ca22ca0-eca3-4578-9746-47d443d5fb73,rare,B,19681,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Trelane, Squire of Gothos",trelane-squire-of-gothos,3c516327-00a3-4d03-87a3-73b4a90719d3,rare,U,32205,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Spock, Logical Choice",spock-logical-choice,a877820f-8999-4dfe-a50d-09f63c885ce3,mythic,U,28582,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Picard, Steadfast Captain",picard-steadfast-captain,cda786aa-1259-45e8-a834-21c7ad0259a6,mythic,W,27376,2027-02-05
+trc,Star Trek Commander,2026-11-13,Operations Officer,operations-officer,c8ed45e6-ae4f-4c44-9f73-45793f30acd6,rare,W,25796,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Troi, Winging It",troi-winging-it,38561191-ecd1-4028-a0fd-4bca6a7eab58,rare,W,22464,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Jean-Luc, Mon Capitaine",jean-luc-mon-capitaine,3855cb66-2e29-4d4b-a752-214843b647ff,rare,RUW,26101,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Data, Professor of Humanities",data-professor-of-humanities,25ecd09e-d8bf-4929-96e2-e5132ea4f718,rare,U,19615,2027-02-05
+trc,Star Trek Commander,2026-11-13,"La Forge, Thoughtful as Ever",la-forge-thoughtful-as-ever,d5e2ca35-053e-4155-97e7-73f75ae87d52,rare,U,25885,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Q, Your Illustrious Host",q-your-illustrious-host,e4e96682-1130-49cc-b1e5-04a774024f7a,rare,BGRUW,25430,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Worf, Still Not Merry",worf-still-not-merry,8153cd58-cb8b-461c-a2c9-aaa9e2ea1b31,rare,RW,25502,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Sulu, Heroic Helmsman",sulu-heroic-helmsman,9565feaf-252d-43c2-a28e-4291c9ff5872,rare,W,21080,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Scotty, Chief Engineer",scotty-chief-engineer,3bd553db-2c7d-42cd-8ded-ab2c955b8f4e,rare,U,29613,2027-02-05
+trc,Star Trek Commander,2026-11-13,Chekov and McCoy,chekov-and-mccoy,058a5b8b-08bc-4021-8a8b-8e149941e775,rare,GU,29916,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Uhura, Xenolinguist",uhura-xenolinguist,5d5c4a17-fa04-4889-819e-408fc2ff112e,rare,U,30240,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Spock, Voice of Reason",spock-voice-of-reason,4d338db9-e968-49ec-8959-141480b17b8f,rare,U,30207,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Kirk, Man of Action",kirk-man-of-action,254177f2-5a03-4a29-8b98-248f6a41a351,rare,GUW,25219,2027-02-05
+trc,Star Trek Commander,2026-11-13,Disruptor Pistol,disruptor-pistol,bb8c2c0f-fc63-40c6-98c6-691e42b3b8c9,common,,31606,2027-02-05
+trc,Star Trek Commander,2026-11-13,Talarian Hook Spider,talarian-hook-spider,369f086f-3497-496a-94a8-0faccd1d5931,common,G,32396,2027-02-05
+trc,Star Trek Commander,2026-11-13,Gumato,gumato,67114cbb-cbf4-4250-a5e9-e1c4bc5841f6,uncommon,G,25819,2027-02-05
+trc,Star Trek Commander,2026-11-13,Gorn Captain,gorn-captain,60ff591d-170d-410a-9710-510e811f9827,common,G,32697,2027-02-05
+trc,Star Trek Commander,2026-11-13,Warship Flight Crew,warship-flight-crew,d55977f8-1655-4d97-adbf-ef6cb979ea55,common,R,32135,2027-02-05
+trc,Star Trek Commander,2026-11-13,Mek'leth Berserker,mekleth-berserker,7063eb2b-81a4-4599-b1db-edf861e39bfb,common,R,31973,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Kruge, Genesis Seeker",kruge-genesis-seeker,61cef71a-d38b-4b6f-8401-aa4fc861bf52,uncommon,R,30505,2027-02-05
+trc,Star Trek Commander,2026-11-13,Gin'tak Charge,gintak-charge,286213a8-ae53-4f97-9f81-e13bed462d0a,common,R,32137,2027-02-05
+trc,Star Trek Commander,2026-11-13,Direct Hit,direct-hit,f6b0adcb-4676-4d9f-83ae-a2ff3cdfd84b,common,R,31949,2027-02-05
+trc,Star Trek Commander,2026-11-13,Defense Force Aggressor,defense-force-aggressor,8f1a39bf-7597-4655-b7af-4b1332edf529,common,R,31449,2027-02-05
+trc,Star Trek Commander,2026-11-13,Ceti Eel,ceti-eel,b1914241-6b2b-4b3e-8626-aeb0b8cbc12d,common,B,31800,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Badgey, Malicious Glitch",badgey-malicious-glitch,227fb13b-0a07-4937-9048-7cf02efbc8e3,uncommon,B,29569,2027-02-05
+trc,Star Trek Commander,2026-11-13,"T'Pol, Vulcan Representative",tpol-vulcan-representative,e8a548e8-057e-4023-ac20-bac973dbce09,uncommon,U,31945,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Pelia, Immortal Innovator",pelia-immortal-innovator,4c0be0d0-766b-4c50-b1ca-cce527196666,uncommon,U,31971,2027-02-05
+trc,Star Trek Commander,2026-11-13,"La Forge, Perceptive Engineer",la-forge-perceptive-engineer,338619f2-bb33-4988-bafe-7460f86acef8,uncommon,U,29354,2027-02-05
+trc,Star Trek Commander,2026-11-13,Kolinahr Priest,kolinahr-priest,b03c6720-b899-4eba-b28d-54ded03e086d,common,U,32693,2027-02-05
+trc,Star Trek Commander,2026-11-13,Exocomp,exocomp,fb208157-67e5-45e2-bf08-7671f65cf520,common,U,32644,2027-02-05
+trc,Star Trek Commander,2026-11-13,Cryogenic Stasis,cryogenic-stasis,846ba66c-a4eb-4d00-a0f1-d9f9524b9695,common,U,26527,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Worf, Chief Tactical Officer",worf-chief-tactical-officer,26e86be4-52e1-47cb-b548-c434482bd3ad,uncommon,W,27832,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Will Riker, Assuming Command",will-riker-assuming-command,a479b8b6-79de-4810-9165-992a6a10dc1d,uncommon,W,29316,2027-02-05
+trc,Star Trek Commander,2026-11-13,Starfleet Crew,starfleet-crew,83b31215-ea9b-4ad9-a39e-3fe6cdb9b7de,common,W,28705,2027-02-05
+trc,Star Trek Commander,2026-11-13,Sickbay Orderly,sickbay-orderly,94688e62-f39f-41fd-9309-f16b715ef724,common,W,30794,2027-02-05
+trc,Star Trek Commander,2026-11-13,Shuttle Crew,shuttle-crew,25855177-a416-4083-a6e4-8c9e00361d41,uncommon,W,27297,2027-02-05
+trc,Star Trek Commander,2026-11-13,Head of Security,head-of-security,fb42bade-4bbc-4119-b6cc-71695fe43dd9,common,W,32370,2027-02-05
+trc,Star Trek Commander,2026-11-13,Evasive Maneuvers,evasive-maneuvers,3b2f1364-56e7-461a-b03f-0e14d83b0f5e,common,W,28577,2027-02-05
+trc,Star Trek Commander,2026-11-13,"U.S.S. Stargazer, Here and There",uss-stargazer-here-and-there,a5b72c5d-4c73-49cd-9fc5-855856807ff2,rare,,18341,2027-02-05
+trc,Star Trek Commander,2026-11-13,"U.S.S. Prometheus, Prototype",uss-prometheus-prototype,d19ebe9f-c24d-405c-b8e8-a602274076c3,rare,,16380,2027-02-05
+trc,Star Trek Commander,2026-11-13,"U.S.S. Farragut, Bold Explorer",uss-farragut-bold-explorer,3b2e3deb-1f21-4311-b8a9-4153089ac5ff,rare,,18909,2027-02-05
+trc,Star Trek Commander,2026-11-13,"U.S.S. Enterprise-C, Time-Tossed",uss-enterprise-c-time-tossed,f2768bab-a6a4-490a-a676-fbfbfefdd8b8,rare,,18667,2027-02-05
+trc,Star Trek Commander,2026-11-13,"U.S.S. Defiant, Tough Little Ship",uss-defiant-tough-little-ship,87b8fef3-f40e-44a9-afd5-31d3917b1d59,rare,,16871,2027-02-05
+trc,Star Trek Commander,2026-11-13,"U.S.S. Defiant, Mirror Migrant",uss-defiant-mirror-migrant,c7c529c4-08eb-480b-a699-0d783215419b,rare,,16722,2027-02-05
+trc,Star Trek Commander,2026-11-13,The Sword of Kahless,the-sword-of-kahless,3e301803-49ab-4fce-82ae-945a39c458b5,rare,,24499,2027-02-05
+trc,Star Trek Commander,2026-11-13,Starfleet Communicator,starfleet-communicator,d5560aaa-7459-498f-b3c5-e096d8c75b51,rare,,19651,2027-02-05
+trc,Star Trek Commander,2026-11-13,S.S. Botany Bay,ss-botany-bay,8284c6ae-d86e-4f72-81da-7d3f9861fd12,rare,,21562,2027-02-05
+trc,Star Trek Commander,2026-11-13,Reconnaissance Partition,reconnaissance-partition,c52e4704-6edb-477f-b80c-ea8146d4385f,rare,,17237,2027-02-05
+trc,Star Trek Commander,2026-11-13,Planet Killer,planet-killer,4c2c8cc6-bb90-468a-867b-db56f4eb7e59,rare,,16445,2027-02-05
+trc,Star Trek Commander,2026-11-13,K'Vort-Class Raider,kvort-class-raider,a52d7ab2-a750-4c3a-9f0c-999121aa81af,rare,,19435,2027-02-05
+trc,Star Trek Commander,2026-11-13,K't'inga-Class Battle Cruiser,ktinga-class-battle-cruiser,8ea8ee52-30e1-415c-af52-66b209f05f0a,rare,,25843,2027-02-05
+trc,Star Trek Commander,2026-11-13,Jefferies Tube,jefferies-tube,2ca270f1-a8a2-438f-9321-2c653165f3e4,rare,,19970,2027-02-05
+trc,Star Trek Commander,2026-11-13,"I.K.S. Negh'Var, Imperial Flagship",iks-neghvar-imperial-flagship,373e2b58-ccf0-444b-aeb2-0b6e8d4e80e7,rare,,24774,2027-02-05
+trc,Star Trek Commander,2026-11-13,The Guardian of Forever,the-guardian-of-forever,5144361a-0308-49b8-96e6-c948d4beae09,rare,,21919,2027-02-05
+trc,Star Trek Commander,2026-11-13,Command Chair,command-chair,7132b0ad-7bab-4379-ad82-a9af289f835e,rare,,21604,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Worf, Son of Mogh",worf-son-of-mogh,a2249af3-2e3e-484b-a31a-26432edd13ae,rare,RW,19751,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Vic Fontaine, One Night Only",vic-fontaine-one-night-only,1d6f4573-d2f6-4771-a748-291846ef14b9,rare,RW,24631,2027-02-05
+trc,Star Trek Commander,2026-11-13,Unification,unification,b0efb6fb-f2d1-4027-90b5-44fb3f5dd538,rare,UW,24205,2027-02-05
+trc,Star Trek Commander,2026-11-13,"T'Pring, Never Parted",tpring-never-parted,29775eb6-f658-4839-a434-2fa063069f1c,rare,GU,26686,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Tom Paris, Risk-Taker",tom-paris-risk-taker,327458f1-d3c4-4e66-8abd-a6533bef63f7,rare,RU,21112,2027-02-05
+trc,Star Trek Commander,2026-11-13,Sins of the Father,sins-of-the-father,bce974a2-d9ad-4ef5-bc2e-7aa2833a39f5,rare,BR,26445,2027-02-05
+trc,Star Trek Commander,2026-11-13,Rite of Ascension,rite-of-ascension,08c6ca45-09ff-4fe4-bc9b-45876e94f430,rare,RW,24082,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Reg Barclay, Fidgety Fantasist",reg-barclay-fidgety-fantasist,adcf571f-c465-44c6-8941-48313810e732,rare,RU,21283,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Pavel Chekov, First Posting",pavel-chekov-first-posting,473aba5a-5c87-4294-a556-f8aca0e5fe39,rare,GU,21580,2027-02-05
+trc,Star Trek Commander,2026-11-13,"McCoy, Not a Bricklayer",mccoy-not-a-bricklayer,c71c7e0c-64d8-486a-9e66-1b343868eb0a,rare,GW,22002,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Lt. Arex, Ever-Adapting",lt-arex-ever-adapting,51a2671b-677e-434c-9f1a-d768fe1190c9,rare,GU,20542,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Kor, Cause of Vengeance",kor-cause-of-vengeance,fc8d8c51-428c-4b2f-965d-c43ec94997c3,mythic,BRW,24162,2027-02-05
+trc,Star Trek Commander,2026-11-13,Deliver from Chaos,deliver-from-chaos,edea104c-b563-4fae-9e74-82164a8e090b,rare,BW,16275,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Curzon Dax, Bound by Blood",curzon-dax-bound-by-blood,035bee4c-6f79-4123-9b6c-feba190052e8,rare,RW,25930,2027-02-05
+trc,Star Trek Commander,2026-11-13,Commander William Riker,commander-william-riker,cef73cb5-88c2-43cd-8648-1baca085b8a4,rare,RW,19772,2027-02-05
+trc,Star Trek Commander,2026-11-13,Collective Override,collective-override,75af4154-d873-45d0-9ff2-c977169012a3,rare,UW,14844,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Cmdr. Troi, Outgoing Empath",cmdr-troi-outgoing-empath,9a52cb6b-b0d8-4649-b65a-5f9a9d2a7eb2,rare,RU,20115,2027-02-05
+trc,Star Trek Commander,2026-11-13,Chief Montgomery Scott,chief-montgomery-scott,07f9c121-8a12-4f28-ae89-ec71f073b9ba,rare,GU,21636,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Chief Kyle, Transporter Tech",chief-kyle-transporter-tech,02583549-b618-4d41-9f46-209a99e30cd7,rare,UW,19734,2027-02-05
+trc,Star Trek Commander,2026-11-13,Chancellor Gorkon,chancellor-gorkon,24d194d3-f83a-496b-921a-77c09c68b0e1,rare,BW,27553,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Captain Kirk, Boldly Going",captain-kirk-boldly-going,5228fffe-6347-4177-bccb-b15621c7159c,mythic,GUW,19832,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Captain Janeway, Endgame",captain-janeway-endgame,488ff0d9-a74c-4ba9-9c10-3aa88230c2bd,mythic,RUW,21328,2027-02-05
+trc,Star Trek Commander,2026-11-13,The Best of Both Worlds,the-best-of-both-worlds,a53d9c36-a033-450b-a095-7645876c9ef3,rare,UW,22361,2027-02-05
+trc,Star Trek Commander,2026-11-13,"B'Elanna Torres, Scrapper",belanna-torres-scrapper,c905227d-b5fe-42e6-a11d-5008b7a7922f,rare,RU,25809,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Alexander, Ship's Fool",alexander-ships-fool,d629311f-a7fc-4af5-91ce-5bf506a3cdb3,rare,RW,24472,2027-02-05
+trc,Star Trek Commander,2026-11-13,Lieutenant Hikaru Sulu,lieutenant-hikaru-sulu,565cfa73-8c6b-4296-bcb8-388de8c960ff,rare,GU,21976,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Janice Rand, Essential Aide",janice-rand-essential-aide,2130193c-3518-4a7d-9cb3-ea65aec845b4,rare,G,19992,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Christine Chapel, Combat Medic",christine-chapel-combat-medic,330e8a18-d224-4416-b59d-02b749c3a674,rare,G,22145,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Amanda Grayson, Logic's Link",amanda-grayson-logics-link,13d4a70f-c48c-4739-8f3e-5f0302c5484c,rare,G,21001,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Rom and Leeta, Unlikely Pair",rom-and-leeta-unlikely-pair,b98ab107-3908-4425-89d3-634043bb4d4b,rare,R,18972,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Ro Laren, Double Agent",ro-laren-double-agent,6f10f6bf-f889-4c3d-a6cf-04cf74f1b4bd,rare,R,20972,2027-02-05
+trc,Star Trek Commander,2026-11-13,Qo'noS Quartermaster,qonos-quartermaster,b7115ed6-526c-491d-828f-f60b18437361,rare,R,23880,2027-02-05
+trc,Star Trek Commander,2026-11-13,Own the Day,own-the-day,4a9bfeb2-b4b3-4c69-9739-a878c2704f46,rare,R,22563,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Koloth, Tribble Hunter",koloth-tribble-hunter,01b7ced9-5dcb-45ce-bcda-ffdc1afefb2a,rare,R,20367,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Kang, Suspicious Captain",kang-suspicious-captain,1ce8bc83-3cda-4ac5-ad9a-2a2a327c5193,rare,R,23932,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Grilka, Widowed Warrior",grilka-widowed-warrior,d8366080-dd0c-40cf-84e9-f628dfe8f45c,rare,R,24405,2027-02-05
+trc,Star Trek Commander,2026-11-13,Gnarling Targ,gnarling-targ,1fc59e37-0dc0-4e24-af71-6bab4a2b56ca,rare,R,26320,2027-02-05
+trc,Star Trek Commander,2026-11-13,Glory to the Empire!,glory-to-the-empire,22c53662-51b9-4a8c-8ec7-e8b456a268b7,rare,R,24613,2027-02-05
+trc,Star Trek Commander,2026-11-13,Galvanizing Tenor,galvanizing-tenor,d974fee0-7d20-465c-a7e3-bc361e241cd4,rare,R,25190,2027-02-05
+trc,Star Trek Commander,2026-11-13,Gagh Slinger,gagh-slinger,b5697e53-eb2f-482b-8b4a-1dad165ac16f,rare,R,22410,2027-02-05
+trc,Star Trek Commander,2026-11-13,Ferocious Colonist,ferocious-colonist,fd549938-8919-45ac-bf52-92492d9d1d49,rare,R,26140,2027-02-05
+trc,Star Trek Commander,2026-11-13,The Beacon of Kahless,the-beacon-of-kahless,66fc3c1e-acea-46eb-8af8-b0740f006add,rare,R,23350,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Voq, Torchbearer",voq-torchbearer,1b8be000-e2fd-4157-ace2-7b8603c03fba,rare,B,23030,2027-02-05
+trc,Star Trek Commander,2026-11-13,Reclamation Specialist,reclamation-specialist,7c348d24-af26-4171-bfa7-44ce9bd36f06,rare,B,16252,2027-02-05
+trc,Star Trek Commander,2026-11-13,The Promise of Kahless,the-promise-of-kahless,a5866d5e-ee03-4bca-9964-0d391eae9011,rare,B,24963,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Kurn, Son of Mogh",kurn-son-of-mogh,2a078705-4afe-4887-94cc-f12f4690fb01,rare,B,22268,2027-02-05
+trc,Star Trek Commander,2026-11-13,Blood-Sport Champion,blood-sport-champion,9d08cc9b-2b26-49de-80aa-962a358bfc1a,rare,B,26821,2027-02-05
+trc,Star Trek Commander,2026-11-13,Assimilation Assessor,assimilation-assessor,48848570-00c4-4a89-a84c-e3df47a8b0d2,rare,B,15955,2027-02-05
+trc,Star Trek Commander,2026-11-13,Assimilate the Wounded,assimilate-the-wounded,2147101f-d24a-45bb-a141-b69ef7841f53,rare,B,17547,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Võx, Child of the Collective",vox-child-of-the-collective,7e58ea13-4041-4ef4-bc09-1e4bf79a842a,rare,U,16824,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Tuvok, Chief Tactical Officer",tuvok-chief-tactical-officer,05c5f17e-40f9-4259-9b03-03683e1c5ba6,rare,U,24563,2027-02-05
+trc,Star Trek Commander,2026-11-13,Transwarp Hub,transwarp-hub,4325d4d2-5892-4c20-a994-7396b715e94f,rare,U,17458,2027-02-05
+trc,Star Trek Commander,2026-11-13,Temporal Tribulation,temporal-tribulation,912d6e44-b479-4e07-88a8-9ab5132163f4,rare,U,19028,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Seven of Nine, Tertiary Adjunct",seven-of-nine-tertiary-adjunct,22c3b484-0f96-4051-807c-fc0fcb7cd1a8,rare,U,16117,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Sam Kirk, Xenoanthropologist",sam-kirk-xenoanthropologist,eec55307-8525-4dae-a030-d210f3895138,rare,U,23032,2027-02-05
+trc,Star Trek Commander,2026-11-13,Optimization Annex,optimization-annex,9f38914f-7870-44bf-887e-ee893e98989c,rare,U,17213,2027-02-05
+trc,Star Trek Commander,2026-11-13,On the Shoulders of Giants,on-the-shoulders-of-giants,8abb1be2-d02b-4a78-9fcb-d2c9102a840b,rare,U,20543,2027-02-05
+trc,Star Trek Commander,2026-11-13,Lieutenant Nyota Uhura,lieutenant-nyota-uhura,d55f0074-2772-48b1-8d60-ca2da52d4c9d,rare,U,22454,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Kes, Evolving Telepath",kes-evolving-telepath,714dcaf0-442b-4849-917a-7e6af2ea0210,rare,U,25438,2027-02-05
+trc,Star Trek Commander,2026-11-13,Gift of Perfection,gift-of-perfection,b44026ae-eaf1-4daf-99c6-2663db674ff7,rare,U,18977,2027-02-05
+trc,Star Trek Commander,2026-11-13,Giant Space Amoeba,giant-space-amoeba,ff9f3d23-a12f-428b-8001-90dafac0c6d7,rare,U,26344,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Geordi La Forge, Innovator",geordi-la-forge-innovator,adbef171-3640-4f77-8c92-b50c109ca303,rare,U,21157,2027-02-05
+trc,Star Trek Commander,2026-11-13,Fleet Captain Christopher Pike,fleet-captain-christopher-pike,e0a9a7a2-c996-4e3e-817d-9283be690c39,rare,U,23047,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Data, Exploring Humanity",data-exploring-humanity,93bfb762-e69e-4d8e-a5b7-e13dd12cd42a,rare,U,15724,2027-02-05
+trc,Star Trek Commander,2026-11-13,Colossal Clone Master,colossal-clone-master,94fee2cf-7604-48fa-9d3c-03ca4af0edfd,rare,U,19855,2027-02-05
+trc,Star Trek Commander,2026-11-13,Chief Miles O'Brien,chief-miles-obrien,c98d476a-2646-4171-bab7-4a4624fce917,rare,U,17712,2027-02-05
+trc,Star Trek Commander,2026-11-13,"U.S.S. Enterprise-E, Sovereign",uss-enterprise-e-sovereign,fa667031-25cf-45c4-97ff-19a73cb30018,rare,W,16652,2027-02-05
+trc,Star Trek Commander,2026-11-13,Tribble Cluster,tribble-cluster,1c1caf0f-9ee8-4eaa-b8e7-309ba9be9282,rare,W,25473,2027-02-05
+trc,Star Trek Commander,2026-11-13,Supplementation Node,supplementation-node,24296042-2963-405b-88d7-28808280ac00,rare,W,14896,2027-02-05
+trc,Star Trek Commander,2026-11-13,Stratagem Emulator,stratagem-emulator,726cd303-f034-4dbe-8139-550feb59f8f3,rare,W,17199,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Spot, Felis catus",spot-felis-catus,25fe4df1-abf7-4f17-9e0d-57e414697400,rare,W,20432,2027-02-05
+trc,Star Trek Commander,2026-11-13,Shuttlecraft Galileo,shuttlecraft-galileo,12e4e6b6-e684-49df-9373-d1e057664272,rare,W,16190,2027-02-05
+trc,Star Trek Commander,2026-11-13,Right of Vengeance,right-of-vengeance,7e019f06-7e87-419e-b51d-e2cb86a6c7f1,rare,W,26740,2027-02-05
+trc,Star Trek Commander,2026-11-13,"M'Ress, Crew Coordinator",mress-crew-coordinator,a33f6ec8-5992-43a1-a16c-d8e83c4017fa,rare,W,18276,2027-02-05
+trc,Star Trek Commander,2026-11-13,Merciful Mandate,merciful-mandate,201269a1-8f11-485a-a9be-6447b189b4df,rare,W,18747,2027-02-05
+trc,Star Trek Commander,2026-11-13,Maturation Chamber,maturation-chamber,585511e1-4cca-4e70-963d-56f98ae49c29,rare,W,15532,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Martok, Hero of the Empire",martok-hero-of-the-empire,d17c3079-372d-4e4f-8214-12a9893088ff,rare,W,24876,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Korok, Liberated Rage",korok-liberated-rage,2f0bad22-a3f5-4b2b-96bf-ff1473e2262d,rare,W,18927,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Julian Bashir, Frontier Doctor",julian-bashir-frontier-doctor,bbc8c2b4-9949-416f-a722-b1645eff64d7,rare,W,20344,2027-02-05
+trc,Star Trek Commander,2026-11-13,Join the Collective,join-the-collective,b1a6d794-0e48-4bbe-b3a3-d9957ed1bfbf,rare,W,16903,2027-02-05
+trc,Star Trek Commander,2026-11-13,Indelicate Healer,indelicate-healer,9d18253d-a38e-48a4-80bf-aa8fe5283584,rare,W,25045,2027-02-05
+trc,Star Trek Commander,2026-11-13,Imperial Hullbreachers,imperial-hullbreachers,14c52244-4d09-49b9-b7c2-17ef1ffa2561,rare,W,25034,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Guinan, Ancient Advisor",guinan-ancient-advisor,b93915ac-744b-4b59-8f16-ae68d6d898c6,rare,W,23929,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Ezri Dax, Newly Joined",ezri-dax-newly-joined,d4fb650a-94fd-4361-9648-45d6ad64b7a2,rare,W,23819,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Ensign Harry Kim, Operations",ensign-harry-kim-operations,d9bc0f83-c522-44c9-baa6-fffdeb02a0f5,rare,W,22353,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Dr. Pulaski, Cynical Clinician",dr-pulaski-cynical-clinician,686d8449-e132-4478-b4f5-f5cadc8971c8,rare,W,23221,2027-02-05
+trc,Star Trek Commander,2026-11-13,Borg Incursion,borg-incursion,f00dfc16-c253-4483-94fb-3c2beabd5820,rare,W,15006,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Beverly Crusher, Ship's Doctor",beverly-crusher-ships-doctor,7a33edc3-e938-463f-8568-7d7a458427c8,rare,W,18975,2027-02-05
+trc,Star Trek Commander,2026-11-13,Balance of Terror,balance-of-terror,0b035f3c-ba21-4a73-b4df-11a7e8c19056,rare,W,20636,2027-02-05
+trc,Star Trek Commander,2026-11-13,Ambassador K'Ehleyr,ambassador-kehleyr,ce60a1a4-1e53-4985-a54f-3627dd35c5f2,rare,W,22077,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Worf, Defiant Commander",worf-defiant-commander,a7fcdbab-491f-40d9-be40-409af0d6c3f5,mythic,BRW,24103,2027-02-05
+trc,Star Trek Commander,2026-11-13,"Jean-Luc Picard, Luminary",jean-luc-picard-luminary,b95a6001-2773-43c1-a5ad-a37ef7c9f054,mythic,RUW,17529,2027-02-05
+trc,Star Trek Commander,2026-11-13,Commander Spock,commander-spock,60644afe-9645-45a1-9eac-70f327daa6a7,mythic,GUW,17852,2027-02-05
+mbc,Mystery Booster Commander Edition,2026-10-19,Valko Indorian,valko-indorian,8023d419-8fd2-4b92-b6ea-f25fd67e6410,rare,B,23357,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,The Everforger,the-everforger,b8354ac6-5285-43dd-9ba5-93064def2e96,rare,,17602,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,"Zagorka, Mother of Sanctum",zagorka-mother-of-sanctum,e444c824-6b9c-4b72-8aa9-a86489c47cbe,rare,GRU,19811,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,"Whtz, the Bibliophile",whtz-the-bibliophile,73ba7ed0-0f08-4ba4-9f51-42c48f1b62ea,rare,UW,12659,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,The Weaver King,the-weaver-king,ed1a6d06-436b-45c0-979c-7802246eeb9e,rare,BU,19161,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,"Venser, Visionary Traveler",venser-visionary-traveler,f4a64308-5f24-47c0-83f9-ee16a3b4f143,rare,UW,25895,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,"Uugguu, the Omniplasm",uugguu-the-omniplasm,df9bb1fc-135d-4efb-b143-81950fc95a27,rare,BGU,14124,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,"Tsagan, Raider Warlord",tsagan-raider-warlord,3194c964-1693-40b6-b4f2-64fe056e7cd9,rare,BRW,18240,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,"Tresserhorn's Lord, Returned",tresserhorns-lord-returned,11cc638c-b1c5-4b73-8eac-00cac6ae32b6,rare,BRU,25173,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,Sifa Grent,sifa-grent,9a3d148c-e1bb-4e7a-a588-00a24041ebf7,rare,BR,23063,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,"Selenia, the Cursed Heart",selenia-the-cursed-heart,7126be80-cebc-4868-b39d-8b215410f575,rare,BW,18025,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,"Rikala, Homarid King",rikala-homarid-king,45284633-8aab-4078-ae5c-7b0d75efe2f5,rare,GU,19154,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,"Olag and Miau, New Friends",olag-and-miau-new-friends,d117825e-fb7d-44dc-a17d-71bd610a6078,rare,BGW,19616,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,Nephilim Epochal,nephilim-epochal,c1198033-47bc-4bee-a3a5-3917dae5cba3,rare,BGRUW,20390,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,The Muckslinger Gang,the-muckslinger-gang,56cacdcf-2f11-4969-9629-446068a15369,rare,BGR,17821,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,"Massimo, the Magician",massimo-the-magician,aa27c281-b909-4274-8216-6fd0be78b3c9,rare,RUW,16892,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,The Madcap Jester,the-madcap-jester,60f3857d-2dcd-427e-aa0f-e2028bbc5acc,rare,BRU,19155,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,"Lyna, Veil of Vengeance",lyna-veil-of-vengeance,82321fa9-7a95-4c9d-988e-2140eaf1a083,rare,BUW,21685,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,"Jandor, Fortuned Traveler",jandor-fortuned-traveler,8c05de43-6f9e-46c1-bc01-551a7fc570d0,rare,GRW,21838,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,"Itazura, Lingering Wick",itazura-lingering-wick,55b45ac9-9ce7-4d17-9efb-3c0c51482950,rare,RU,19710,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,"Homer, the Hermit",homer-the-hermit,a13aa603-8709-43aa-b69a-ee74de79561f,rare,BGU,13610,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,"Grizzlegom, Hurloon Hero",grizzlegom-hurloon-hero,3f5db55a-8bae-4e97-86bd-f2a2dacf07a4,rare,GR,19680,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,"Feroz, Ulgrotha's Warden",feroz-ulgrothas-warden,724bcd6b-4deb-49c0-aa0e-1245bb40dd56,rare,GUW,19708,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,"Elda, Conjurer of Spectacle",elda-conjurer-of-spectacle,7c39639e-c611-46ee-beda-aef466170ba2,rare,GW,17492,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,"Davvol, Evincar of Rath",davvol-evincar-of-rath,e4aca279-b144-4517-acef-d925f4f552e2,rare,BG,26020,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,Chief Magistrate of Mercadia,chief-magistrate-of-mercadia,6b4544d8-0579-4621-8660-4adb3b2a90be,rare,RW,22555,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,Ashaya's Enduring Bond,ashayas-enduring-bond,0339d25b-9591-49c0-bf31-4ba749ebd0b0,rare,GR,19678,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,Arzakon,arzakon,a95d29b9-c30b-4e63-afcb-dec7ed522c5a,rare,BGRUW,18786,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,"Meatsqueak, Hoard Lord",meatsqueak-hoard-lord,57994ace-3dd6-407f-b465-c70b552bd466,rare,G,19208,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,"Maular, the Next Evolution",maular-the-next-evolution,214f4e0a-eba7-4a08-86b2-d490d6ae1048,rare,G,17512,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,Greensleeves,greensleeves,20b90808-0279-46eb-ae51-6990ac679a83,rare,G,26077,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,"Glava, Five-Advents Mage",glava-five-advents-mage,94d9a596-96b3-4fd6-b3f9-62920929c668,rare,G,25429,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,Blor the Impervious,blor-the-impervious,f5f2fa96-8e87-44bc-8c82-e217706d3cab,rare,G,15142,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,"Autumn Willow, Harmony",autumn-willow-harmony,01f9cfd9-47da-4dbe-a21e-53eccad3864a,rare,G,25974,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,The Unluckiest Planeswalker,the-unluckiest-planeswalker,c7ea2ce7-f684-44a2-94b2-d4aa7353f6fc,rare,R,20900,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,"Matoc, Lavamancer",matoc-lavamancer,bbe79ca2-8f05-4f1b-b5d3-84724d3eff3a,rare,R,26706,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,Joven and Chandler,joven-and-chandler,11db8545-eca6-43f5-b9e8-f302acef53a5,rare,R,30041,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,"Jabs, Mistress of Mockery",jabs-mistress-of-mockery,723959e1-8356-4fdb-99e2-818df317dc72,rare,R,20803,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,Dragon's Smile,dragons-smile,e7611ef9-e5fc-45eb-bc3f-4358a27107fd,rare,R,18576,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,"Chira, All In",chira-all-in,f6552921-f949-4f3c-b75d-718c106d712b,rare,R,20728,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,Balefang the Unslayable,balefang-the-unslayable,195d1f2a-0d71-475b-9dd1-0c8efe64ad8f,rare,R,22384,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,"Thomil, the Destroyer",thomil-the-destroyer,fd769cfb-668c-4557-a907-c6c17539c96a,rare,B,19850,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,"Sahir, Visitor in Darkness",sahir-visitor-in-darkness,e1a8f5cf-9b59-46c6-8e41-6e44225ec0f4,rare,B,26423,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,Olinda the Oblivious,olinda-the-oblivious,6ec8a9b8-233f-4de5-8f4c-3d677fbf2f30,rare,B,18919,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,Miss Highwater,miss-highwater,75d7f864-1240-43f5-8dd5-a5f7577bfa5b,rare,B,22014,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,"Kuroki, Thief of Talents",kuroki-thief-of-talents,ce70f16c-ea45-4f1d-aafb-34a5d05d31e7,rare,B,19326,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,"Istvan, Butcher of Eln",istvan-butcher-of-eln,5e277de5-793a-4364-923a-a55b53c0fa85,rare,B,23783,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,"Boss Uramon, Shadow's Reach",boss-uramon-shadows-reach,92eeedc6-a331-445f-af56-c91dac69412b,rare,B,21794,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,"Tolabow, Loch Rascal",tolabow-loch-rascal,56d71eda-4037-45fb-9e98-1725147af6fc,rare,U,21767,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,"Sash and Waistcoat, Unmen",sash-and-waistcoat-unmen,2ff470ee-4532-4ded-a684-a2c0d1253fb3,rare,U,21518,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,Gustha Ebbasdotter,gustha-ebbasdotter,a0a8c04e-3ce7-4945-a6af-7e40a990c82c,rare,U,24241,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,Grandmother Goby,grandmother-goby,2d29c40a-4e13-4d99-bb5a-e991e385b8c2,rare,U,24626,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,"Flitwing, Lyev Detective",flitwing-lyev-detective,e8a9dddd-4527-46cd-8b7e-4f83c5b51e48,rare,U,27351,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,"Dyfed, the Guiding Hand",dyfed-the-guiding-hand,ab23a9e4-2d62-4b01-9d52-593de40811b0,rare,U,23977,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,"Yume, Chronicler of Valor",yume-chronicler-of-valor,f6841a6f-7dd3-4976-9891-539189c0e148,rare,W,19193,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,"Worzel, the Protector",worzel-the-protector,15084803-8470-469b-8cd9-154c2341b96d,rare,W,15502,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,"Seluma, Light of Aysen",seluma-light-of-aysen,dbbf6379-01b4-400d-a277-5887e6be1d0f,rare,W,20113,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,"Nivea, Beloved Battlemage",nivea-beloved-battlemage,2a5376aa-8996-476e-9ee8-1426b0944091,rare,W,21708,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,Grakk the Pacifist,grakk-the-pacifist,56277f60-67b0-41fa-a363-c64e2d794d01,rare,W,24603,2027-01-11
+mbc,Mystery Booster Commander Edition,2026-10-19,"Ekthi, Contaminator Priest",ekthi-contaminator-priest,e298a2a4-0e04-4af9-8638-7c01668d97d0,rare,W,13889,2027-01-11
+frc,Reality Fracture Commander,2026-10-02,"Ginger, Queen of Sweets",ginger-queen-of-sweets,5ea93956-085d-409b-bd95-dd669fa69eeb,rare,,9647,2026-12-25
+frc,Reality Fracture Commander,2026-10-02,The Ur-Sphinx,the-ur-sphinx,4a3fdb8e-4699-4bd9-84e6-3cc7fea0e1ef,rare,BUW,10115,2026-12-25
+frc,Reality Fracture Commander,2026-10-02,"Tamiyo, Upriser Crowned",tamiyo-upriser-crowned,8e0f2e26-1e14-422a-aafe-e1da38ab10a3,rare,RW,11733,2026-12-25
+frc,Reality Fracture Commander,2026-10-02,"Venser, Fervent Forger",venser-fervent-forger,9b1ae6d8-0cf3-4a67-9241-37f4bc5ddbdd,rare,R,12079,2026-12-25
+frc,Reality Fracture Commander,2026-10-02,"Jhoira, Weatherlight Corsair",jhoira-weatherlight-corsair,cf9b0bb5-d545-4efd-9255-39b10c2be0ee,rare,B,10875,2026-12-25
+frc,Reality Fracture Commander,2026-10-02,Teferi's Reproach,teferis-reproach,9381b4a5-a8e0-412d-bc7f-ae15afa0f135,rare,W,12191,2026-12-25
+frc,Reality Fracture Commander,2026-10-02,"Dack Fayden, Helping Hand",dack-fayden-helping-hand,3b21abb0-9a58-4e62-9650-4b04ce2bfb12,rare,W,10893,2026-12-25
+frc,Reality Fracture Commander,2026-10-02,"Nissa, Leyline Tamer",nissa-leyline-tamer,6067b8d0-5b00-402c-967d-e35a1304fafc,mythic,BRUW,7750,2026-12-25
+fra,Reality Fracture,2026-10-02,"Traxos, Scourge Eternal",traxos-scourge-eternal,acf4abde-4034-4fcf-b531-78c935aecd8c,uncommon,,18489,2026-12-25
+fra,Reality Fracture,2026-10-02,"Karn, Argent Defender",karn-argent-defender,aecc621f-67da-41a7-9d47-05ded302ae35,rare,,16499,2026-12-25
+fra,Reality Fracture,2026-10-02,"Vraska, the Cutting Glare",vraska-the-cutting-glare,580de511-863c-4b7a-9d2e-fcdf6e12d54b,rare,BG,17634,2026-12-25
+fra,Reality Fracture,2026-10-02,"Vraska, Soul of Stone",vraska-soul-of-stone,cad63b31-667b-4518-bc49-be4ffb82bc63,rare,RUW,7530,2026-12-25
+fra,Reality Fracture,2026-10-02,"Tam, the Possibility",tam-the-possibility,c92c7744-0c92-4a36-9ada-4ffca812009e,rare,BGRUW,10529,2026-12-25
+fra,Reality Fracture,2026-10-02,"Saheeli, Jewel of Avishkar",saheeli-jewel-of-avishkar,83705258-1f42-41db-a32e-de99ffd759eb,uncommon,RU,11357,2026-12-25
+fra,Reality Fracture,2026-10-02,"Mabel, Valley Hero",mabel-valley-hero,ab56f7cf-9538-45b5-a657-1e2ebef1e92b,uncommon,RW,17480,2026-12-25
+fra,Reality Fracture,2026-10-02,Kiora of Salt and Sand,kiora-of-salt-and-sand,e70bb7f8-8098-49c5-929c-68f63cd821c5,uncommon,GU,18356,2026-12-25
+fra,Reality Fracture,2026-10-02,"Karn, Gilded Guardian",karn-gilded-guardian,20b90a18-ff62-4995-b0d6-fbef44dca357,rare,BGRUW,18226,2026-12-25
+fra,Reality Fracture,2026-10-02,"Hapatra, the Desert Fang",hapatra-the-desert-fang,6894345f-52a6-46e4-b278-0783087daee1,uncommon,BG,19922,2026-12-25
+fra,Reality Fracture,2026-10-02,"Edgar, Ancient Bloodlord",edgar-ancient-bloodlord,cab2bc93-f38b-4301-ac42-05765615586b,uncommon,BW,17289,2026-12-25
+fra,Reality Fracture,2026-10-02,"Yoshimaru, Scrappy Stray",yoshimaru-scrappy-stray,c87da757-3daa-4874-a1e4-be0aa2adcb28,uncommon,G,20176,2026-12-25
+fra,Reality Fracture,2026-10-02,Way of the Wildspeaker,way-of-the-wildspeaker,501580b9-692c-4804-be34-012a25ba8adf,uncommon,G,18027,2026-12-25
+fra,Reality Fracture,2026-10-02,Way of the Paradox,way-of-the-paradox,76771cd1-6b74-49bb-9421-8845fe344567,uncommon,G,10391,2026-12-25
+fra,Reality Fracture,2026-10-02,"Titanbones, Towering Heart",titanbones-towering-heart,510bccb1-61cd-49f1-a54a-80352653d1e3,uncommon,G,16232,2026-12-25
+fra,Reality Fracture,2026-10-02,"Ruric Thar, Magecrusher",ruric-thar-magecrusher,453b2b3c-7df5-4515-9565-82f603cf451b,uncommon,G,20462,2026-12-25
+fra,Reality Fracture,2026-10-02,"Marwyn, the Preserver",marwyn-the-preserver,eb03f6c1-c94f-4f09-b2e9-a55ce5533653,uncommon,G,10903,2026-12-25
+fra,Reality Fracture,2026-10-02,"Loot, the Nexus",loot-the-nexus,a99ce9db-9b7d-45a0-bee7-0875fc62ca48,uncommon,G,12760,2026-12-25
+fra,Reality Fracture,2026-10-02,"Jiang Yanggu, Never Alone",jiang-yanggu-never-alone,4ba661d7-1cb8-4fec-bfaa-5f2797235fcf,uncommon,G,14535,2026-12-25
+fra,Reality Fracture,2026-10-02,"Garruk, Curse Breaker",garruk-curse-breaker,184d4672-05a9-4182-8b3f-3561fb33ed62,mythic,G,10660,2026-12-25
+fra,Reality Fracture,2026-10-02,"Fblthp, Knows the Way",fblthp-knows-the-way,48b891b6-3175-4864-bb98-af131098c557,uncommon,G,20434,2026-12-25
+fra,Reality Fracture,2026-10-02,"Edgar, Moonlit Sovereign",edgar-moonlit-sovereign,1917bda6-c0e1-4c80-8009-74c28cf6b8e9,uncommon,G,21118,2026-12-25
+fra,Reality Fracture,2026-10-02,"Winter, Team Player",winter-team-player,254f133a-eee5-48b9-b19f-110555e49300,uncommon,R,22302,2026-12-25
+fra,Reality Fracture,2026-10-02,Way of the Warlord,way-of-the-warlord,10721d62-dc68-43b4-bfa2-dcb8cf8ea980,uncommon,R,17846,2026-12-25
+fra,Reality Fracture,2026-10-02,Way of the Pyromancer,way-of-the-pyromancer,68d3f547-674a-4d8a-b02f-01bc2f161916,uncommon,R,8732,2026-12-25
+fra,Reality Fracture,2026-10-02,"Tomik, Izzet Sparkmage",tomik-izzet-sparkmage,16604fee-cd8d-41e4-8269-3c7ff756613d,uncommon,R,8465,2026-12-25
+fra,Reality Fracture,2026-10-02,"Tetsuko Umezawa, Pursuer",tetsuko-umezawa-pursuer,708d4567-a5a3-437f-bae4-ae10f1537aa9,uncommon,R,24620,2026-12-25
+fra,Reality Fracture,2026-10-02,"Pia, Determined Rebuilder",pia-determined-rebuilder,a49c0c64-ea87-44f4-9acf-e7181962aeb2,uncommon,R,19737,2026-12-25
+fra,Reality Fracture,2026-10-02,"Marwyn, the Clearcutter",marwyn-the-clearcutter,aff4e43d-cafa-47de-8e39-011f9254a26a,uncommon,R,19172,2026-12-25
+fra,Reality Fracture,2026-10-02,"Koth, the Geomancer",koth-the-geomancer,3b17da84-ae4d-4fc1-a327-85e54e6156c6,uncommon,R,7916,2026-12-25
+fra,Reality Fracture,2026-10-02,Kiora of Fire and Ashes,kiora-of-fire-and-ashes,02b41d0e-82e7-4307-8cc4-8175ff78ea1f,uncommon,R,19523,2026-12-25
+fra,Reality Fracture,2026-10-02,"Jiang Yanggu, Alone",jiang-yanggu-alone,fa8b3557-b35a-4a68-ab85-cf09683f3bc5,uncommon,R,20076,2026-12-25
+fra,Reality Fracture,2026-10-02,"Gallia, the Merrymaker",gallia-the-merrymaker,87f39199-3e4b-44fa-8406-62019eb43c10,uncommon,R,18960,2026-12-25
+fra,Reality Fracture,2026-10-02,"Arni, Renowned Champion",arni-renowned-champion,1a929c4f-ae1f-44d9-a0a7-2ca2dc928dee,uncommon,R,23430,2026-12-25
+fra,Reality Fracture,2026-10-02,"Winter, Tormented Loner",winter-tormented-loner,84eaac2e-74ce-4a16-9faa-409df7c58eb3,uncommon,B,15015,2026-12-25
+fra,Reality Fracture,2026-10-02,Way of the Necromancer,way-of-the-necromancer,f3087daa-d2ff-4227-abff-3398da6297af,uncommon,B,10339,2026-12-25
+fra,Reality Fracture,2026-10-02,Way of the Deathbringer,way-of-the-deathbringer,54775625-bf44-4035-969e-7e70578c8b98,uncommon,B,17267,2026-12-25
+fra,Reality Fracture,2026-10-02,"Tinybones, Pocket Nuisance",tinybones-pocket-nuisance,97dcf9fb-3f2f-4aa6-959a-e3c4889c1673,uncommon,B,10013,2026-12-25
+fra,Reality Fracture,2026-10-02,"Teyo, Diamondblade Mage",teyo-diamondblade-mage,a3bfbe1a-7831-45bd-9e42-790c28f6054c,uncommon,B,25160,2026-12-25
+fra,Reality Fracture,2026-10-02,"Proft, Sinister Mastermind",proft-sinister-mastermind,a350856c-87f2-4605-999f-4e26aa362a55,uncommon,B,24931,2026-12-25
+fra,Reality Fracture,2026-10-02,"Massacre Girl, Most Wanted",massacre-girl-most-wanted,81f35914-73bf-429f-ba20-32e23ac30159,uncommon,B,14327,2026-12-25
+fra,Reality Fracture,2026-10-02,"Mabel, Bitter Recluse",mabel-bitter-recluse,36924990-8e3a-434e-bcd1-f03603cb350d,uncommon,B,21070,2026-12-25
+fra,Reality Fracture,2026-10-02,"Loot, the Anomaly",loot-the-anomaly,e0142e7d-7b0b-4290-a56c-5fa950fdccf8,uncommon,B,20676,2026-12-25
+fra,Reality Fracture,2026-10-02,Liliana the Repentant,liliana-the-repentant,5eb4403f-f199-4f75-a7c6-e76783f9b07d,rare,B,7700,2026-12-25
+fra,Reality Fracture,2026-10-02,Gideon the Oathless,gideon-the-oathless,7afa530f-ea51-4bee-af3b-59b83ea5cb25,rare,B,15029,2026-12-25
+fra,Reality Fracture,2026-10-02,"Garruk, Veiled Butcher",garruk-veiled-butcher,4a6972fe-348a-4a19-a1d0-bdf8f1f9c792,mythic,B,13730,2026-12-25
+fra,Reality Fracture,2026-10-02,"Gallia, Tragic Host",gallia-tragic-host,58285b70-0d13-4723-b5a4-91fb6f9ccf03,uncommon,B,28011,2026-12-25
+fra,Reality Fracture,2026-10-02,"Danitha, Spear of Agony",danitha-spear-of-agony,4b5c7f11-75f2-4bad-86cd-f0232861f569,uncommon,B,25112,2026-12-25
+fra,Reality Fracture,2026-10-02,"Yuriko, Hope from the Shadows",yuriko-hope-from-the-shadows,983f4fde-ab04-44f0-a294-c3b472de0b19,uncommon,U,15855,2026-12-25
+fra,Reality Fracture,2026-10-02,"Yargle, Goliath of Otaria",yargle-goliath-of-otaria,014d0bcd-b80f-4c43-8f00-f4c31e8f3370,uncommon,U,24777,2026-12-25
+fra,Reality Fracture,2026-10-02,Way of the Mind Sculptor,way-of-the-mind-sculptor,94be2e86-ba0e-4b8d-9b9c-114adacb26db,uncommon,U,11180,2026-12-25
+fra,Reality Fracture,2026-10-02,Way of the Cryomancer,way-of-the-cryomancer,7d32c63d-aa9e-4f5d-a3e6-51377a786009,uncommon,U,13515,2026-12-25
+fra,Reality Fracture,2026-10-02,"Traxos, Academy Guardian",traxos-academy-guardian,7b9a574f-6d56-421b-8fbd-94da1e6e3ce1,uncommon,U,18812,2026-12-25
+fra,Reality Fracture,2026-10-02,"Ruric Thar, Biomagus",ruric-thar-biomagus,873fa095-5662-407a-bd24-9a1c4712a428,uncommon,U,19942,2026-12-25
+fra,Reality Fracture,2026-10-02,"Proft, Consulting Detective",proft-consulting-detective,45473bdb-b96f-4213-a46d-b2dbdf6b5e56,uncommon,U,18491,2026-12-25
+fra,Reality Fracture,2026-10-02,"Lyra, Tolarian Archangel",lyra-tolarian-archangel,d9060fff-0b65-4b3d-930d-6e36315b802c,rare,U,12831,2026-12-25
+fra,Reality Fracture,2026-10-02,"Jace, Reality Sculptor",jace-reality-sculptor,bf0e9e00-fba5-448a-9052-ae730aea4bf8,rare,U,8941,2026-12-25
+fra,Reality Fracture,2026-10-02,"Hapatra, the Desert Frost",hapatra-the-desert-frost,ac0f161a-e5ec-4a95-9f37-305bdf1ac900,uncommon,U,18831,2026-12-25
+fra,Reality Fracture,2026-10-02,"Fblthp, Impossibly Lost",fblthp-impossibly-lost,17e7212e-69d8-4014-af98-447baed2cae7,uncommon,U,10516,2026-12-25
+fra,Reality Fracture,2026-10-02,"Arni, Humble Scribe",arni-humble-scribe,a680d1ab-99f2-43d0-b289-5fdba4083d03,uncommon,U,17872,2026-12-25
+fra,Reality Fracture,2026-10-02,"Yuriko, Blade of the Mighty",yuriko-blade-of-the-mighty,f89b0143-4b19-4ab1-a96b-356b21e435ef,uncommon,W,14640,2026-12-25
+fra,Reality Fracture,2026-10-02,"Yoshimaru, Beloved Companion",yoshimaru-beloved-companion,c00a0be5-d9a9-4263-a87e-7bf2d128ab3a,uncommon,W,10183,2026-12-25
+fra,Reality Fracture,2026-10-02,Way of the Mentor,way-of-the-mentor,ce924285-f4c5-44e6-909b-f5f7d302ebaf,uncommon,W,11595,2026-12-25
+fra,Reality Fracture,2026-10-02,Way of the Healer,way-of-the-healer,cb27dc83-85ee-4f54-b032-41cd1806d3ac,uncommon,W,14272,2026-12-25
+fra,Reality Fracture,2026-10-02,"Tomik, Orzhov Lawmage",tomik-orzhov-lawmage,7a501f7e-eec8-45f7-9ac3-483fd8f5ca5e,uncommon,W,12664,2026-12-25
+fra,Reality Fracture,2026-10-02,"Thalia, the Survivor",thalia-the-survivor,55ef129e-698e-424f-be3c-3fbba6c2cc3e,uncommon,W,12743,2026-12-25
+fra,Reality Fracture,2026-10-02,"Teyo, Lightshield Expert",teyo-lightshield-expert,77a9fac6-3c26-4456-9e0b-f5839a3dcae2,uncommon,W,14320,2026-12-25
+fra,Reality Fracture,2026-10-02,"Saheeli, Consul of Oversight",saheeli-consul-of-oversight,dfa95c0e-393d-4b22-9de3-45a7efc0ba14,uncommon,W,17251,2026-12-25
+fra,Reality Fracture,2026-10-02,"Rescue Girl, First Responder",rescue-girl-first-responder,df6fc0b4-333b-4f6c-804c-ba6c8e29c88e,uncommon,W,19103,2026-12-25
+fra,Reality Fracture,2026-10-02,"Lyra, Archangel of Dawn",lyra-archangel-of-dawn,0fca3328-484f-4050-925e-91840710b5d6,rare,W,9500,2026-12-25
+fra,Reality Fracture,2026-10-02,Koth of the Homestead,koth-of-the-homestead,567aeb60-a441-41b1-98f4-54510d299317,uncommon,W,14677,2026-12-25
+fra,Reality Fracture,2026-10-02,Gideon's Memorial,gideons-memorial,c8f08704-7330-4fa9-b456-2e96aa252a2c,rare,W,11802,2026-12-25
+fra,Reality Fracture,2026-10-02,Ghalta the Immovable,ghalta-the-immovable,0d496c6e-8f7b-420f-9197-dacd2feb528f,uncommon,W,10152,2026-12-25
+fra,Reality Fracture,2026-10-02,"Danitha, Sword of Hope",danitha-sword-of-hope,f7b754d3-9863-420d-895d-00e70b8b078a,uncommon,W,14425,2026-12-25
+fra,Reality Fracture,2026-10-02,Vigorbloom Annex,vigorbloom-annex,fcb35d42-bcd2-427c-9640-ff3602b79912,common,GW,14786,2026-12-25
+fra,Reality Fracture,2026-10-02,Transformative Commons,transformative-commons,8ec56e2a-380f-4de7-9fb7-52de803008fc,common,GU,15122,2026-12-25
+fra,Reality Fracture,2026-10-02,Theorix Annex,theorix-annex,00ad5200-5179-4d1b-8bb3-a09e1b31be58,common,BU,13864,2026-12-25
+fra,Reality Fracture,2026-10-02,Theorist's Sanctum,theorists-sanctum,37513bd8-7303-4ac6-a7a7-224184faf758,rare,U,9556,2026-12-25
+fra,Reality Fracture,2026-10-02,Stingerquill Annex,stingerquill-annex,26e20ae5-4059-4d63-9db5-6e12421d1aba,common,BR,15078,2026-12-25
+fra,Reality Fracture,2026-10-02,Room of Refuge,room-of-refuge,27d5b2eb-94fe-45fb-806c-354044de7ba5,common,,15100,2026-12-25
+fra,Reality Fracture,2026-10-02,Roiling Canopy,roiling-canopy,c6e87760-4cd0-4281-82d4-7a377ea960ad,rare,G,7411,2026-12-25
+fra,Reality Fracture,2026-10-02,Meticulous Commons,meticulous-commons,7fdd471f-ec95-4aa7-8f8a-ad8946de5ab4,common,BW,14394,2026-12-25
+fra,Reality Fracture,2026-10-02,Konstrari Annex,konstrari-annex,31ea4f3f-392a-4319-a95b-eb28790a80e6,common,GR,15775,2026-12-25
+fra,Reality Fracture,2026-10-02,Innovative Commons,innovative-commons,6812e4d3-0034-4fc8-9ee9-520f76a0ea94,common,RU,13672,2026-12-25
+fra,Reality Fracture,2026-10-02,Hexhaven Dueling Arena,hexhaven-dueling-arena,2cc075da-f79b-4050-84eb-2c1b9a30260c,uncommon,,14135,2026-12-25
+fra,Reality Fracture,2026-10-02,Formidable Commons,formidable-commons,3e51c060-1e86-4a0e-8fee-8b7273161468,common,BG,15083,2026-12-25
+fra,Reality Fracture,2026-10-02,Fatehold Annex,fatehold-annex,d35876a3-e891-43d3-a50c-69e8469497e0,common,UW,12447,2026-12-25
+fra,Reality Fracture,2026-10-02,Dedicated Commons,dedicated-commons,d4e0749a-e179-4c19-8536-bf8f1a198549,common,RW,13923,2026-12-25
+fra,Reality Fracture,2026-10-02,Murmuring Volume,murmuring-volume,4baa7847-dfcc-4aa3-aa64-2deeaa3f013b,common,,13359,2026-12-25
+fra,Reality Fracture,2026-10-02,Medic's Kitesail,medics-kitesail,eacfe895-5106-437c-b8c1-2ff03c107744,common,,18103,2026-12-25
+fra,Reality Fracture,2026-10-02,Living Library,living-library,81f022a7-fd19-4340-b8a0-6b11ab3e9d91,common,,24849,2026-12-25
+fra,Reality Fracture,2026-10-02,Keeper of the Quiet Hour,keeper-of-the-quiet-hour,ecdfee75-15fd-41ea-89d4-4bfc1fa4d032,common,,21835,2026-12-25
+fra,Reality Fracture,2026-10-02,Eye of Jace,eye-of-jace,c8f802ad-4621-4f71-b52d-fbc55853dc88,uncommon,,13512,2026-12-25
+fra,Reality Fracture,2026-10-02,The Echoverse Fulcrum,the-echoverse-fulcrum,c04197ad-d2f3-499f-b863-bed0c869519c,mythic,,13361,2026-12-25
+fra,Reality Fracture,2026-10-02,"Codie, Ravenous Codex",codie-ravenous-codex,a17e414c-8de0-47fd-bcbc-540c7fec7642,rare,BGRUW,14856,2026-12-25
+fra,Reality Fracture,2026-10-02,Archive Arbiter,archive-arbiter,36cb3d18-019c-464d-b591-8c87e1b81f31,uncommon,,15927,2026-12-25
+fra,Reality Fracture,2026-10-02,Afterthought Sentry,afterthought-sentry,f0c533a2-751a-4c5a-8cec-b83da3c8c62f,common,,25416,2026-12-25
+fra,Reality Fracture,2026-10-02,Woodwork Prodigy // Soul Tether,woodwork-prodigy,f3ed157f-a09b-405f-aec4-0e7a81d80fc8,uncommon,GR,11034,2026-12-25
+fra,Reality Fracture,2026-10-02,Whiplash Wordsmith // Vicious Verse,whiplash-wordsmith,e1ffb884-a89e-4e2a-9beb-8bd5838b6a94,common,BR,23256,2026-12-25
+fra,Reality Fracture,2026-10-02,Warrior's Blades,warriors-blades,f47419a5-b975-4934-a987-ea064a0c7c1a,uncommon,RW,23382,2026-12-25
+fra,Reality Fracture,2026-10-02,Vindictive Triumph,vindictive-triumph,d6b478d1-5015-49ba-b1aa-cbc2b08107a6,rare,BW,17829,2026-12-25
+fra,Reality Fracture,2026-10-02,Vigorbloom Vanguard // Seed Suture,vigorbloom-vanguard,bd416426-d037-45e3-9647-816bf982cbea,uncommon,GW,16527,2026-12-25
+fra,Reality Fracture,2026-10-02,Vigorbloom Charm,vigorbloom-charm,826f17d1-3806-4579-8b1b-2082b7b03d69,uncommon,GW,8537,2026-12-25
+fra,Reality Fracture,2026-10-02,Uldaros Theorix,uldaros-theorix,020d561b-2e5d-439e-9e6a-318d23e73542,mythic,BU,12817,2026-12-25
+fra,Reality Fracture,2026-10-02,Twisted Fates,twisted-fates,3ce30a19-e716-478f-be89-e2d95753cfed,uncommon,BW,25169,2026-12-25
+fra,Reality Fracture,2026-10-02,Twinned Vision,twinned-vision,fa1cc78f-26bc-4d5d-973b-7cb7d7490973,common,RU,15183,2026-12-25
+fra,Reality Fracture,2026-10-02,Theorix Metamage // Omit Variables,theorix-metamage,92a0aa44-0ef7-4e6f-8288-7c33067c5fd1,common,BU,24489,2026-12-25
+fra,Reality Fracture,2026-10-02,Theorix Charm,theorix-charm,cf527bbd-e898-4aa9-909d-daec2f4b62ad,uncommon,BU,15353,2026-12-25
+fra,Reality Fracture,2026-10-02,Tenured Tethermage,tenured-tethermage,571cb06d-55b5-46e4-9678-1f74aca73068,rare,GR,14212,2026-12-25
+fra,Reality Fracture,2026-10-02,Tam's Resistance,tams-resistance,7500b7dc-588d-46bd-acc5-885dcd464668,common,GU,23164,2026-12-25
+fra,Reality Fracture,2026-10-02,Stinging Vitriol,stinging-vitriol,624cf822-0b4e-4f0c-9893-a53cb094f616,rare,BR,23071,2026-12-25
+fra,Reality Fracture,2026-10-02,Stingerquill Voxmancer // Vicious Verse,stingerquill-voxmancer,e8f755f7-ec93-4d2e-bffc-c719984fa13d,uncommon,BR,17040,2026-12-25
+fra,Reality Fracture,2026-10-02,Stingerquill Charm,stingerquill-charm,987aadac-d6a6-4e50-9468-9e8e53cc5529,uncommon,BR,15643,2026-12-25
+fra,Reality Fracture,2026-10-02,Solitary Cell,solitary-cell,66a22b35-3dc0-4a74-8474-e73293403de6,rare,RW,21130,2026-12-25
+fra,Reality Fracture,2026-10-02,Solarium Sentry,solarium-sentry,afddba56-f9a0-4917-8167-c9fd17ca9954,rare,GW,15190,2026-12-25
+fra,Reality Fracture,2026-10-02,Recursive Recruitment,recursive-recruitment,b73e35b0-b8c9-471a-bdff-f7dc8f453d7a,uncommon,BU,26490,2026-12-25
+fra,Reality Fracture,2026-10-02,Prudent Fateseer // Peer Review,prudent-fateseer,63f67baa-3f37-41b8-9ee6-3c37f828917d,uncommon,UW,19671,2026-12-25
+fra,Reality Fracture,2026-10-02,Proctor of Potential,proctor-of-potential,c612ba0a-5134-45fa-a762-f4621bda4f83,rare,UW,13766,2026-12-25
+fra,Reality Fracture,2026-10-02,Primal Witchstalker,primal-witchstalker,c21fafaf-4510-4752-a501-606ae68e6699,uncommon,BG,15379,2026-12-25
+fra,Reality Fracture,2026-10-02,Paradox Shaper // Omit Variables,paradox-shaper,511951ed-fbff-4e44-9429-27f237496672,uncommon,BU,19434,2026-12-25
+fra,Reality Fracture,2026-10-02,Null Summoner,null-summoner,56c412be-daab-4461-931f-1e2ea8ecd75d,rare,BU,26055,2026-12-25
+fra,Reality Fracture,2026-10-02,Mind Meanderer,mind-meanderer,18d1765b-3b60-4dda-93a6-d02a4e53f185,uncommon,GU,30582,2026-12-25
+fra,Reality Fracture,2026-10-02,Kwia Vigorbloom,kwia-vigorbloom,07a28621-e617-46b0-af3e-2efb03b5056a,mythic,GW,8530,2026-12-25
+fra,Reality Fracture,2026-10-02,Konstrari Improviser // Soul Tether,konstrari-improviser,bad2e3b2-ad47-4e17-b35e-0fcc13e82937,common,GR,14412,2026-12-25
+fra,Reality Fracture,2026-10-02,Konstrari Charm,konstrari-charm,40961b23-b153-434a-aeb9-b9c2ff613dcb,uncommon,GR,14745,2026-12-25
+fra,Reality Fracture,2026-10-02,Ingris Stingerquill,ingris-stingerquill,bda098cb-31ec-41a1-a9d7-122877cc69d2,mythic,BR,8400,2026-12-25
+fra,Reality Fracture,2026-10-02,Grim Repriser,grim-repriser,e853e2fb-f90d-4934-aa70-c8d3cdf12e56,uncommon,BR,28774,2026-12-25
+fra,Reality Fracture,2026-10-02,Frostbite Pyromental,frostbite-pyromental,9a104f73-597b-49e3-8088-13db31f61900,rare,RU,24011,2026-12-25
+fra,Reality Fracture,2026-10-02,Ferocity of the Hunt,ferocity-of-the-hunt,747a1b36-eb4f-44e6-9e5a-bb1a0259a471,common,BG,15713,2026-12-25
+fra,Reality Fracture,2026-10-02,Fatehold Chronologist // Peer Review,fatehold-chronologist,1063822f-47d3-42e9-8a21-f62b12609fe1,common,UW,19353,2026-12-25
+fra,Reality Fracture,2026-10-02,Fatehold Charm,fatehold-charm,313aee0e-4090-4589-b323-a4edbda21c68,uncommon,UW,8156,2026-12-25
+fra,Reality Fracture,2026-10-02,Entrust the Spark,entrust-the-spark,b796ecc8-a2e8-4ab9-8736-6825b650434d,rare,GU,15204,2026-12-25
+fra,Reality Fracture,2026-10-02,Emergency Phytomedic // Seed Suture,emergency-phytomedic,7737ccdc-49f2-463e-8ffd-43ab98d11f45,common,GW,19331,2026-12-25
+fra,Reality Fracture,2026-10-02,Desperate Futurescribe,desperate-futurescribe,83c12f50-e5a1-479d-afab-edb0b40412f2,uncommon,UW,24709,2026-12-25
+fra,Reality Fracture,2026-10-02,Denzilore Fatehold,denzilore-fatehold,0f8de7f0-c61d-415d-b4db-4959374343da,mythic,UW,9794,2026-12-25
+fra,Reality Fracture,2026-10-02,Craftwork Crusher,craftwork-crusher,d25284b9-50e4-4dcb-9aaf-6f6478c4a90a,uncommon,GR,20520,2026-12-25
+fra,Reality Fracture,2026-10-02,Clash of Elements,clash-of-elements,78304a06-4c9a-4cdf-b67f-067d88762381,uncommon,RU,23738,2026-12-25
+fra,Reality Fracture,2026-10-02,Charge the Sanctum,charge-the-sanctum,9d835137-584c-46bd-952e-4b2812bba1a3,common,RW,25492,2026-12-25
+fra,Reality Fracture,2026-10-02,Bloombrute,bloombrute,b7040175-7411-43a8-9b46-dba1d7c2135d,uncommon,GW,12372,2026-12-25
+fra,Reality Fracture,2026-10-02,Blessed Ghoul,blessed-ghoul,fe99d90e-4809-4310-a3f7-ceb540511d55,common,BW,23244,2026-12-25
+fra,Reality Fracture,2026-10-02,Avatar of Burgeoning Echoes,avatar-of-burgeoning-echoes,08e8a63c-9fcc-48cf-a9af-15cbaeec943f,mythic,GU,15255,2026-12-25
+fra,Reality Fracture,2026-10-02,Aerid Konstrari,aerid-konstrari,172a8f58-c420-4497-b962-c5853f923667,mythic,GR,9138,2026-12-25
+fra,Reality Fracture,2026-10-02,Wrecking Gecko,wrecking-gecko,4a9e0294-c967-4e90-b776-6d3195034a23,common,G,25765,2026-12-25
+fra,Reality Fracture,2026-10-02,Vinelasher Adept,vinelasher-adept,b5918fb0-c33f-4e33-ac6d-8f94723d4296,common,G,24687,2026-12-25
+fra,Reality Fracture,2026-10-02,Tethermage's Advantage,tethermages-advantage,b4f89885-eeb9-46c7-9820-9758b624ca24,common,G,22072,2026-12-25
+fra,Reality Fracture,2026-10-02,Sureshot Sower,sureshot-sower,5bbc9d7d-91bd-4a58-8d19-f7be650720b7,common,G,27933,2026-12-25
+fra,Reality Fracture,2026-10-02,Something Worth Saving,something-worth-saving,46cf0e3e-3c3e-4eb8-a71a-4b4b87744ced,common,G,17227,2026-12-25
+fra,Reality Fracture,2026-10-02,Simulacrum Shaper,simulacrum-shaper,9e45e2da-7064-4ec0-8d09-55fc7d1aeaa8,rare,G,7161,2026-12-25
+fra,Reality Fracture,2026-10-02,Restore with Empathy,restore-with-empathy,cb1e697f-6689-4f0b-8725-61d51432b8dd,uncommon,G,16904,2026-12-25
+fra,Reality Fracture,2026-10-02,Puppet Crafting,puppet-crafting,d13c111a-ebfc-48ac-b734-f203c7c29d21,rare,G,24574,2026-12-25
+fra,Reality Fracture,2026-10-02,Omnipresence,omnipresence,8dad1fa8-3533-4e3c-b9b3-fcd57b20a33d,mythic,G,14028,2026-12-25
+fra,Reality Fracture,2026-10-02,Inspired Tethermage,inspired-tethermage,80c2784b-f27d-4a51-9380-171eb32b961d,common,G,22400,2026-12-25
+fra,Reality Fracture,2026-10-02,Hunter's Axe,hunters-axe,d7d59fef-1401-464b-b1bb-ee5da92cde51,uncommon,G,16455,2026-12-25
+fra,Reality Fracture,2026-10-02,Hungering Puppetbeast,hungering-puppetbeast,690ae865-87bd-46b2-8e65-c53bd80c1a18,rare,G,15842,2026-12-25
+fra,Reality Fracture,2026-10-02,Heartwood Crafter // Soul Tether,heartwood-crafter,c8b3a070-408e-4a8f-8597-6476eeec0a5f,uncommon,GR,9471,2026-12-25
+fra,Reality Fracture,2026-10-02,Greenhouse Propagator,greenhouse-propagator,b6b77cb9-49a5-4d1a-ae2d-02ae176dc1fa,common,G,10680,2026-12-25
+fra,Reality Fracture,2026-10-02,Gardenize,gardenize,e74a2a4c-ca3c-49e8-9b0f-b4d1bb91fb54,rare,G,8776,2026-12-25
+fra,Reality Fracture,2026-10-02,Flourishing Grapple,flourishing-grapple,6b4f1569-2025-46a8-89ba-79859208b04e,uncommon,G,24583,2026-12-25
+fra,Reality Fracture,2026-10-02,Compel Brutality,compel-brutality,3a9059ac-c595-4e71-b704-b04d2d47db70,common,G,18898,2026-12-25
+fra,Reality Fracture,2026-10-02,Carnivorous Cultivator // Enroot,carnivorous-cultivator,db655c5a-06f6-42bc-8180-d9ca1c1d939a,rare,G,11218,2026-12-25
+fra,Reality Fracture,2026-10-02,Budding Insurgent,budding-insurgent,723669e0-4a04-45ec-8c76-b1a369aa6892,common,G,23316,2026-12-25
+fra,Reality Fracture,2026-10-02,Bestial Incursion,bestial-incursion,bc00f29a-e9d2-4b86-bb22-33b686ac4365,common,G,26314,2026-12-25
+fra,Reality Fracture,2026-10-02,Arcane Amphisbaena,arcane-amphisbaena,5c151e3b-fcf2-4adb-a60b-9eff0c360705,common,G,21537,2026-12-25
+fra,Reality Fracture,2026-10-02,Wrath of the Bloodmane,wrath-of-the-bloodmane,c1994d6a-984d-4b75-9198-1f1822eab6eb,common,R,22125,2026-12-25
+fra,Reality Fracture,2026-10-02,Violent Echoes,violent-echoes,e8ecec61-cc47-4051-a599-0e7470764488,uncommon,R,22252,2026-12-25
+fra,Reality Fracture,2026-10-02,Tether Technician,tether-technician,a9d0657f-2c5e-4b6f-b8ae-d657cc0f7aef,common,R,29032,2026-12-25
+fra,Reality Fracture,2026-10-02,Stingcaster Mage,stingcaster-mage,056b651e-e0e2-4333-9235-d1ffe8fcca29,mythic,R,13802,2026-12-25
+fra,Reality Fracture,2026-10-02,Skilled Battlecarver,skilled-battlecarver,4fc7c7a0-bfff-4833-a0d0-a38dc29e9dfb,common,R,30385,2026-12-25
+fra,Reality Fracture,2026-10-02,Pyre Rhymer // Molten Tide,pyre-rhymer,8940f503-fc6d-4fae-be74-22c660cae1a7,rare,R,12294,2026-12-25
+fra,Reality Fracture,2026-10-02,Pompous Battlemage // Improvised Act,pompous-battlemage,33e3793c-098f-4897-88f3-9f9ce9081e0f,rare,R,16616,2026-12-25
+fra,Reality Fracture,2026-10-02,No Admittance,no-admittance,d53ae01b-87e1-48e1-9fc3-23a734ce6622,common,R,20753,2026-12-25
+fra,Reality Fracture,2026-10-02,Master of Barbs,master-of-barbs,e8c36337-135c-460d-a1da-cc01743dda71,rare,R,14423,2026-12-25
+fra,Reality Fracture,2026-10-02,Identity Echo,identity-echo,4dbf8c43-d7c5-4037-875e-6accd87aaf6f,rare,R,11644,2026-12-25
+fra,Reality Fracture,2026-10-02,Heartstring Puller,heartstring-puller,2cdcf65c-03d2-416f-8a3f-0322f75e8595,common,R,27257,2026-12-25
+fra,Reality Fracture,2026-10-02,Hallway Heckler // Vicious Verse,hallway-heckler,d1af8018-35b5-4b6f-93c8-1ed6bd8c92b1,common,BR,21647,2026-12-25
+fra,Reality Fracture,2026-10-02,Fulminous Forte,fulminous-forte,2a29d028-d1a4-413f-9c01-d6842294420a,uncommon,R,21802,2026-12-25
+fra,Reality Fracture,2026-10-02,Face Yourself,face-yourself,3c0fe71c-bee1-41d3-aeb5-1723028eedde,rare,R,13466,2026-12-25
+fra,Reality Fracture,2026-10-02,Essence Burn,essence-burn,f1216f36-00fd-4d03-85c1-f4910a02d4d0,uncommon,R,25105,2026-12-25
+fra,Reality Fracture,2026-10-02,Eardrum Rattler,eardrum-rattler,25151d18-8e73-4b0d-a8d2-e5fa291e5729,common,R,27643,2026-12-25
+fra,Reality Fracture,2026-10-02,Curse-Marred Demon,curse-marred-demon,f30a084c-5705-40f5-8e0d-2083d33973c7,rare,R,9761,2026-12-25
+fra,Reality Fracture,2026-10-02,Command the Stage,command-the-stage,13bfc51f-d079-40ef-a4ba-47d06d3150a3,uncommon,R,17365,2026-12-25
+fra,Reality Fracture,2026-10-02,Chandra's Emberling,chandras-emberling,d3576617-7867-4c3d-aa31-d6742483465b,common,R,21180,2026-12-25
+fra,Reality Fracture,2026-10-02,Awaken the Inferno,awaken-the-inferno,e729fce5-a1cf-4e95-9fd5-fccf4f704d31,common,R,23068,2026-12-25
+fra,Reality Fracture,2026-10-02,Artifist Acumen,artifist-acumen,129b41cf-8327-42f0-b186-1111b42c08ab,common,R,15327,2026-12-25
+fra,Reality Fracture,2026-10-02,Ajani's Anguish,ajanis-anguish,4a37f4a0-2869-4f81-b51b-4c3e7e0e0671,rare,R,7347,2026-12-25
+fra,Reality Fracture,2026-10-02,Vraska's Final Mercy,vraskas-final-mercy,7799413d-e313-4a05-ad28-f4c926c26d28,rare,B,13678,2026-12-25
+fra,Reality Fracture,2026-10-02,Void Extrapolator // Omit Variables,void-extrapolator,517f84b5-cf99-410d-96ea-910740231dac,common,BU,24842,2026-12-25
+fra,Reality Fracture,2026-10-02,Theoretical Necromancer,theoretical-necromancer,6c5ed756-b999-49f7-9a52-fb8196202f0f,common,B,24769,2026-12-25
+fra,Reality Fracture,2026-10-02,Terminal Criticism,terminal-criticism,213b0814-f768-4408-9cb7-6f5960bcbb7a,uncommon,B,25091,2026-12-25
+fra,Reality Fracture,2026-10-02,Solve for Disappointment,solve-for-disappointment,3241a3f5-7ae5-4497-9dd2-a55f3370a055,common,B,20942,2026-12-25
+fra,Reality Fracture,2026-10-02,Silence the Echo,silence-the-echo,43654381-c55c-4d6d-abfd-12932ceb5a4a,common,B,22834,2026-12-25
+fra,Reality Fracture,2026-10-02,Screeching Soulbreaker,screeching-soulbreaker,47e33aa1-2f54-471c-a484-de13bcd2dceb,common,B,18751,2026-12-25
+fra,Reality Fracture,2026-10-02,Rise of the Deathbringer,rise-of-the-deathbringer,57ea9f63-8267-4303-a3dd-9ded220294dc,rare,B,13855,2026-12-25
+fra,Reality Fracture,2026-10-02,Rewrite Regrets,rewrite-regrets,42565432-3a17-4274-87fc-016ab900e313,uncommon,B,14406,2026-12-25
+fra,Reality Fracture,2026-10-02,Rank Rat,rank-rat,64e7ef06-ba30-4b19-9d44-ca77944cc930,common,B,15564,2026-12-25
+fra,Reality Fracture,2026-10-02,Rampart Hunter,rampart-hunter,0867755a-9fb9-42ad-897e-6206fbfbc1f8,common,B,26019,2026-12-25
+fra,Reality Fracture,2026-10-02,Overwrite the Multiverse,overwrite-the-multiverse,d0372cde-bf30-4a1b-93bb-9ff4ac1c116d,mythic,B,10793,2026-12-25
+fra,Reality Fracture,2026-10-02,Multiply by Zero,multiply-by-zero,d940611f-f84d-43fa-82d6-eecb4fb54164,uncommon,B,12376,2026-12-25
+fra,Reality Fracture,2026-10-02,Lich's Relic,lichs-relic,0540eaca-0e03-4831-955a-192ae2b87d35,rare,B,7761,2026-12-25
+fra,Reality Fracture,2026-10-02,Extrapolate the Impossible,extrapolate-the-impossible,1f47c869-f4a9-43b0-aec0-8da4e3a3fec5,rare,B,27401,2026-12-25
+fra,Reality Fracture,2026-10-02,Extended Absence,extended-absence,973fb1e3-83d5-4763-bea8-799b426a8848,common,B,19796,2026-12-25
+fra,Reality Fracture,2026-10-02,Darklight Phoenix,darklight-phoenix,e4b51c2d-7e56-435b-89d6-85e33df65879,mythic,B,16570,2026-12-25
+fra,Reality Fracture,2026-10-02,Dark Matter Manipulator,dark-matter-manipulator,6a3862f0-8dfc-4ac9-8eb9-faefcad685d4,rare,B,13630,2026-12-25
+fra,Reality Fracture,2026-10-02,Cast Away Doubt,cast-away-doubt,bcf29dd7-6d5a-4139-958e-7c59434c0770,common,B,10050,2026-12-25
+fra,Reality Fracture,2026-10-02,Break Under Pressure,break-under-pressure,8dd23c50-cc84-4064-89cd-8d52fbfbd4ab,uncommon,B,20580,2026-12-25
+fra,Reality Fracture,2026-10-02,Bloodline Recollector // Ancestral Craving,bloodline-recollector,c8e9a7e1-28ae-40e3-8715-1bb0aa2057c7,mythic,B,9318,2026-12-25
+fra,Reality Fracture,2026-10-02,Apex Witchstalker,apex-witchstalker,253d0cf7-65d3-4f13-aaf2-aae5bb60ac46,common,B,22543,2026-12-25
+fra,Reality Fracture,2026-10-02,Variable Chaser // Arc of Fortune,variable-chaser,67c603cc-ad66-4a1c-8386-5901c9c01bfb,rare,U,12824,2026-12-25
+fra,Reality Fracture,2026-10-02,Undulating Witness,undulating-witness,77b684b8-227b-40de-80b4-15d0e70914f4,common,U,28051,2026-12-25
+fra,Reality Fracture,2026-10-02,Theorist's Proxy,theorists-proxy,0089acfe-da66-4dd7-b1e5-4d7407f58257,rare,U,15200,2026-12-25
+fra,Reality Fracture,2026-10-02,Surveillance Phantasm,surveillance-phantasm,b97648b7-ae98-45c9-8f0f-a52d6faf2d2d,common,U,21493,2026-12-25
+fra,Reality Fracture,2026-10-02,Sphinx's Approach,sphinxs-approach,48b1ac27-430f-4fd9-a71b-6ad125c57fe3,common,U,15120,2026-12-25
+fra,Reality Fracture,2026-10-02,Sphinx of False Conclusions,sphinx-of-false-conclusions,9f004382-c57b-4fde-af97-0c85516c3cf4,rare,U,12577,2026-12-25
+fra,Reality Fracture,2026-10-02,Semester Foreseer // Peer Review,semester-foreseer,21b8d59f-a90d-44ff-a2e3-9f439ac3e14a,common,UW,22127,2026-12-25
+fra,Reality Fracture,2026-10-02,Seasoned Cryomancer,seasoned-cryomancer,c3936db3-d3b6-4a92-9773-6f3c52dc419d,mythic,U,16631,2026-12-25
+fra,Reality Fracture,2026-10-02,Protege's Awakening,proteges-awakening,07617648-6490-4719-acec-7705671f7e01,common,U,16388,2026-12-25
+fra,Reality Fracture,2026-10-02,Precise Redaction,precise-redaction,c251b676-0e98-4047-bed1-d72c83aa8da0,uncommon,U,23000,2026-12-25
+fra,Reality Fracture,2026-10-02,Plan for All Outcomes,plan-for-all-outcomes,7fd2cac5-cd29-4a47-9e89-9c6be39a0b67,uncommon,U,11538,2026-12-25
+fra,Reality Fracture,2026-10-02,Perfected Theory,perfected-theory,d824a319-fa74-42e4-9cbe-dba1576d6bad,uncommon,U,17591,2026-12-25
+fra,Reality Fracture,2026-10-02,Mindseeker Oculus,mindseeker-oculus,aa9547b3-e4e4-4557-9dd1-3aa9a7cb9937,common,U,19787,2026-12-25
+fra,Reality Fracture,2026-10-02,Jace's Machinations,jaces-machinations,89bd056d-8f5b-4d0e-b80a-58a984e21100,rare,U,9934,2026-12-25
+fra,Reality Fracture,2026-10-02,Infinite Coursework,infinite-coursework,666b34b5-a0c2-43e3-befd-7c3979313682,common,U,20977,2026-12-25
+fra,Reality Fracture,2026-10-02,Icy Reception,icy-reception,612c7807-be70-4e2f-afd2-3d3c03eddbbe,common,U,19692,2026-12-25
+fra,Reality Fracture,2026-10-02,Divining Duelist,divining-duelist,d0ce03fa-2284-4217-85b2-4db6b8a88c94,common,U,20982,2026-12-25
+fra,Reality Fracture,2026-10-02,Diviner of Victory // Unwind History,diviner-of-victory,e7b78acd-5288-4528-97a8-a5b43de90bf5,rare,U,13756,2026-12-25
+fra,Reality Fracture,2026-10-02,Cryotheory Adept,cryotheory-adept,a9b3ee21-1af1-4e7e-8e48-d7c90d056f5c,common,U,28206,2026-12-25
+fra,Reality Fracture,2026-10-02,Cruel Calculations,cruel-calculations,69b96fe5-9733-4b43-bd66-075742e142d9,rare,U,14323,2026-12-25
+fra,Reality Fracture,2026-10-02,Countersculpt,countersculpt,fc3353e9-fe24-4ca7-bff8-9da767f2903a,uncommon,U,11352,2026-12-25
+fra,Reality Fracture,2026-10-02,Your Fate Ends Here,your-fate-ends-here,28a362c2-0c99-48e0-b9cb-485a6c1f350b,uncommon,W,20221,2026-12-25
+fra,Reality Fracture,2026-10-02,Unflinching Hortimancer,unflinching-hortimancer,7cd0bd74-2463-4e9d-9802-69ac4ef6d543,common,W,17398,2026-12-25
+fra,Reality Fracture,2026-10-02,Surgical Precision,surgical-precision,0caccec3-4942-499a-9434-0c94389afcf8,common,W,16299,2026-12-25
+fra,Reality Fracture,2026-10-02,Shatterwing Pegasus,shatterwing-pegasus,7d6641e7-4d14-4a06-b588-0c752af529bd,common,W,27538,2026-12-25
+fra,Reality Fracture,2026-10-02,Return to the Light Realms,return-to-the-light-realms,217e76ca-ea94-417c-b5b0-82e2302eeee8,mythic,W,7573,2026-12-25
+fra,Reality Fracture,2026-10-02,Repurposed Enforcer,repurposed-enforcer,b775a404-ec0a-47ff-bb9d-eae2273d945b,rare,W,17020,2026-12-25
+fra,Reality Fracture,2026-10-02,Refute Destiny,refute-destiny,2a18b3f0-8a78-46d8-b60f-3cd634062f1b,uncommon,W,23396,2026-12-25
+fra,Reality Fracture,2026-10-02,Prophesied End,prophesied-end,45f4d057-5134-40a2-9590-ddba73a65582,uncommon,W,18225,2026-12-25
+fra,Reality Fracture,2026-10-02,Predictive Preparations,predictive-preparations,d06a5642-861b-4b0d-9ea5-07046b7e1d37,common,W,24782,2026-12-25
+fra,Reality Fracture,2026-10-02,Memory Trap,memory-trap,70616a8c-9b6c-408e-8f3e-2c348ec136d8,common,W,20723,2026-12-25
+fra,Reality Fracture,2026-10-02,Hexhaven Battalion,hexhaven-battalion,158823ed-6015-437a-82b0-8dadb1e9aab2,common,W,21447,2026-12-25
+fra,Reality Fracture,2026-10-02,Guiding Hydra,guiding-hydra,24f1445c-16c9-45c0-be56-0266e6c78cdb,rare,W,11061,2026-12-25
+fra,Reality Fracture,2026-10-02,Graft Surgeon,graft-surgeon,fe7938ce-6289-4bf8-a8f5-85ecccbb7f86,common,W,24172,2026-12-25
+fra,Reality Fracture,2026-10-02,Germinate Recruits,germinate-recruits,2c3a1313-a66e-4317-9732-e4ff9288b0db,rare,W,13342,2026-12-25
+fra,Reality Fracture,2026-10-02,Generous Revival,generous-revival,f8601f5f-0f7c-4689-9d15-137f1e82c49c,uncommon,W,18191,2026-12-25
+fra,Reality Fracture,2026-10-02,Fateshaper Aspirant,fateshaper-aspirant,bb3996b6-b68d-4ea1-b3dd-1600f8da2f1c,common,W,24811,2026-12-25
+fra,Reality Fracture,2026-10-02,Enlightened Confidant,enlightened-confidant,a139eb7f-3853-490c-a839-35d0e5aed7b5,mythic,W,9302,2026-12-25
+fra,Reality Fracture,2026-10-02,Campus Crier,campus-crier,c1a9d60f-a469-48f9-8f1c-3ca5ae86bd64,common,W,24635,2026-12-25
+fra,Reality Fracture,2026-10-02,Blossom-Blessed Angel // Seed Suture,blossom-blessed-angel,cd61c26b-8d3c-4730-92f2-0d94d961bafd,common,GW,20644,2026-12-25
+fra,Reality Fracture,2026-10-02,Academic Ascent,academic-ascent,406e853b-713f-4c89-9efb-aca74a11183f,common,W,21784,2026-12-25
