@@ -21,4 +21,4 @@ python scripts/build_userscript.py   # version = build date, e.g. 2026.11.15
 
 ## Tracker
 
-`tracker/fetch_daily.py` runs daily via GitHub Actions until `TRACK_UNTIL` and appends EDHREC deck counts (`num_decks`, `potential_decks`, `inclusion`) for the top 30 new cards of six recent sets (`tracker/tracked_cards.csv`) to `tracker/daily.csv`. Purpose: find the earliest point after release where inclusion rate is a stable signal.
+`tracker/fetch_daily.py` runs daily via GitHub Actions. It lists every new Commander-legal card (Scryfall, non-reprint) in `tracker/tracked_cards.csv` and records its EDHREC numbers (`num_decks`, `potential_decks`, `inclusion`) in `tracker/daily.csv` every day for its first 12 weeks after release. The first phase (Nov 15 – Dec 12, 2026) tracked only the top 30 cards of six sets. Purpose: decide when and how new cards join the ban list.
