@@ -28,7 +28,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: Test alert
         if: ${{ inputs.test_alert }}
-        run: python scripts/alert.py fail "TEST ALERT (please ignore): checking that pipeline alerts reach you. Close this issue by hand."
+        run: |
+          python scripts/alert.py fail "TEST ALERT (please ignore) - checking that pipeline alerts reach you. Close this issue by hand."
       - name: Check today's run
         if: ${{ !inputs.test_alert }}
         run: |
