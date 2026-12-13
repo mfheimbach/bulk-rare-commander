@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo.jpg" alt="Bulk Rare Commander: Don Quixote and Sancho Panza riding toward the sun" width="320"></p>
+
 # Bulk Rare Commander
 
 **Commander without the staples.**
