@@ -2,7 +2,9 @@ name: Track new-card inclusion
 
 on:
   schedule:
-    - cron: "23 4 * * *"   # daily, 04:23 UTC
+    # GitHub delays scheduled runs by up to ~17 h on this repo, so try four times a day.
+    # Every run only fetches cards still missing for today; once the day is done, runs take ~30 s.
+    - cron: "23 1,7,13,19 * * *"
   workflow_dispatch:
     inputs:
       check_only:
@@ -25,8 +27,8 @@ jobs:
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 

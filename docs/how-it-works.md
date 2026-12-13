@@ -34,6 +34,7 @@ python scripts/build_userscript.py   # version = build date, e.g. 2026.11.15
 
 - Each daily run retries failed cards once after a short pause, checks the numbers for plausibility (no shrinking deck counts, sane 10% mark) and writes `tracker/health.json`.
 - Partial data from a failed run is still committed. Decisions are skipped that day and happen on the next good run, still based on day-21 data. If days 15–21 are lost entirely, a card is decided from its first week of data after day 14 (marked `-late`).
+- **Four attempts a day** (01:23, 07:23, 13:23, 19:23 UTC): GitHub often delays scheduled runs by many hours, so the tracker is scheduled four times; each attempt only fetches cards still missing for today. A run that finds whole days missing since the last good day raises an alert.
 - **Watchdog:** if there is no successful run by 10:41 or 13:41 UTC, the tracker is restarted; at 16:41 UTC it opens an issue.
 - **Alerts** are GitHub issues labelled `pipeline-alert` that mention @mfheimbach; they close themselves on the next successful run. Triggers: too many EDHREC errors, most pages missing (URL change), Scryfall discovery failing, EDHREC numbers unchanged for 2 days, an implausible 10% mark, a failed rotation.
 

@@ -133,6 +133,12 @@ def valid(res, slug):
     return prev is None or decks >= 0.9 * prev  # deck counts only grow; a big drop means bad data
 
 
+health_path = ROOT / "health.json"
+prev_health = json.loads(health_path.read_text()) if health_path.exists() else {}
+if not active:  # today is already complete (one of several daily attempts): keep today's health record
+    print(f"{TODAY}: nothing left to fetch today.")
+    sys.exit(0)
+
 rows, errors, missing, retry = [], [], 0, []
 for t in active:
     res = edhrec(t["slug"])
@@ -163,22 +169,26 @@ with daily.open("a", newline="") as f:
 unchanged = sum(1 for r in rows if last.get(r[2]) == r[3])
 comparable = sum(1 for r in rows if r[2] in last)
 stale = comparable >= 50 and unchanged >= 0.95 * comparable
-health_path = ROOT / "health.json"
-prev_health = json.loads(health_path.read_text()) if health_path.exists() else {}
-stale_days = (prev_health.get("stale_days", 0) + 1) if stale else 0
+same_day = prev_health.get("date") == TODAY.isoformat()
+stale_days = (prev_health.get("stale_days", 0) + (0 if same_day else 1)) if stale else 0
 reachable = len(rows) + len(errors)
 problems = []
 if errors and len(errors) > 0.2 * reachable:
     problems.append(f"Too many EDHREC errors ({len(errors)}/{reachable}): page format changed or requests blocked.")
 if len(active) >= 50 and missing > 0.5 * len(active):
     problems.append(f"{missing}/{len(active)} cards have no EDHREC page: URL scheme changed?")
+last_ok = prev_health.get("last_ok") or prev_health.get("date")
+gap = (TODAY - dt.date.fromisoformat(last_ok)).days - 1 if last_ok else 0
+if gap > 0:  # data collected today, but whole days were missed before it
+    problems.append(f"No tracker data for {gap} day(s) before today (last good day {last_ok}).")
 if discovery_error:  # new releases would miss their week-1 data
     problems.append(f"Scryfall discovery failed: {discovery_error}")
 if stale_days >= 2:
     problems.append(f"EDHREC numbers unchanged for {stale_days} days in a row ({unchanged}/{comparable} cards).")
 health = {"date": TODAY.isoformat(), "active": len(active), "rows": len(rows), "errors": len(errors),
           "missing_pages": missing, "new_cards": len(added), "stale": stale, "stale_days": stale_days,
-          "status": "failed" if problems else "ok", "problems": problems}
+          "status": "failed" if problems else "ok", "problems": problems,
+          "last_ok": TODAY.isoformat() if rows else last_ok}
 health_path.write_text(json.dumps(health, indent=1))
 
 print(f"{TODAY}: {len(added)} new cards listed, {len(active)} active, {len(rows)} rows, "
