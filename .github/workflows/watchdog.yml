@@ -1,0 +1,38 @@
+name: Watchdog
+
+# Catches what a failing run can't report: a scheduled run that GitHub skipped or delayed,
+# a run that hung, or a workflow that got disabled.
+on:
+  schedule:
+    - cron: "41 10 * * *"   # 10:41 UTC: no successful run today -> restart the tracker
+    - cron: "41 13 * * *"   # 13:41 UTC: still none -> restart again
+    - cron: "41 16 * * *"   # 16:41 UTC: still none -> alert
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+  actions: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check today's run
+        run: |
+          today=$(date -u +%F)
+          status=$(python3 -c "import json;h=json.load(open('tracker/health.json'));print(h['date'], h['status'])" 2>/dev/null || echo "none none")
+          echo "health: $status"
+          if [ "$status" = "$today ok" ]; then exit 0; fi
+          running=$(gh run list --workflow track.yml --status in_progress --json databaseId -q 'length')
+          if [ "$running" != "0" ]; then echo "tracker still running"; exit 0; fi
+          if [ "$(date -u +%H)" -lt 15 ]; then
+            echo "No successful run today yet - restarting the tracker."
+            gh workflow run track.yml --ref main
+          else
+            python scripts/alert.py fail "Watchdog: no successful tracker run today ($today). Last health: $status."
+            exit 1
+          fi

@@ -12,10 +12,13 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 jobs:
   rotate:
     runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -34,3 +37,6 @@ jobs:
           git add data CHANGELOG.md userscript
           git commit -m "rotation: new ban list $(date -u +%F)"
           git push
+      - name: Alert on failure
+        if: ${{ failure() }}
+        run: python scripts/alert.py fail "Ban-list rotation failed on $(date -u +%F)."

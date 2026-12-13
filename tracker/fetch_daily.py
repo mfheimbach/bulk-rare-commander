@@ -99,8 +99,11 @@ if os.environ.get("CHECK_ONLY") == "1":
 
 try:
     new = discover()
-except Exception as e:
-    sys.exit(f"Scryfall discovery failed: {e}")
+except Exception as e:  # keep tracking known cards; a failed discovery only delays new ones by a day
+    print(f"WARNING: Scryfall discovery failed: {e}")
+    new, discovery_error = [], str(e)
+else:
+    discovery_error = None
 known = {t["slug"] for t in tracked}
 added = [c for c in new if c["slug"] not in known and not known.add(c["slug"])]
 tracked += added
@@ -114,24 +117,73 @@ done = {(r["date"], r["slug"]) for r in csv.DictReader(daily.open())} if daily.e
 active = [t for t in tracked if t["release"] <= TODAY.isoformat() <= t["track_until"]
           and (TODAY.isoformat(), t["slug"]) not in done]
 
-rows, errors, missing = [], [], 0
+# latest earlier value per card, for sanity and staleness checks
+last = {}
+if daily.exists():
+    for r in csv.DictReader(daily.open()):
+        if r["date"] < TODAY.isoformat():
+            last[r["slug"]] = int(r["num_decks"])
+
+
+def valid(res, slug):
+    decks, potential, incl = res
+    if decks < 0 or potential <= 0 or decks > potential or not 0 <= incl <= 1:
+        return False
+    prev = last.get(slug)
+    return prev is None or decks >= 0.9 * prev  # deck counts only grow; a big drop means bad data
+
+
+rows, errors, missing, retry = [], [], 0, []
 for t in active:
     res = edhrec(t["slug"])
-    if res is None:
-        errors.append(t["name"])
-    elif res == "missing":
+    if res == "missing":
         missing += 1
+    elif res is None or not valid(res, t["slug"]):
+        retry.append(t)
     else:
         rows.append([TODAY.isoformat(), t["set"], t["slug"], *res[:2], round(res[2], 6)])
     time.sleep(0.4)
 
+if retry:  # second pass after a pause: transient errors and rate limits usually clear
+    time.sleep(120)
+    for t in retry:
+        res = edhrec(t["slug"])
+        if res == "missing":
+            missing += 1
+        elif res is None or not valid(res, t["slug"]):
+            errors.append(t["name"])
+        else:
+            rows.append([TODAY.isoformat(), t["set"], t["slug"], *res[:2], round(res[2], 6)])
+        time.sleep(1.0)
+
 with daily.open("a", newline="") as f:
     csv.writer(f).writerows(rows)
 
+# staleness: EDHREC sometimes skips a day; two stale days in a row is a problem
+unchanged = sum(1 for r in rows if last.get(r[2]) == r[3])
+comparable = sum(1 for r in rows if r[2] in last)
+stale = comparable >= 50 and unchanged >= 0.95 * comparable
+health_path = ROOT / "health.json"
+prev_health = json.loads(health_path.read_text()) if health_path.exists() else {}
+stale_days = (prev_health.get("stale_days", 0) + 1) if stale else 0
+reachable = len(rows) + len(errors)
+problems = []
+if errors and len(errors) > 0.2 * reachable:
+    problems.append(f"Too many EDHREC errors ({len(errors)}/{reachable}): page format changed or requests blocked.")
+if len(active) >= 50 and missing > 0.5 * len(active):
+    problems.append(f"{missing}/{len(active)} cards have no EDHREC page: URL scheme changed?")
+if discovery_error:  # new releases would miss their week-1 data
+    problems.append(f"Scryfall discovery failed: {discovery_error}")
+if stale_days >= 2:
+    problems.append(f"EDHREC numbers unchanged for {stale_days} days in a row ({unchanged}/{comparable} cards).")
+health = {"date": TODAY.isoformat(), "active": len(active), "rows": len(rows), "errors": len(errors),
+          "missing_pages": missing, "new_cards": len(added), "stale": stale, "stale_days": stale_days,
+          "status": "failed" if problems else "ok", "problems": problems}
+health_path.write_text(json.dumps(health, indent=1))
+
 print(f"{TODAY}: {len(added)} new cards listed, {len(active)} active, {len(rows)} rows, "
-      f"{missing} without EDHREC page, {len(errors)} errors")
+      f"{missing} without EDHREC page, {len(errors)} errors, stale={stale}")
 if errors:
     print("errors:", "; ".join(errors[:30]))
-reachable = len(rows) + len(errors)
-if active and (reachable == 0 or len(errors) > 0.2 * reachable):
-    sys.exit(f"Too many EDHREC errors ({len(errors)}/{reachable}) - page format changed or requests blocked.")
+if problems:
+    sys.exit(" ".join(problems))

@@ -12,31 +12,61 @@ on:
 
 permissions:
   contents: write
+  issues: write
+
+concurrency:
+  group: tracker
+  cancel-in-progress: false
 
 jobs:
   snapshot:
     runs-on: ubuntu-latest
     timeout-minutes: 330
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+
       - name: Fetch EDHREC numbers
+        id: fetch
+        continue-on-error: true
         env:
           CHECK_ONLY: ${{ inputs.check_only && '1' || '0' }}
         run: python tracker/fetch_daily.py
+
       - name: Decide new cards (3 weeks after release)
-        if: ${{ !inputs.check_only }}
+        id: decide
+        if: ${{ !inputs.check_only && steps.fetch.outcome == 'success' }}
+        continue-on-error: true
         run: |
           python scripts/decide_new_cards.py
           if [ "$(cat .ban_changed)" = "1" ]; then python scripts/build_userscript.py; fi
           rm -f .ban_changed
-      - name: Commit data
+
+      - name: Commit data (also partial data from a failed run)
+        id: commit
         if: ${{ !inputs.check_only }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add tracker/daily.csv tracker/tracked_cards.csv data CHANGELOG.md userscript
-          git diff --cached --quiet || git commit -m "tracker: daily snapshot $(date -u +%F)"
-          git push
+          git add tracker data CHANGELOG.md userscript
+          git diff --cached --quiet && exit 0
+          git commit -m "tracker: daily snapshot $(date -u +%F)"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -q origin main && git push && exit 0
+            sleep $((i * 15))
+          done
+          exit 1
+
+      - name: Alert on failure
+        if: ${{ !inputs.check_only && (failure() || steps.fetch.outcome == 'failure' || steps.decide.outcome == 'failure') }}
+        run: |
+          python scripts/alert.py fail "Daily tracker run failed on $(date -u +%F) (fetch: ${{ steps.fetch.outcome }}, decide: ${{ steps.decide.outcome }}, commit: ${{ steps.commit.outcome }})."
+          exit 1
+
+      - name: Close alert after recovery
+        if: ${{ !inputs.check_only && success() }}
+        run: python scripts/alert.py ok

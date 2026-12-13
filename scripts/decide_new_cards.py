@@ -96,7 +96,13 @@ def threshold_today():
         raise SystemExit(f"Could not determine the 10% mark ({len(decks)} cards read).")
     thr = round(st.median(decks))
     log = ROOT / "data/threshold.csv"
+    prev = [int(r["threshold_decks"]) for r in csv.DictReader(log.open())] if log.exists() else []
+    if not 20000 <= thr <= 200000 or (prev and abs(thr / prev[-1] - 1) > 0.25):
+        raise SystemExit(f"Implausible 10% mark today: {thr} decks (previous {prev[-1] if prev else '-'}). "
+                         "No decisions made; check EDHREC data.")
     new = not log.exists()
+    if any(r["date"] == TODAY.isoformat() for r in (csv.DictReader(log.open()) if log.exists() else [])):
+        return thr  # already logged today (rerun)
     with log.open("a", newline="") as f:
         w = csv.writer(f)
         if new:
@@ -114,15 +120,23 @@ for slug, s in series.items():
     t = max(s)
     week1 = [s[a][1] for a in s if 2 <= a <= 7]
     week3 = [s[a][1] for a in s if 15 <= a <= 21]
+    late = False
+    if len(week1) >= 3 and not week3 and t >= DECIDE_DAY + 7:
+        # outage swallowed days 15-21: use the first week of data after day 14 instead
+        first = min((a for a in s if a >= 15), default=None)
+        week3 = [s[a][1] for a in s if first is not None and first <= a <= first + 6]
+        late = True
     if len(week1) >= 3 and t >= DECIDE_DAY and week3:
         # decide on the numbers as of day 21 (or the last snapshot before it), even if the run is late
-        t = max(a for a in s if a <= DECIDE_DAY)
+        t = max(a for a in s if a <= DECIDE_DAY) if not late else max(a for a in s if a <= first + 6)
         ratio = st.median(week3) / st.median(week1) if st.median(week1) > 0 else 0
         r7 = rate_7d(s, t)
         if ratio >= RATIO_CUT or r7 is None:
             method, proj = "standard-climbing", s[t][0] * 182 / t
         else:
             method, proj = "standard-flat", s[t][0] + r7 * (182 - t)
+        if late:
+            method += "-late"
         provisional = False
     elif len(week1) < 3 and t >= DECIDE_DAY:
         r7 = rate_7d(s, t)
