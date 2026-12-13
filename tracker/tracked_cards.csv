@@ -1,184 +1,184 @@
 set,set_name,release,name,slug,oracle_id,rarity,color_identity,edhrec_rank_at_start,track_until
-tmt,TMNT,2026-03-06,"Krang, Utrom Warlord",krang-utrom-warlord,,mythic,,2993,2026-09-05
-tmt,TMNT,2026-03-06,"Irma, Part-Time Mutant",irma-part-time-mutant,,rare,U,3249,2026-09-05
-tmt,TMNT,2026-03-06,Hidden Hideout,hidden-hideout,,rare,,3321,2026-09-05
-tmt,TMNT,2026-03-06,Level Up,level-up,,rare,G,3780,2026-09-05
-tmt,TMNT,2026-03-06,Ninja Pizza,ninja-pizza,,rare,G,3918,2026-09-05
-tmt,TMNT,2026-03-06,The Ooze,the-ooze,,rare,,3973,2026-09-05
-tmt,TMNT,2026-03-06,Cool but Rude,cool-but-rude,,rare,R,4202,2026-09-05
-tmt,TMNT,2026-03-06,Coin of Mastery,coin-of-mastery,,rare,,4370,2026-09-05
-tmt,TMNT,2026-03-06,Endless Foot Assault,endless-foot-assault,,rare,W,4494,2026-09-05
-tmt,TMNT,2026-03-06,High Score,high-score,,rare,G,4562,2026-09-05
-tmt,TMNT,2026-03-06,Big Mother Mouser,big-mother-mouser,,rare,,4573,2026-09-05
-tmt,TMNT,2026-03-06,"Michelangelo, Weirdness to 11",michelangelo-weirdness-to-11,,rare,G,4613,2026-09-05
-tmt,TMNT,2026-03-06,Super Shredder,super-shredder,,mythic,B,4864,2026-09-05
-tmt,TMNT,2026-03-06,Splinter's Technique,splinters-technique,,rare,B,5009,2026-09-05
-tmt,TMNT,2026-03-06,Lessons from Life,lessons-from-life,,uncommon,GU,5238,2026-09-05
-tmt,TMNT,2026-03-06,South Wind Avatar,south-wind-avatar,,rare,B,5266,2026-09-05
-tmt,TMNT,2026-03-06,Continue?,continue,,rare,W,5293,2026-09-05
-tmt,TMNT,2026-03-06,"Shredder, Shadow Master",shredder-shadow-master,,rare,B,5306,2026-09-05
-tmt,TMNT,2026-03-06,Turtle Lair,turtle-lair,,uncommon,,5407,2026-09-05
-tmt,TMNT,2026-03-06,"Mona Lisa, Science Geek",mona-lisa-science-geek,,uncommon,G,5608,2026-09-05
-tmt,TMNT,2026-03-06,"Mutagen Man, Living Ooze",mutagen-man-living-ooze,,rare,G,5844,2026-09-05
-tmt,TMNT,2026-03-06,"Raph & Mikey, Troublemakers",raph-mikey-troublemakers,,rare,GR,5924,2026-09-05
-tmt,TMNT,2026-03-06,Frog Butler,frog-butler,,common,G,6151,2026-09-05
-tmt,TMNT,2026-03-06,Ninja Teen,ninja-teen,,rare,B,6461,2026-09-05
-tmt,TMNT,2026-03-06,"Krang, the All-Powerful",krang-the-all-powerful,,rare,U,6514,2026-09-05
-tmt,TMNT,2026-03-06,"Raphael, the Nightwatcher",raphael-the-nightwatcher,,rare,R,6539,2026-09-05
-tmt,TMNT,2026-03-06,"Big Apple, 3 a.m.",big-apple-3-am,,rare,,6563,2026-09-05
-tmt,TMNT,2026-03-06,Chrome Dome,chrome-dome,,rare,,6759,2026-09-05
-tmt,TMNT,2026-03-06,Ravenous Robots,ravenous-robots,,rare,R,6776,2026-09-05
-tmt,TMNT,2026-03-06,"Donatello, the Brains",donatello-the-brains,,mythic,U,6790,2026-09-05
-sos,Strixhaven II,2026-04-24,Erode,erode,,rare,W,1595,2026-10-24
-sos,Strixhaven II,2026-04-24,Flashback,flashback,,rare,R,1698,2026-10-24
-sos,Strixhaven II,2026-04-24,Cauldron of Essence,cauldron-of-essence,,rare,BG,1912,2026-10-24
+tmt,TMNT,2026-03-06,"Krang, Utrom Warlord",krang-utrom-warlord,2d56a491-b3eb-4f3e-82ab-981d3036c45d,mythic,,2993,2026-09-05
+tmt,TMNT,2026-03-06,"Irma, Part-Time Mutant",irma-part-time-mutant,deda54da-4fcc-4da3-9337-7768a2db3283,rare,U,3249,2026-09-05
+tmt,TMNT,2026-03-06,Hidden Hideout,hidden-hideout,b639e1fe-d099-4cab-a0d0-a1b33c7f31dd,rare,,3321,2026-09-05
+tmt,TMNT,2026-03-06,Level Up,level-up,88cd43ce-b168-45a4-8d29-6cac5ab42857,rare,G,3780,2026-09-05
+tmt,TMNT,2026-03-06,Ninja Pizza,ninja-pizza,58c615f3-8c3b-47bf-8032-809fc4232ccb,rare,G,3918,2026-09-05
+tmt,TMNT,2026-03-06,The Ooze,the-ooze,82a6fa6f-13c2-4ea3-bec2-c51b56b2783b,rare,,3973,2026-09-05
+tmt,TMNT,2026-03-06,Cool but Rude,cool-but-rude,1f076303-d160-4e02-aa1e-9ed6040c3735,rare,R,4202,2026-09-05
+tmt,TMNT,2026-03-06,Coin of Mastery,coin-of-mastery,d78518ee-df79-48d1-b9d5-4f968b441899,rare,,4370,2026-09-05
+tmt,TMNT,2026-03-06,Endless Foot Assault,endless-foot-assault,77ccafd9-6d76-4658-81ab-bde0454fcc15,rare,W,4494,2026-09-05
+tmt,TMNT,2026-03-06,High Score,high-score,d81fc181-ecb0-43a5-88e8-c61aca3428d8,rare,G,4562,2026-09-05
+tmt,TMNT,2026-03-06,Big Mother Mouser,big-mother-mouser,94751968-e006-45d0-970b-0ed45d28e6cc,rare,,4573,2026-09-05
+tmt,TMNT,2026-03-06,"Michelangelo, Weirdness to 11",michelangelo-weirdness-to-11,170ab932-9d50-4ce7-9a42-08e1edce7e7c,rare,G,4613,2026-09-05
+tmt,TMNT,2026-03-06,Super Shredder,super-shredder,b7ee76bf-d15a-489e-8f05-414788f8f649,mythic,B,4864,2026-09-05
+tmt,TMNT,2026-03-06,Splinter's Technique,splinters-technique,532ee9c3-391c-44db-8ed5-a1d28fd7f876,rare,B,5009,2026-09-05
+tmt,TMNT,2026-03-06,Lessons from Life,lessons-from-life,51df0203-578d-47e1-a9f7-a13445f597d7,uncommon,GU,5238,2026-09-05
+tmt,TMNT,2026-03-06,South Wind Avatar,south-wind-avatar,003e5dc6-8b26-4a0a-a50b-5f0806a7bacd,rare,B,5266,2026-09-05
+tmt,TMNT,2026-03-06,Continue?,continue,175c76c8-f36c-4948-aaa8-0208eac5f0d3,rare,W,5293,2026-09-05
+tmt,TMNT,2026-03-06,"Shredder, Shadow Master",shredder-shadow-master,ee82947d-1cf0-4c53-84d4-81f81c6201ee,rare,B,5306,2026-09-05
+tmt,TMNT,2026-03-06,Turtle Lair,turtle-lair,eb002bbc-08df-4bf0-bea3-46494ad261b6,uncommon,,5407,2026-09-05
+tmt,TMNT,2026-03-06,"Mona Lisa, Science Geek",mona-lisa-science-geek,e6490e98-37a9-4a8b-a04c-cceeb22b0c35,uncommon,G,5608,2026-09-05
+tmt,TMNT,2026-03-06,"Mutagen Man, Living Ooze",mutagen-man-living-ooze,472d9a18-19a0-46c0-a4bf-328ebec7ce41,rare,G,5844,2026-09-05
+tmt,TMNT,2026-03-06,"Raph & Mikey, Troublemakers",raph-mikey-troublemakers,82563a5f-cae4-4ece-876c-0df245d2dc58,rare,GR,5924,2026-09-05
+tmt,TMNT,2026-03-06,Frog Butler,frog-butler,5b865275-4114-44d0-9832-ae5d3b4efba4,common,G,6151,2026-09-05
+tmt,TMNT,2026-03-06,Ninja Teen,ninja-teen,2c5044ff-a303-4276-8e23-7caac30a275b,rare,B,6461,2026-09-05
+tmt,TMNT,2026-03-06,"Krang, the All-Powerful",krang-the-all-powerful,466d5226-f4c7-4d69-9f56-4f893010127f,rare,U,6514,2026-09-05
+tmt,TMNT,2026-03-06,"Raphael, the Nightwatcher",raphael-the-nightwatcher,8c1e5b25-ee5a-4ea9-a715-08dd1a4f51c4,rare,R,6539,2026-09-05
+tmt,TMNT,2026-03-06,"Big Apple, 3 a.m.",big-apple-3-am,dd01ef1f-f6be-498f-82e0-dc04833e685f,rare,,6563,2026-09-05
+tmt,TMNT,2026-03-06,Chrome Dome,chrome-dome,3dc71e16-b935-4ad7-b3f7-945ac2c179a7,rare,,6759,2026-09-05
+tmt,TMNT,2026-03-06,Ravenous Robots,ravenous-robots,45873747-f2a4-4d83-9492-bfc97df7b605,rare,R,6776,2026-09-05
+tmt,TMNT,2026-03-06,"Donatello, the Brains",donatello-the-brains,1ba2f763-5895-4663-b38f-95591ebb2ef4,mythic,U,6790,2026-09-05
+sos,Strixhaven II,2026-04-24,Erode,erode,2e467fab-e808-44d3-99bf-e3621baeb7cb,rare,W,1595,2026-10-24
+sos,Strixhaven II,2026-04-24,Flashback,flashback,02070488-9203-4304-9392-a111d20218c5,rare,R,1698,2026-10-24
+sos,Strixhaven II,2026-04-24,Cauldron of Essence,cauldron-of-essence,a2f8cde8-bf7b-4234-89f0-a95f9dc937e3,rare,BG,1912,2026-10-24
 sos,Strixhaven II,2026-04-24,Grave Researcher // Reanimate,grave-researcher,,rare,B,1950,2026-10-24
-sos,Strixhaven II,2026-04-24,Scorched Geyser,scorched-geyser,,rare,RU,2024,2026-10-24
-sos,Strixhaven II,2026-04-24,Improvisation Capstone,improvisation-capstone,,mythic,R,2246,2026-10-24
-sos,Strixhaven II,2026-04-24,Resonating Lute,resonating-lute,,rare,RU,2432,2026-10-24
+sos,Strixhaven II,2026-04-24,Scorched Geyser,scorched-geyser,f808b510-907a-4c3c-aea1-efb825c8e13e,rare,RU,2024,2026-10-24
+sos,Strixhaven II,2026-04-24,Improvisation Capstone,improvisation-capstone,fd4f0315-567a-4cc5-bc7e-88a9d2cee910,mythic,R,2246,2026-10-24
+sos,Strixhaven II,2026-04-24,Resonating Lute,resonating-lute,9263287d-f782-4318-9ab8-e2e5f8107f5e,rare,RU,2432,2026-10-24
 sos,Strixhaven II,2026-04-24,Studious First-Year // Rampant Growth,studious-first-year,,common,G,2569,2026-10-24
 sos,Strixhaven II,2026-04-24,Emeritus of Woe // Demonic Tutor,emeritus-of-woe,,mythic,B,2653,2026-10-24
-sos,Strixhaven II,2026-04-24,Turbulent Springs,turbulent-springs,,rare,RU,2914,2026-10-24
-sos,Strixhaven II,2026-04-24,Planar Engineering,planar-engineering,,rare,G,2930,2026-10-24
-sos,Strixhaven II,2026-04-24,Germination Practicum,germination-practicum,,mythic,G,2962,2026-10-24
-sos,Strixhaven II,2026-04-24,Turbulent Fen,turbulent-fen,,rare,BG,2965,2026-10-24
-sos,Strixhaven II,2026-04-24,Eclipsed Steppe,eclipsed-steppe,,rare,BW,2984,2026-10-24
-sos,Strixhaven II,2026-04-24,Turbulent Moor,turbulent-moor,,rare,BW,3004,2026-10-24
-sos,Strixhaven II,2026-04-24,Decorum Dissertation,decorum-dissertation,,mythic,B,3113,2026-10-24
-sos,Strixhaven II,2026-04-24,Mana Sculpt,mana-sculpt,,rare,U,3114,2026-10-24
-sos,Strixhaven II,2026-04-24,Tablet of Discovery,tablet-of-discovery,,uncommon,R,3248,2026-10-24
+sos,Strixhaven II,2026-04-24,Turbulent Springs,turbulent-springs,9aef7510-9f06-4939-8cae-f71330d1105e,rare,RU,2914,2026-10-24
+sos,Strixhaven II,2026-04-24,Planar Engineering,planar-engineering,dc48079a-b1c4-4c43-a989-418c78a264ec,rare,G,2930,2026-10-24
+sos,Strixhaven II,2026-04-24,Germination Practicum,germination-practicum,c8d22139-7b25-4bb1-b0d9-d4c622401edf,mythic,G,2962,2026-10-24
+sos,Strixhaven II,2026-04-24,Turbulent Fen,turbulent-fen,114dd40d-5ad8-4913-a08f-572b9521eb5b,rare,BG,2965,2026-10-24
+sos,Strixhaven II,2026-04-24,Eclipsed Steppe,eclipsed-steppe,6216635f-8e6e-40a3-9659-ef6352ab92ce,rare,BW,2984,2026-10-24
+sos,Strixhaven II,2026-04-24,Turbulent Moor,turbulent-moor,2eb4da30-2600-4a7f-8e6c-6a090faa9a8d,rare,BW,3004,2026-10-24
+sos,Strixhaven II,2026-04-24,Decorum Dissertation,decorum-dissertation,f4c57454-d36f-4f38-b7ac-76477a516c3e,mythic,B,3113,2026-10-24
+sos,Strixhaven II,2026-04-24,Mana Sculpt,mana-sculpt,35e2f82e-7ca3-4a92-9134-b7999eef5337,rare,U,3114,2026-10-24
+sos,Strixhaven II,2026-04-24,Tablet of Discovery,tablet-of-discovery,19cf5798-4600-4a66-b1c7-de77bde157d0,uncommon,R,3248,2026-10-24
 sos,Strixhaven II,2026-04-24,Scheming Silvertongue // Sign in Blood,scheming-silvertongue,,rare,B,3318,2026-10-24
-sos,Strixhaven II,2026-04-24,Turbulent Steppe,turbulent-steppe,,rare,RW,3319,2026-10-24
-sos,Strixhaven II,2026-04-24,Turbulent Wilderness,turbulent-wilderness,,rare,GU,3361,2026-10-24
-sos,Strixhaven II,2026-04-24,"Prismari, the Inspiration",prismari-the-inspiration,,mythic,RU,3764,2026-10-24
-sos,Strixhaven II,2026-04-24,"Moseo, Vein's New Dean",moseo-veins-new-dean,,rare,B,3841,2026-10-24
-sos,Strixhaven II,2026-04-24,Restoration Seminar,restoration-seminar,,mythic,W,3885,2026-10-24
-sos,Strixhaven II,2026-04-24,Echocasting Symposium,echocasting-symposium,,mythic,U,4032,2026-10-24
+sos,Strixhaven II,2026-04-24,Turbulent Steppe,turbulent-steppe,db444f9d-4dde-4308-b0f2-7acfe6de871a,rare,RW,3319,2026-10-24
+sos,Strixhaven II,2026-04-24,Turbulent Wilderness,turbulent-wilderness,bd8adca6-4f16-45f8-994a-fe55bd573bd0,rare,GU,3361,2026-10-24
+sos,Strixhaven II,2026-04-24,"Prismari, the Inspiration",prismari-the-inspiration,258f5045-3aa7-4b95-a15f-3172577294a8,mythic,RU,3764,2026-10-24
+sos,Strixhaven II,2026-04-24,"Moseo, Vein's New Dean",moseo-veins-new-dean,c2e2f21a-0338-44d7-96a5-5a277f0ec419,rare,B,3841,2026-10-24
+sos,Strixhaven II,2026-04-24,Restoration Seminar,restoration-seminar,fd0a27a9-7d7e-4a16-9dd0-0715e6c97b36,mythic,W,3885,2026-10-24
+sos,Strixhaven II,2026-04-24,Echocasting Symposium,echocasting-symposium,d88c3554-18db-4e5e-a979-2402990a0311,mythic,U,4032,2026-10-24
 sos,Strixhaven II,2026-04-24,Harmonized Trio // Brainstorm,harmonized-trio,,rare,U,4039,2026-10-24
-sos,Strixhaven II,2026-04-24,Flow State,flow-state,,uncommon,U,4075,2026-10-24
+sos,Strixhaven II,2026-04-24,Flow State,flow-state,e7194bca-0cf4-4a86-8b84-d2f9219a08b3,uncommon,U,4075,2026-10-24
 sos,Strixhaven II,2026-04-24,Stensian Sanguinist // Exsanguinate,stensian-sanguinist,,rare,B,4146,2026-10-24
-sos,Strixhaven II,2026-04-24,Dina's Guidance,dinas-guidance,,rare,BG,4194,2026-10-24
-sos,Strixhaven II,2026-04-24,Mathemagics,mathemagics,,mythic,U,4284,2026-10-24
-msh,Marvel Super Heroes,2026-06-26,The Mind Stone,the-mind-stone,,mythic,W,2996,2026-12-26
-msh,Marvel Super Heroes,2026-06-26,The Ten Rings,the-ten-rings,,mythic,,3737,2026-12-26
-msh,Marvel Super Heroes,2026-06-26,"Mjölnir, Hammer of Thor",mjolnir-hammer-of-thor,,mythic,R,3815,2026-12-26
-msh,Marvel Super Heroes,2026-06-26,"Ultron, Artificial Malevolence",ultron-artificial-malevolence,,mythic,,3970,2026-12-26
-msh,Marvel Super Heroes,2026-06-26,"Shang-Chi, Master of Kung Fu",shang-chi-master-of-kung-fu,,mythic,G,4217,2026-12-26
-msh,Marvel Super Heroes,2026-06-26,"Mole Man, Moloid Master",mole-man-moloid-master,,rare,G,4263,2026-12-26
-msh,Marvel Super Heroes,2026-06-26,Captain America's Shield,captain-americas-shield,,rare,,4642,2026-12-26
-msh,Marvel Super Heroes,2026-06-26,"Mister Fantastic, Reed Richards",mister-fantastic-reed-richards,,uncommon,U,4850,2026-12-26
-msh,Marvel Super Heroes,2026-06-26,Dark Fortress,dark-fortress,,rare,BR,4906,2026-12-26
-msh,Marvel Super Heroes,2026-06-26,Cosmic Cube,cosmic-cube,,mythic,,4936,2026-12-26
+sos,Strixhaven II,2026-04-24,Dina's Guidance,dinas-guidance,a9abed25-9256-4fc7-8afb-edb4286e18f4,rare,BG,4194,2026-10-24
+sos,Strixhaven II,2026-04-24,Mathemagics,mathemagics,5f56a303-b3da-41df-a959-7823a87ee60c,mythic,U,4284,2026-10-24
+msh,Marvel Super Heroes,2026-06-26,The Mind Stone,the-mind-stone,b175e826-09e8-4fae-9f2e-b902f95b282d,mythic,W,2996,2026-12-26
+msh,Marvel Super Heroes,2026-06-26,The Ten Rings,the-ten-rings,a82d855c-50c8-43f2-99ba-a84fe84539c5,mythic,,3737,2026-12-26
+msh,Marvel Super Heroes,2026-06-26,"Mjölnir, Hammer of Thor",mjolnir-hammer-of-thor,7f9a8845-d760-44a7-a4c9-8a20dba4e14a,mythic,R,3815,2026-12-26
+msh,Marvel Super Heroes,2026-06-26,"Ultron, Artificial Malevolence",ultron-artificial-malevolence,a8f25e67-2112-4355-9298-363ed04a5cb8,mythic,,3970,2026-12-26
+msh,Marvel Super Heroes,2026-06-26,"Shang-Chi, Master of Kung Fu",shang-chi-master-of-kung-fu,700ef9c8-698b-45f7-a1fd-dec74e553224,mythic,G,4217,2026-12-26
+msh,Marvel Super Heroes,2026-06-26,"Mole Man, Moloid Master",mole-man-moloid-master,34994475-b914-44f6-8ca1-c2747b6d5956,rare,G,4263,2026-12-26
+msh,Marvel Super Heroes,2026-06-26,Captain America's Shield,captain-americas-shield,8255a797-ddd3-4db0-a3f5-dd8f38c3b908,rare,,4642,2026-12-26
+msh,Marvel Super Heroes,2026-06-26,"Mister Fantastic, Reed Richards",mister-fantastic-reed-richards,7fa5237e-dd79-4646-b935-cb8c6ee803ab,uncommon,U,4850,2026-12-26
+msh,Marvel Super Heroes,2026-06-26,Dark Fortress,dark-fortress,40760bfa-a423-487c-ba29-043b2d00c736,rare,BR,4906,2026-12-26
+msh,Marvel Super Heroes,2026-06-26,Cosmic Cube,cosmic-cube,0866a630-d962-4aa9-a15f-08b2947540ef,mythic,,4936,2026-12-26
 msh,Marvel Super Heroes,2026-06-26,"King T'Challa // Black Panther, Hope Enduring",king-tchalla,,mythic,UW,4971,2026-12-26
-msh,Marvel Super Heroes,2026-06-26,"Shuri, Wakandan Inventor",shuri-wakandan-inventor,,uncommon,U,5003,2026-12-26
-msh,Marvel Super Heroes,2026-06-26,Arc Reactor,arc-reactor,,rare,,5143,2026-12-26
-msh,Marvel Super Heroes,2026-06-26,Gleaming Bastion,gleaming-bastion,,rare,UW,5470,2026-12-26
-msh,Marvel Super Heroes,2026-06-26,Hex Magic,hex-magic,,uncommon,R,5509,2026-12-26
-msh,Marvel Super Heroes,2026-06-26,The Unbeatable Squirrel Girl,the-unbeatable-squirrel-girl,,rare,G,5581,2026-12-26
-msh,Marvel Super Heroes,2026-06-26,Hidden Lair,hidden-lair,,rare,BU,5878,2026-12-26
-msh,Marvel Super Heroes,2026-06-26,Gathering Place,gathering-place,,rare,GW,6168,2026-12-26
-msh,Marvel Super Heroes,2026-06-26,"Captain America, Living Legend",captain-america-living-legend,,uncommon,UW,6390,2026-12-26
-msh,Marvel Super Heroes,2026-06-26,Training Compound,training-compound,,rare,GR,6449,2026-12-26
-msh,Marvel Super Heroes,2026-06-26,Avengers Tower,avengers-tower,,uncommon,,6661,2026-12-26
-msh,Marvel Super Heroes,2026-06-26,The Vision,the-vision,,rare,,6680,2026-12-26
-msh,Marvel Super Heroes,2026-06-26,World War Hulk,world-war-hulk,,rare,G,6695,2026-12-26
+msh,Marvel Super Heroes,2026-06-26,"Shuri, Wakandan Inventor",shuri-wakandan-inventor,a8c047fc-20a9-4c62-b8a6-9ead56d60ad0,uncommon,U,5003,2026-12-26
+msh,Marvel Super Heroes,2026-06-26,Arc Reactor,arc-reactor,55f7b005-31ea-4865-a8f3-460d15bed795,rare,,5143,2026-12-26
+msh,Marvel Super Heroes,2026-06-26,Gleaming Bastion,gleaming-bastion,7785ffd4-f169-475d-9558-ce4877b3378a,rare,UW,5470,2026-12-26
+msh,Marvel Super Heroes,2026-06-26,Hex Magic,hex-magic,2283729c-11db-471c-9f63-46092c97bd00,uncommon,R,5509,2026-12-26
+msh,Marvel Super Heroes,2026-06-26,The Unbeatable Squirrel Girl,the-unbeatable-squirrel-girl,80312910-5d53-44f1-9982-e46dc7532abb,rare,G,5581,2026-12-26
+msh,Marvel Super Heroes,2026-06-26,Hidden Lair,hidden-lair,7069d241-4e66-40bf-afd1-551a4a5457f0,rare,BU,5878,2026-12-26
+msh,Marvel Super Heroes,2026-06-26,Gathering Place,gathering-place,36b58705-c5a5-4547-8d8b-a7c35e1f69ae,rare,GW,6168,2026-12-26
+msh,Marvel Super Heroes,2026-06-26,"Captain America, Living Legend",captain-america-living-legend,67aa946d-e694-494e-ba0c-44880d5bc03e,uncommon,UW,6390,2026-12-26
+msh,Marvel Super Heroes,2026-06-26,Training Compound,training-compound,99c70f4e-de8a-426d-99aa-17b2f87625ba,rare,GR,6449,2026-12-26
+msh,Marvel Super Heroes,2026-06-26,Avengers Tower,avengers-tower,c5fc8e7c-a87e-4586-a13c-d30e0a3aafbf,uncommon,,6661,2026-12-26
+msh,Marvel Super Heroes,2026-06-26,The Vision,the-vision,32aee76a-e738-4898-985a-801d1cce15ea,rare,,6680,2026-12-26
+msh,Marvel Super Heroes,2026-06-26,World War Hulk,world-war-hulk,8c4da760-8913-46ca-b00c-bba6d877d482,rare,G,6695,2026-12-26
 msh,Marvel Super Heroes,2026-06-26,Jennifer Walters // The Sensational She-Hulk,jennifer-walters,,mythic,GW,6738,2026-12-26
-msh,Marvel Super Heroes,2026-06-26,Loki's Scepter,lokis-scepter,,rare,R,6812,2026-12-26
-msh,Marvel Super Heroes,2026-06-26,"Iron Man, Armored Avenger",iron-man-armored-avenger,,rare,U,6950,2026-12-26
-msh,Marvel Super Heroes,2026-06-26,Molecule Man,molecule-man,,rare,,7106,2026-12-26
-msh,Marvel Super Heroes,2026-06-26,Vision of Love,vision-of-love,,common,R,7122,2026-12-26
-msh,Marvel Super Heroes,2026-06-26,Villainous Hideout,villainous-hideout,,uncommon,,7255,2026-12-26
-msh,Marvel Super Heroes,2026-06-26,Baxter Building,baxter-building,,uncommon,,7365,2026-12-26
-hob,The Hobbit,2026-08-14,Gleaming Splendor,gleaming-splendor,,mythic,W,1608,2027-02-13
-hob,The Hobbit,2026-08-14,The Queen of Dale,the-queen-of-dale,,mythic,W,2656,2027-02-13
-hob,The Hobbit,2026-08-14,Wizard's Staff,wizards-staff,,rare,U,2680,2027-02-13
-hob,The Hobbit,2026-08-14,Smaug the Magnificent,smaug-the-magnificent,,mythic,R,3028,2027-02-13
-hob,The Hobbit,2026-08-14,Belladonna Took,belladonna-took,,rare,W,3451,2027-02-13
-hob,The Hobbit,2026-08-14,Radagast of Rhosgobel,radagast-of-rhosgobel,,rare,G,3682,2027-02-13
-hob,The Hobbit,2026-08-14,Bilbo's Gambit,bilbos-gambit,,rare,W,4033,2027-02-13
-hob,The Hobbit,2026-08-14,"Orcrist, Goblin-cleaver",orcrist-goblin-cleaver,,mythic,,4050,2027-02-13
+msh,Marvel Super Heroes,2026-06-26,Loki's Scepter,lokis-scepter,5f8941d8-f8f7-4ec3-86c3-88af8829080b,rare,R,6812,2026-12-26
+msh,Marvel Super Heroes,2026-06-26,"Iron Man, Armored Avenger",iron-man-armored-avenger,c81195d4-19c6-4cac-b312-7f5c33dff962,rare,U,6950,2026-12-26
+msh,Marvel Super Heroes,2026-06-26,Molecule Man,molecule-man,ba944437-0b55-47cb-92dc-2477ce6726c3,rare,,7106,2026-12-26
+msh,Marvel Super Heroes,2026-06-26,Vision of Love,vision-of-love,70c96b50-ac2b-493d-bd15-fc66eb767111,common,R,7122,2026-12-26
+msh,Marvel Super Heroes,2026-06-26,Villainous Hideout,villainous-hideout,cd2888aa-71f3-47ee-ba33-7bb95d5bc836,uncommon,,7255,2026-12-26
+msh,Marvel Super Heroes,2026-06-26,Baxter Building,baxter-building,71bc69a5-7cec-4abd-b97d-13f8e1f9afac,uncommon,,7365,2026-12-26
+hob,The Hobbit,2026-08-14,Gleaming Splendor,gleaming-splendor,c01aeaa5-1d3b-4493-9575-30175dcd780d,mythic,W,1608,2027-02-13
+hob,The Hobbit,2026-08-14,The Queen of Dale,the-queen-of-dale,a2ec1dd0-86c7-423d-b562-ed95b79bf8f7,mythic,W,2656,2027-02-13
+hob,The Hobbit,2026-08-14,Wizard's Staff,wizards-staff,30c3c700-46f4-4a77-8c45-5c7e3a21bd62,rare,U,2680,2027-02-13
+hob,The Hobbit,2026-08-14,Smaug the Magnificent,smaug-the-magnificent,c53b7602-5e36-4900-896c-844bf6eac22e,mythic,R,3028,2027-02-13
+hob,The Hobbit,2026-08-14,Belladonna Took,belladonna-took,011da9c5-aa8a-4fa0-b1f2-62b9f3760476,rare,W,3451,2027-02-13
+hob,The Hobbit,2026-08-14,Radagast of Rhosgobel,radagast-of-rhosgobel,84d648c7-655e-4590-a3e0-366a8a4a4cb3,rare,G,3682,2027-02-13
+hob,The Hobbit,2026-08-14,Bilbo's Gambit,bilbos-gambit,ef71ef07-8a35-41ec-a851-d95e9e3a221b,rare,W,4033,2027-02-13
+hob,The Hobbit,2026-08-14,"Orcrist, Goblin-cleaver",orcrist-goblin-cleaver,cc65821a-1893-4087-b461-35cf9fd26c71,mythic,,4050,2027-02-13
 hob,The Hobbit,2026-08-14,My Precious // Allure of Power,my-precious,,rare,B,4629,2027-02-13
-hob,The Hobbit,2026-08-14,Troop of Ponies,troop-of-ponies,,uncommon,,4665,2027-02-13
-hob,The Hobbit,2026-08-14,"Smaug, Wicked Worm",smaug-wicked-worm,,rare,BR,5100,2027-02-13
+hob,The Hobbit,2026-08-14,Troop of Ponies,troop-of-ponies,bb52b3c3-09f0-4506-b7c0-250ab0b91866,uncommon,,4665,2027-02-13
+hob,The Hobbit,2026-08-14,"Smaug, Wicked Worm",smaug-wicked-worm,20535126-f811-4386-bdce-d73f30691724,rare,BR,5100,2027-02-13
 hob,The Hobbit,2026-08-14,The Arkenstone // Seek the Heart,the-arkenstone,,mythic,W,5381,2027-02-13
-hob,The Hobbit,2026-08-14,Dancing from Dark to Dawn,dancing-from-dark-to-dawn,,mythic,G,5705,2027-02-13
-hob,The Hobbit,2026-08-14,Kíli the Resourceful,kili-the-resourceful,,rare,W,5888,2027-02-13
-hob,The Hobbit,2026-08-14,Hobbit Hole,hobbit-hole,,common,,6054,2027-02-13
-hob,The Hobbit,2026-08-14,Dragon-Cursed Halls,dragon-cursed-halls,,rare,,6184,2027-02-13
-hob,The Hobbit,2026-08-14,"Bard, King of Dale",bard-king-of-dale,,mythic,UW,6333,2027-02-13
-hob,The Hobbit,2026-08-14,Through the Forest Gate,through-the-forest-gate,,rare,G,6368,2027-02-13
-hob,The Hobbit,2026-08-14,Fateful Discovery,fateful-discovery,,mythic,U,6389,2027-02-13
-hob,The Hobbit,2026-08-14,The Misty Mountains Cold,the-misty-mountains-cold,,rare,R,6794,2027-02-13
-hob,The Hobbit,2026-08-14,The Lonely Mountain,the-lonely-mountain,,rare,R,6978,2027-02-13
-hob,The Hobbit,2026-08-14,Elven Passage,elven-passage,,rare,,7045,2027-02-13
+hob,The Hobbit,2026-08-14,Dancing from Dark to Dawn,dancing-from-dark-to-dawn,5ba482e9-fbb0-4d9f-a3a9-414892bcdfed,mythic,G,5705,2027-02-13
+hob,The Hobbit,2026-08-14,Kíli the Resourceful,kili-the-resourceful,840de40b-590e-4bf0-8d16-22b0eff61202,rare,W,5888,2027-02-13
+hob,The Hobbit,2026-08-14,Hobbit Hole,hobbit-hole,17492186-9814-4c41-8111-1f000a96c212,common,,6054,2027-02-13
+hob,The Hobbit,2026-08-14,Dragon-Cursed Halls,dragon-cursed-halls,5be7a4d5-33b7-464b-8851-d4ad35302e62,rare,,6184,2027-02-13
+hob,The Hobbit,2026-08-14,"Bard, King of Dale",bard-king-of-dale,d05db2c1-a19a-4803-8e8a-fa2f9b798181,mythic,UW,6333,2027-02-13
+hob,The Hobbit,2026-08-14,Through the Forest Gate,through-the-forest-gate,acfe54b3-10e3-4fdb-b874-d39fde96c40a,rare,G,6368,2027-02-13
+hob,The Hobbit,2026-08-14,Fateful Discovery,fateful-discovery,72c6174c-fa2c-4ff2-b76e-eb6e890e97c9,mythic,U,6389,2027-02-13
+hob,The Hobbit,2026-08-14,The Misty Mountains Cold,the-misty-mountains-cold,c50282bd-4b57-4c7b-9598-ea67ba49248b,rare,R,6794,2027-02-13
+hob,The Hobbit,2026-08-14,The Lonely Mountain,the-lonely-mountain,3678c06f-8a33-4a6d-bf20-5b92d5c05a95,rare,R,6978,2027-02-13
+hob,The Hobbit,2026-08-14,Elven Passage,elven-passage,97a2cd39-6b54-496b-b3ac-dab9dfed7edc,rare,,7045,2027-02-13
 hob,The Hobbit,2026-08-14,Glóin the Mighty // Easy Pickings,gloin-the-mighty,,uncommon,R,7351,2027-02-13
-hob,The Hobbit,2026-08-14,Beorn the Fierce,beorn-the-fierce,,mythic,G,7361,2027-02-13
+hob,The Hobbit,2026-08-14,Beorn the Fierce,beorn-the-fierce,30ca8e92-5955-46a1-86c1-094a873f518f,mythic,G,7361,2027-02-13
 hob,The Hobbit,2026-08-14,"Gandalf, Goblins' Bane // Flameshape",gandalf-goblins-bane,,mythic,R,7397,2027-02-13
-hob,The Hobbit,2026-08-14,Necklace of Girion,necklace-of-girion,,rare,G,7415,2027-02-13
-hob,The Hobbit,2026-08-14,The Sackville-Bagginses,the-sackville-bagginses,,rare,B,7527,2027-02-13
-hob,The Hobbit,2026-08-14,The Master of Lake-town,the-master-of-lake-town,,rare,B,7550,2027-02-13
+hob,The Hobbit,2026-08-14,Necklace of Girion,necklace-of-girion,9f970385-e7c6-40bf-999e-7015693c2250,rare,G,7415,2027-02-13
+hob,The Hobbit,2026-08-14,The Sackville-Bagginses,the-sackville-bagginses,e3a665f9-6e51-4e0d-923b-e9552d5978a4,rare,B,7527,2027-02-13
+hob,The Hobbit,2026-08-14,The Master of Lake-town,the-master-of-lake-town,89c3c81b-8960-4f79-b2ec-f13560058071,rare,B,7550,2027-02-13
 hob,The Hobbit,2026-08-14,"Glamdring, Foe-hammer // Gleam of Death",glamdring-foe-hammer,,rare,U,7864,2027-02-13
 hob,The Hobbit,2026-08-14,"Bofur, Reliable Guardian // Concerted Care",bofur-reliable-guardian,,uncommon,W,7946,2027-02-13
-fra,Reality Fracture,2026-10-02,Geist of Saint Thalia,geist-of-saint-thalia,,uncommon,U,3629,2027-04-03
-fra,Reality Fracture,2026-10-02,"Avacyn, Angel of Horror",avacyn-angel-of-horror,,rare,B,3935,2027-04-03
-fra,Reality Fracture,2026-10-02,"The Theorist, Jace Beleren",the-theorist-jace-beleren,,mythic,U,4262,2027-04-03
-fra,Reality Fracture,2026-10-02,"Samut, Hazoret's Champion",samut-hazorets-champion,,rare,R,4778,2027-04-03
-fra,Reality Fracture,2026-10-02,Liliana the Faultless,liliana-the-faultless,,rare,W,5464,2027-04-03
-fra,Reality Fracture,2026-10-02,Darksteel Angel,darksteel-angel,,rare,,5553,2027-04-03
-fra,Reality Fracture,2026-10-02,Turbulent Shore,turbulent-shore,,rare,UW,5578,2027-04-03
-fra,Reality Fracture,2026-10-02,Turbulent Wetlands,turbulent-wetlands,,rare,BU,5638,2027-04-03
-fra,Reality Fracture,2026-10-02,Turbulent Crater,turbulent-crater,,rare,BR,6053,2027-04-03
-fra,Reality Fracture,2026-10-02,"Samut, Tyrant of Naktamun",samut-tyrant-of-naktamun,,rare,U,6157,2027-04-03
-fra,Reality Fracture,2026-10-02,Hall of Echoes,hall-of-echoes,,rare,,6188,2027-04-03
-fra,Reality Fracture,2026-10-02,"Pia, Aether Ascetic",pia-aether-ascetic,,uncommon,G,6192,2027-04-03
-fra,Reality Fracture,2026-10-02,Flickering Hound,flickering-hound,,rare,W,6281,2027-04-03
-fra,Reality Fracture,2026-10-02,Craterclaw Colossus,craterclaw-colossus,,mythic,R,6910,2027-04-03
-fra,Reality Fracture,2026-10-02,"Ob Nixilis, the Ascended",ob-nixilis-the-ascended,,rare,W,6964,2027-04-03
-fra,Reality Fracture,2026-10-02,"Jace, Multiverse Architect",jace-multiverse-architect,,mythic,BRUW,7040,2027-04-03
-fra,Reality Fracture,2026-10-02,Verdant Kraken,verdant-kraken,,rare,G,7056,2027-04-03
-fra,Reality Fracture,2026-10-02,"Memnarch, the Warden",memnarch-the-warden,,rare,,7113,2027-04-03
-fra,Reality Fracture,2026-10-02,Hexhaven Invigorator,hexhaven-invigorator,,mythic,G,7144,2027-04-03
-fra,Reality Fracture,2026-10-02,Ghalta the Unstoppable,ghalta-the-unstoppable,,uncommon,G,7296,2027-04-03
-fra,Reality Fracture,2026-10-02,"Emrakul, the Exigent Doom",emrakul-the-exigent-doom,,mythic,,7363,2027-04-03
-fra,Reality Fracture,2026-10-02,Ajani Unrelenting,ajani-unrelenting,,mythic,R,7693,2027-04-03
-fra,Reality Fracture,2026-10-02,"Niv-Mizzet, Ghost Counsel",niv-mizzet-ghost-counsel,,rare,BW,7774,2027-04-03
-fra,Reality Fracture,2026-10-02,Draconic Visitor,draconic-visitor,,rare,R,7868,2027-04-03
-fra,Reality Fracture,2026-10-02,"Omnath, Locus of the Void",omnath-locus-of-the-void,,rare,,7920,2027-04-03
-fra,Reality Fracture,2026-10-02,Sanctum Lurker,sanctum-lurker,,rare,B,8128,2027-04-03
-fra,Reality Fracture,2026-10-02,Loyal Tutor,loyal-tutor,,rare,W,8166,2027-04-03
-fra,Reality Fracture,2026-10-02,"Chandra, Chill of Compliance",chandra-chill-of-compliance,,mythic,U,8217,2027-04-03
-fra,Reality Fracture,2026-10-02,Ajani Resolute,ajani-resolute,,mythic,W,8256,2027-04-03
-fra,Reality Fracture,2026-10-02,Kindred Judgment,kindred-judgment,,rare,W,8668,2027-04-03
-trk,Star Trek,2026-11-13,Deep Space 9,deep-space-9,,mythic,,14712,2027-05-15
-trk,Star Trek,2026-11-13,Type-03 Borg Vessel,type-03-borg-vessel,,rare,W,17013,2027-05-15
-trk,Star Trek,2026-11-13,"One, Borg Evolved",one-borg-evolved,,rare,BUW,17243,2027-05-15
-trk,Star Trek,2026-11-13,Starship Enterprise,starship-enterprise,,rare,,17497,2027-05-15
-trk,Star Trek,2026-11-13,Locutus of Borg,locutus-of-borg,,mythic,BUW,17498,2027-05-15
-trk,Star Trek,2026-11-13,Co-Option Adjutant,co-option-adjutant,,rare,U,17823,2027-05-15
-trk,Star Trek,2026-11-13,The Borg Queen,the-borg-queen,,mythic,BUW,17833,2027-05-15
-trk,Star Trek,2026-11-13,"U.S.S. Enterprise-D, Galaxy-Class",uss-enterprise-d-galaxy-class,,rare,,17876,2027-05-15
-trk,Star Trek,2026-11-13,Dr. Beverly Crusher,dr-beverly-crusher,,mythic,W,17912,2027-05-15
-trk,Star Trek,2026-11-13,Command Subadjunct,command-subadjunct,,uncommon,W,17950,2027-05-15
-trk,Star Trek,2026-11-13,Crystalline Entity,crystalline-entity,,mythic,,18031,2027-05-15
-trk,Star Trek,2026-11-13,Emergency Regeneration,emergency-regeneration,,rare,W,18230,2027-05-15
-trk,Star Trek,2026-11-13,"Jurati, Cordial Queen",jurati-cordial-queen,,rare,UW,18263,2027-05-15
-trk,Star Trek,2026-11-13,Shore Leave Planet,shore-leave-planet,,rare,U,18292,2027-05-15
-trk,Star Trek,2026-11-13,Battle of Wolf 359,battle-of-wolf-359,,rare,B,18500,2027-05-15
-trk,Star Trek,2026-11-13,Borg Scout Sphere,borg-scout-sphere,,rare,U,18564,2027-05-15
-trk,Star Trek,2026-11-13,The Unicomplex,the-unicomplex,,rare,B,18667,2027-05-15
-trk,Star Trek,2026-11-13,"Hugh, First of Many",hugh-first-of-many,,rare,BUW,18727,2027-05-15
-trk,Star Trek,2026-11-13,Captain Kathryn Janeway,captain-kathryn-janeway,,mythic,G,18912,2027-05-15
-trk,Star Trek,2026-11-13,"Mr. Spock, Science Officer",mr-spock-science-officer,,mythic,U,18974,2027-05-15
-trk,Star Trek,2026-11-13,Ambulatory Reactor,ambulatory-reactor,,rare,U,19029,2027-05-15
-trk,Star Trek,2026-11-13,Primary Unimatrix Adjunct,primary-unimatrix-adjunct,,rare,W,19076,2027-05-15
-trk,Star Trek,2026-11-13,Conquest Mission,conquest-mission,,uncommon,W,19124,2027-05-15
-trk,Star Trek,2026-11-13,Queen's Diamond,queens-diamond,,rare,,19307,2027-05-15
-trk,Star Trek,2026-11-13,Class-4 Tactical Cube,class-4-tactical-cube,,rare,,19369,2027-05-15
-trk,Star Trek,2026-11-13,Federation Outpost,federation-outpost,,rare,W,19463,2027-05-15
-trk,Star Trek,2026-11-13,Extraction Integrant,extraction-integrant,,rare,B,19492,2027-05-15
-trk,Star Trek,2026-11-13,Captain Jean-Luc Picard,captain-jean-luc-picard,,mythic,W,19502,2027-05-15
-trk,Star Trek,2026-11-13,"Locutus, the One Who Speaks",locutus-the-one-who-speaks,,uncommon,BW,19528,2027-05-15
-trk,Star Trek,2026-11-13,Borg Cube,borg-cube,,mythic,BW,19698,2027-05-15
+fra,Reality Fracture,2026-10-02,Geist of Saint Thalia,geist-of-saint-thalia,ef32a4a9-14e2-4738-b4c2-53ce5e1d2a53,uncommon,U,3629,2027-04-03
+fra,Reality Fracture,2026-10-02,"Avacyn, Angel of Horror",avacyn-angel-of-horror,4af61d45-7114-4eb4-a905-9e03caf87454,rare,B,3935,2027-04-03
+fra,Reality Fracture,2026-10-02,"The Theorist, Jace Beleren",the-theorist-jace-beleren,89a6e876-0b00-4671-9652-766fd7ef9bf2,mythic,U,4262,2027-04-03
+fra,Reality Fracture,2026-10-02,"Samut, Hazoret's Champion",samut-hazorets-champion,add02a36-8811-438b-a8e1-f5c8a8146b4e,rare,R,4778,2027-04-03
+fra,Reality Fracture,2026-10-02,Liliana the Faultless,liliana-the-faultless,22c2e66d-a2a1-46db-a70a-dff5ad5d6c14,rare,W,5464,2027-04-03
+fra,Reality Fracture,2026-10-02,Darksteel Angel,darksteel-angel,d0259f7d-9bd7-4722-8fb9-439768308516,rare,,5553,2027-04-03
+fra,Reality Fracture,2026-10-02,Turbulent Shore,turbulent-shore,c13c5f07-dac5-47d0-a088-e24b9fbec3c5,rare,UW,5578,2027-04-03
+fra,Reality Fracture,2026-10-02,Turbulent Wetlands,turbulent-wetlands,b51c8659-ec4f-4213-beb1-49a7acd7366c,rare,BU,5638,2027-04-03
+fra,Reality Fracture,2026-10-02,Turbulent Crater,turbulent-crater,e86a0b64-fe4a-4ea8-99e8-35860dbac765,rare,BR,6053,2027-04-03
+fra,Reality Fracture,2026-10-02,"Samut, Tyrant of Naktamun",samut-tyrant-of-naktamun,a275f7ac-7dae-4422-875a-f34f24b6f28a,rare,U,6157,2027-04-03
+fra,Reality Fracture,2026-10-02,Hall of Echoes,hall-of-echoes,dc0a51d4-5b7e-4987-b1fe-349fd118a625,rare,,6188,2027-04-03
+fra,Reality Fracture,2026-10-02,"Pia, Aether Ascetic",pia-aether-ascetic,6519dc16-4960-4220-aaa8-7e4279743714,uncommon,G,6192,2027-04-03
+fra,Reality Fracture,2026-10-02,Flickering Hound,flickering-hound,162421d2-8761-437f-bed9-578b61c96f1f,rare,W,6281,2027-04-03
+fra,Reality Fracture,2026-10-02,Craterclaw Colossus,craterclaw-colossus,71355b51-e70e-47b0-8460-933af3567141,mythic,R,6910,2027-04-03
+fra,Reality Fracture,2026-10-02,"Ob Nixilis, the Ascended",ob-nixilis-the-ascended,3a49b518-61c8-4dea-8008-c5edf8384581,rare,W,6964,2027-04-03
+fra,Reality Fracture,2026-10-02,"Jace, Multiverse Architect",jace-multiverse-architect,3321c134-bf5b-4f63-8035-fca0bbdfa86b,mythic,BRUW,7040,2027-04-03
+fra,Reality Fracture,2026-10-02,Verdant Kraken,verdant-kraken,83c61083-b357-4775-a855-5a9013cc2bdf,rare,G,7056,2027-04-03
+fra,Reality Fracture,2026-10-02,"Memnarch, the Warden",memnarch-the-warden,f2630b02-fb48-4167-8a47-8284f7d4c484,rare,,7113,2027-04-03
+fra,Reality Fracture,2026-10-02,Hexhaven Invigorator,hexhaven-invigorator,12d617b1-c95b-4b1c-a586-ccfdf5898b03,mythic,G,7144,2027-04-03
+fra,Reality Fracture,2026-10-02,Ghalta the Unstoppable,ghalta-the-unstoppable,8e5ea773-a60b-4502-9db5-ce93fa61cc89,uncommon,G,7296,2027-04-03
+fra,Reality Fracture,2026-10-02,"Emrakul, the Exigent Doom",emrakul-the-exigent-doom,4421ab7d-6d9b-4edd-b5a0-53a8ed84da6f,mythic,,7363,2027-04-03
+fra,Reality Fracture,2026-10-02,Ajani Unrelenting,ajani-unrelenting,71620e92-45a4-49cb-94d5-348013ecf886,mythic,R,7693,2027-04-03
+fra,Reality Fracture,2026-10-02,"Niv-Mizzet, Ghost Counsel",niv-mizzet-ghost-counsel,a5350327-e84c-44b6-8359-87882e521048,rare,BW,7774,2027-04-03
+fra,Reality Fracture,2026-10-02,Draconic Visitor,draconic-visitor,6745e850-68f6-480b-a1e0-e06180dde169,rare,R,7868,2027-04-03
+fra,Reality Fracture,2026-10-02,"Omnath, Locus of the Void",omnath-locus-of-the-void,579225b5-50e2-4891-8871-0bf6dbc07e33,rare,,7920,2027-04-03
+fra,Reality Fracture,2026-10-02,Sanctum Lurker,sanctum-lurker,3ebd64d2-c178-45a2-a51f-9869754baa0f,rare,B,8128,2027-04-03
+fra,Reality Fracture,2026-10-02,Loyal Tutor,loyal-tutor,7e52f151-d1f6-4fcb-9b21-1baecae27da6,rare,W,8166,2027-04-03
+fra,Reality Fracture,2026-10-02,"Chandra, Chill of Compliance",chandra-chill-of-compliance,c3dfa1e2-6785-49a0-a194-fb842a8eb63c,mythic,U,8217,2027-04-03
+fra,Reality Fracture,2026-10-02,Ajani Resolute,ajani-resolute,0d60c095-4c6c-4618-8ef3-508f3d454efa,mythic,W,8256,2027-04-03
+fra,Reality Fracture,2026-10-02,Kindred Judgment,kindred-judgment,b5dce42a-a769-4d7d-b29e-8722f79d4092,rare,W,8668,2027-04-03
+trk,Star Trek,2026-11-13,Deep Space 9,deep-space-9,14442f5b-0bad-4c58-b268-d775787571d8,mythic,,14712,2027-05-15
+trk,Star Trek,2026-11-13,Type-03 Borg Vessel,type-03-borg-vessel,ff2ab17e-185b-4782-a4e2-e8ace40ef1bb,rare,W,17013,2027-05-15
+trk,Star Trek,2026-11-13,"One, Borg Evolved",one-borg-evolved,eecdf18b-7a85-4b29-9a8a-26ee40da9e7a,rare,BUW,17243,2027-05-15
+trk,Star Trek,2026-11-13,Starship Enterprise,starship-enterprise,9b627fa4-af4c-482b-b1cf-2ad15938602c,rare,,17497,2027-05-15
+trk,Star Trek,2026-11-13,Locutus of Borg,locutus-of-borg,d0cff43a-2a22-4e05-9f71-983cb297989f,mythic,BUW,17498,2027-05-15
+trk,Star Trek,2026-11-13,Co-Option Adjutant,co-option-adjutant,caafecc0-adfa-478c-8a9d-234d4069300b,rare,U,17823,2027-05-15
+trk,Star Trek,2026-11-13,The Borg Queen,the-borg-queen,b03d6bc2-d9f1-4d03-b1b3-77993bec6547,mythic,BUW,17833,2027-05-15
+trk,Star Trek,2026-11-13,"U.S.S. Enterprise-D, Galaxy-Class",uss-enterprise-d-galaxy-class,d95af032-3efd-40c7-8229-ade9d974934f,rare,,17876,2027-05-15
+trk,Star Trek,2026-11-13,Dr. Beverly Crusher,dr-beverly-crusher,5fe6f4ae-3fb1-4df6-8760-88c8666068df,mythic,W,17912,2027-05-15
+trk,Star Trek,2026-11-13,Command Subadjunct,command-subadjunct,85b67121-340f-4cff-a26d-2160aa923ec3,uncommon,W,17950,2027-05-15
+trk,Star Trek,2026-11-13,Crystalline Entity,crystalline-entity,ca6f43d8-1498-4a13-b1cc-2d135b24a8b6,mythic,,18031,2027-05-15
+trk,Star Trek,2026-11-13,Emergency Regeneration,emergency-regeneration,58e9f5db-c369-42c6-a26d-fc31e25d5f83,rare,W,18230,2027-05-15
+trk,Star Trek,2026-11-13,"Jurati, Cordial Queen",jurati-cordial-queen,4dc4c8a3-17d6-4c2d-bcbf-9cebf261eda6,rare,UW,18263,2027-05-15
+trk,Star Trek,2026-11-13,Shore Leave Planet,shore-leave-planet,b5f50ad0-a9b3-4bfc-aaf4-55199e489265,rare,U,18292,2027-05-15
+trk,Star Trek,2026-11-13,Battle of Wolf 359,battle-of-wolf-359,bb203cf5-1545-43c7-8278-3720616c22f4,rare,B,18500,2027-05-15
+trk,Star Trek,2026-11-13,Borg Scout Sphere,borg-scout-sphere,4cfb6f06-137c-4b41-97ef-6710e899473b,rare,U,18564,2027-05-15
+trk,Star Trek,2026-11-13,The Unicomplex,the-unicomplex,b38fcf9a-464a-432a-b13c-9a206d52dcd9,rare,B,18667,2027-05-15
+trk,Star Trek,2026-11-13,"Hugh, First of Many",hugh-first-of-many,9964f2fe-b7f4-40f5-8e71-948756d27f0a,rare,BUW,18727,2027-05-15
+trk,Star Trek,2026-11-13,Captain Kathryn Janeway,captain-kathryn-janeway,d77d1895-ce02-4302-87c9-649e852fd0ea,mythic,G,18912,2027-05-15
+trk,Star Trek,2026-11-13,"Mr. Spock, Science Officer",mr-spock-science-officer,869bde03-8813-43a9-9df5-a21c62511b4b,mythic,U,18974,2027-05-15
+trk,Star Trek,2026-11-13,Ambulatory Reactor,ambulatory-reactor,fea853c7-7dc8-45c7-829b-d857c65b6ee8,rare,U,19029,2027-05-15
+trk,Star Trek,2026-11-13,Primary Unimatrix Adjunct,primary-unimatrix-adjunct,be3dd0c8-32c2-4a56-9290-1fc9e366bae2,rare,W,19076,2027-05-15
+trk,Star Trek,2026-11-13,Conquest Mission,conquest-mission,35906166-71d1-4089-bbe4-4055edb81fb0,uncommon,W,19124,2027-05-15
+trk,Star Trek,2026-11-13,Queen's Diamond,queens-diamond,44837c9b-971a-44b6-8e55-301cebc3a361,rare,,19307,2027-05-15
+trk,Star Trek,2026-11-13,Class-4 Tactical Cube,class-4-tactical-cube,9c14e21b-a733-4882-8e09-6dbfc85ac3aa,rare,,19369,2027-05-15
+trk,Star Trek,2026-11-13,Federation Outpost,federation-outpost,a8bcc930-3efe-4595-b164-f5985e1dc289,rare,W,19463,2027-05-15
+trk,Star Trek,2026-11-13,Extraction Integrant,extraction-integrant,24964ce8-1eec-49b3-9db1-b895bc686ec5,rare,B,19492,2027-05-15
+trk,Star Trek,2026-11-13,Captain Jean-Luc Picard,captain-jean-luc-picard,04624f75-5981-4607-aa8f-706554f826e1,mythic,W,19502,2027-05-15
+trk,Star Trek,2026-11-13,"Locutus, the One Who Speaks",locutus-the-one-who-speaks,46ba09a7-42e4-42cd-911c-71d0ade01180,uncommon,BW,19528,2027-05-15
+trk,Star Trek,2026-11-13,Borg Cube,borg-cube,a59b854c-0e04-4581-b9d3-1516263d7ace,mythic,BW,19698,2027-05-15
 sld,Secret Lair Drop,2026-11-30,Shai-Hulud,shai-hulud,155ee70b-898c-472f-a5e7-71f14da94894,mythic,G,19581,2027-06-01
 sld,Secret Lair Drop,2026-11-30,Princess Irulan Corrino,princess-irulan-corrino,85f20d9d-588a-4b18-8cc3-3796150630ba,mythic,BUW,19237,2027-06-01
 sld,Secret Lair Drop,2026-11-30,"Muad'Dib, Prophet Foretold",muaddib-prophet-foretold,61a6317a-6abb-4899-a7e4-36035042f8e4,mythic,GRU,18662,2027-06-01

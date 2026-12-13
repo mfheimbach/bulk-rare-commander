@@ -150,6 +150,18 @@ if new_rows:
         if not exists:
             w.writeheader()
         w.writerows(sorted(new_rows, key=lambda r: (-r["banned"], -r["projected_182d"])))
+missing = [b for b in new_bans if not b["oracle_id"]]
+if missing:  # Scryfall marking needs oracle IDs
+    import urllib.request
+    for i in range(0, len(missing), 75):
+        req = urllib.request.Request(
+            "https://api.scryfall.com/cards/collection",
+            data=json.dumps({"identifiers": [{"name": b["name"]} for b in missing[i:i + 75]]}).encode(),
+            headers={"Content-Type": "application/json", "Accept": "application/json",
+                     "User-Agent": "bulk-rare-commander/1.0 (github.com/mfheimbach/bulk-rare-commander)"})
+        found = {c["name"]: c["oracle_id"] for c in json.load(urllib.request.urlopen(req, timeout=60))["data"]}
+        for b in missing[i:i + 75]:
+            b["oracle_id"] = found.get(b["name"], "")
 if new_bans:
     ban["added"] += new_bans
     BAN.write_text(json.dumps(ban, indent=0))

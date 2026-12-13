@@ -6640,7 +6640,7 @@
 "added": [
 {
 "slug": "gleaming-splendor",
-"oracle_id": "",
+"oracle_id": "c01aeaa5-1d3b-4493-9575-30175dcd780d",
 "name": "Gleaming Splendor",
 "set": "hob",
 "date": "2026-12-13",
@@ -6650,7 +6650,7 @@
 },
 {
 "slug": "the-queen-of-dale",
-"oracle_id": "",
+"oracle_id": "a2ec1dd0-86c7-423d-b562-ed95b79bf8f7",
 "name": "The Queen of Dale",
 "set": "hob",
 "date": "2026-12-13",
@@ -6660,7 +6660,7 @@
 },
 {
 "slug": "wizards-staff",
-"oracle_id": "",
+"oracle_id": "30c3c700-46f4-4a77-8c45-5c7e3a21bd62",
 "name": "Wizard's Staff",
 "set": "hob",
 "date": "2026-12-13",
@@ -6670,7 +6670,7 @@
 },
 {
 "slug": "smaug-the-magnificent",
-"oracle_id": "",
+"oracle_id": "c53b7602-5e36-4900-896c-844bf6eac22e",
 "name": "Smaug the Magnificent",
 "set": "hob",
 "date": "2026-12-13",
@@ -6680,7 +6680,7 @@
 },
 {
 "slug": "belladonna-took",
-"oracle_id": "",
+"oracle_id": "011da9c5-aa8a-4fa0-b1f2-62b9f3760476",
 "name": "Belladonna Took",
 "set": "hob",
 "date": "2026-12-13",
@@ -6690,7 +6690,7 @@
 },
 {
 "slug": "radagast-of-rhosgobel",
-"oracle_id": "",
+"oracle_id": "84d648c7-655e-4590-a3e0-366a8a4a4cb3",
 "name": "Radagast of Rhosgobel",
 "set": "hob",
 "date": "2026-12-13",
@@ -6700,7 +6700,7 @@
 },
 {
 "slug": "bilbos-gambit",
-"oracle_id": "",
+"oracle_id": "ef71ef07-8a35-41ec-a851-d95e9e3a221b",
 "name": "Bilbo's Gambit",
 "set": "hob",
 "date": "2026-12-13",
@@ -6710,7 +6710,7 @@
 },
 {
 "slug": "orcrist-goblin-cleaver",
-"oracle_id": "",
+"oracle_id": "cc65821a-1893-4087-b461-35cf9fd26c71",
 "name": "Orcrist, Goblin-cleaver",
 "set": "hob",
 "date": "2026-12-13",
@@ -6720,7 +6720,7 @@
 },
 {
 "slug": "geist-of-saint-thalia",
-"oracle_id": "",
+"oracle_id": "ef32a4a9-14e2-4738-b4c2-53ce5e1d2a53",
 "name": "Geist of Saint Thalia",
 "set": "fra",
 "date": "2026-12-13",
@@ -6730,7 +6730,7 @@
 },
 {
 "slug": "avacyn-angel-of-horror",
-"oracle_id": "",
+"oracle_id": "4af61d45-7114-4eb4-a905-9e03caf87454",
 "name": "Avacyn, Angel of Horror",
 "set": "fra",
 "date": "2026-12-13",
@@ -6740,7 +6740,7 @@
 },
 {
 "slug": "the-theorist-jace-beleren",
-"oracle_id": "",
+"oracle_id": "89a6e876-0b00-4671-9652-766fd7ef9bf2",
 "name": "The Theorist, Jace Beleren",
 "set": "fra",
 "date": "2026-12-13",
@@ -6750,7 +6750,7 @@
 },
 {
 "slug": "samut-hazorets-champion",
-"oracle_id": "",
+"oracle_id": "add02a36-8811-438b-a8e1-f5c8a8146b4e",
 "name": "Samut, Hazoret's Champion",
 "set": "fra",
 "date": "2026-12-13",
@@ -6760,7 +6760,7 @@
 },
 {
 "slug": "liliana-the-faultless",
-"oracle_id": "",
+"oracle_id": "22c2e66d-a2a1-46db-a70a-dff5ad5d6c14",
 "name": "Liliana the Faultless",
 "set": "fra",
 "date": "2026-12-13",
@@ -6770,7 +6770,7 @@
 },
 {
 "slug": "darksteel-angel",
-"oracle_id": "",
+"oracle_id": "d0259f7d-9bd7-4722-8fb9-439768308516",
 "name": "Darksteel Angel",
 "set": "fra",
 "date": "2026-12-13",
@@ -6780,7 +6780,7 @@
 },
 {
 "slug": "turbulent-shore",
-"oracle_id": "",
+"oracle_id": "c13c5f07-dac5-47d0-a088-e24b9fbec3c5",
 "name": "Turbulent Shore",
 "set": "fra",
 "date": "2026-12-13",
@@ -6790,7 +6790,7 @@
 },
 {
 "slug": "turbulent-wetlands",
-"oracle_id": "",
+"oracle_id": "b51c8659-ec4f-4213-beb1-49a7acd7366c",
 "name": "Turbulent Wetlands",
 "set": "fra",
 "date": "2026-12-13",
@@ -6800,7 +6800,7 @@
 },
 {
 "slug": "hall-of-echoes",
-"oracle_id": "",
+"oracle_id": "dc0a51d4-5b7e-4987-b1fe-349fd118a625",
 "name": "Hall of Echoes",
 "set": "fra",
 "date": "2026-12-13",
@@ -6810,7 +6810,7 @@
 },
 {
 "slug": "pia-aether-ascetic",
-"oracle_id": "",
+"oracle_id": "6519dc16-4960-4220-aaa8-7e4279743714",
 "name": "Pia, Aether Ascetic",
 "set": "fra",
 "date": "2026-12-13",
@@ -6820,7 +6820,7 @@
 },
 {
 "slug": "deep-space-9",
-"oracle_id": "",
+"oracle_id": "14442f5b-0bad-4c58-b268-d775787571d8",
 "name": "Deep Space 9",
 "set": "trk",
 "date": "2026-12-13",
@@ -6830,7 +6830,7 @@
 },
 {
 "slug": "the-unicomplex",
-"oracle_id": "",
+"oracle_id": "b38fcf9a-464a-432a-b13c-9a206d52dcd9",
 "name": "The Unicomplex",
 "set": "trk",
 "date": "2026-12-13",
@@ -6840,7 +6840,7 @@
 },
 {
 "slug": "mr-spock-science-officer",
-"oracle_id": "",
+"oracle_id": "869bde03-8813-43a9-9df5-a21c62511b4b",
 "name": "Mr. Spock, Science Officer",
 "set": "trk",
 "date": "2026-12-13",
@@ -6850,7 +6850,7 @@
 },
 {
 "slug": "federation-outpost",
-"oracle_id": "",
+"oracle_id": "a8bcc930-3efe-4595-b164-f5985e1dc289",
 "name": "Federation Outpost",
 "set": "trk",
 "date": "2026-12-13",
@@ -6860,7 +6860,7 @@
 },
 {
 "slug": "the-mind-stone",
-"oracle_id": "",
+"oracle_id": "b175e826-09e8-4fae-9f2e-b902f95b282d",
 "name": "The Mind Stone",
 "set": "msh",
 "date": "2026-12-13",
