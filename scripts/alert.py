@@ -47,6 +47,12 @@ try:
         else:
             created = api("issues", "title=Pipeline broken: " + msg[:80], f"body={body}", f"labels[]={LABEL}")
             print("opened issue", created and created.get("html_url"))
+    elif mode == "info":  # format news (e.g. Commander unbans): its own issue, never auto-closed
+        api("labels", "name=legality-change", "color=0E8A16", "description=Commander ban list changed")
+        created = api("issues", "title=" + msg[:90], f"body=@{OWNER} {msg}\n\nRun: {RUN}\n\n"
+                      "Unbanned cards are tracked like new releases: pending (banned) until their day-21 decision.",
+                      "labels[]=legality-change")
+        print("opened info issue", created and created.get("html_url"))
     elif num:
         api(f"issues/{num}/comments", f"body=Recovered: {RUN}")
         api(f"issues/{num}", "state=closed", method="PATCH")

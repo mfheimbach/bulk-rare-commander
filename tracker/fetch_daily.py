@@ -28,9 +28,10 @@ ROOT = pathlib.Path(__file__).resolve().parent
 TODAY = dt.date.today()
 WINDOW_DAYS = int(os.environ.get("WINDOW_DAYS", "183"))  # track each card for ~6 months after release
 UA = "bulk-rare-commander/1.0 (github.com/mfheimbach/bulk-rare-commander)"
-REC = re.compile(r'"rec\\?":\{\\?"inclusion\\?":([0-9.eE-]+),\\?"numDecks\\?":(\d+),\\?"potentialDecks\\?":(\d+)')
+REC = re.compile(r'"rec\\?":\{([^}]*)\}')
+FIELD = lambda name, body: re.search(r'\\?"' + name + r'\\?":([0-9.eE-]+)', body)
 FIELDS = ["set", "set_name", "release", "name", "slug", "oracle_id", "rarity", "color_identity",
-          "edhrec_rank_at_start", "track_until"]
+          "edhrec_rank_at_start", "track_until", "kind"]  # kind: "" = new card, "unban" = unbanned in Commander
 
 
 def slug(name):
@@ -54,8 +55,15 @@ def edhrec(card_slug):
     for attempt in range(4):
         try:
             m = REC.search(http(url, {"User-Agent": "Mozilla/5.0 (" + UA + ")", "Accept-Encoding": "gzip"}))
-            # page loaded but record not found: format change -> error, no retry
-            return (int(m.group(2)), int(m.group(3)), float(m.group(1))) if m else None
+            if not m:  # page loaded but record not found: format change -> error, no retry
+                return None
+            nd, pd, inc = (FIELD(k, m.group(1)) for k in ("numDecks", "potentialDecks", "inclusion"))
+            if not nd or not pd:
+                return None
+            if int(pd.group(1)) == 0:  # EDHREC has no data for this card (yet), e.g. it was banned until now
+                return "missing"
+            incl = float(inc.group(1)) if inc else int(nd.group(1)) / int(pd.group(1))
+            return int(nd.group(1)), int(pd.group(1)), incl
         except urllib.error.HTTPError as e:
             if e.code == 404:
                 return "missing"
@@ -104,6 +112,42 @@ except Exception as e:  # keep tracking known cards; a failed discovery only del
     new, discovery_error = [], str(e)
 else:
     discovery_error = None
+# ---------- Commander ban-list changes: unbanned cards are treated like new releases ----------
+def commander_banned():
+    url = "https://api.scryfall.com/cards/search?" + urllib.parse.urlencode({"q": "banned:commander", "unique": "cards"})
+    out = {}
+    while url:
+        d = http(url, {"User-Agent": UA, "Accept": "application/json"}, as_json=True)
+        out.update({c["oracle_id"]: c for c in d["data"]})
+        url = d.get("next_page") if d.get("has_more") else None
+        time.sleep(0.15)
+    return out
+
+
+legality_notes = []
+try:
+    banned_now = commander_banned()
+    bl_path = ROOT.parent / "data/commander_banned.json"
+    before = json.loads(bl_path.read_text()) if bl_path.exists() else None
+    if before is not None:
+        tracked_slugs = {t["slug"] for t in tracked}
+        for oid, name in before.items():
+            if oid in banned_now:
+                continue
+            sl = slug(name)
+            legality_notes.append(f"{name} is no longer banned in Commander (Scryfall)")
+            if sl not in tracked_slugs:  # treat it like a new release from today; pending until its decision
+                new.append({"set": "unban", "set_name": "Commander unban", "release": TODAY.isoformat(), "name": name,
+                            "slug": sl, "oracle_id": oid, "rarity": "", "color_identity": "", "edhrec_rank_at_start": "",
+                            "track_until": (TODAY + dt.timedelta(days=WINDOW_DAYS)).isoformat(), "kind": "unban"})
+        for oid in set(banned_now) - set(before):
+            legality_notes.append(f"{banned_now[oid]['name']} was banned in Commander (Scryfall); it leaves the pool automatically")
+    bl_path.write_text(json.dumps({oid: c["name"] for oid, c in sorted(banned_now.items())}, indent=0))
+except Exception as e:
+    print(f"WARNING: Commander ban-list check failed: {e}")
+if legality_notes:
+    (ROOT / ".legality_note").write_text("; ".join(legality_notes))
+
 known = {t["slug"] for t in tracked}
 added = [c for c in new if c["slug"] not in known and not known.add(c["slug"])]
 tracked += added

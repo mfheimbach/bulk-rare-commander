@@ -83,6 +83,24 @@
 "decision": "2026-12-21"
 },
 {
+"oracle_id": "f759d112-76db-4091-a22b-b9f19ab6fa5f",
+"slug": "griselbrand",
+"name": "Griselbrand",
+"set": "unban",
+"release": "2026-12-14",
+"status": "new",
+"decision": "2027-01-04"
+},
+{
+"oracle_id": "52b88034-bf0f-4d29-b776-40ce421f1107",
+"slug": "sylvan-primordial",
+"name": "Sylvan Primordial",
+"set": "unban",
+"release": "2026-12-14",
+"status": "new",
+"decision": "2027-01-04"
+},
+{
 "oracle_id": "3424cd7f-4fe8-4ab5-8e24-fb2eb2478d1b",
 "slug": "abyssal-lotus",
 "name": "Abyssal Lotus",

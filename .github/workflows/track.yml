@@ -48,6 +48,12 @@ jobs:
           if [ "$(cat .ban_changed)" = "1" ]; then python scripts/build_userscript.py; fi
           rm -f .ban_changed
 
+      - name: Report Commander ban-list changes
+        if: ${{ !inputs.check_only && hashFiles('tracker/.legality_note') != '' }}
+        run: |
+          python scripts/alert.py info "Commander ban list changed: $(cat tracker/.legality_note)"
+          rm -f tracker/.legality_note
+
       - name: Commit data (also partial data from a failed run)
         id: commit
         if: ${{ !inputs.check_only }}

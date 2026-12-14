@@ -47,7 +47,21 @@ for r in csv.DictReader((ROOT / "tracker/daily.csv").open()):
     if not c:
         continue
     age = (dt.date.fromisoformat(r["date"]) - dt.date.fromisoformat(c["release"])).days
-    series[r["slug"]][age] = (int(r["num_decks"]), float(r["inclusion"]))
+    series[r["slug"]][age] = (int(r["num_decks"]), float(r["inclusion"]), int(r["potential_decks"]))
+
+# Unbanned cards: EDHREC reports nothing while a card is banned, then starts counting with the
+# card's whole historical pool of potential decks. Day 0 = first day EDHREC has data; inclusion =
+# decks gained / potential decks gained since then, which is what a new card's inclusion measures.
+for slug, s in list(series.items()):
+    if cards[slug].get("kind") != "unban" or not s:
+        continue
+    a0 = min(s)
+    d0, _, p0 = s[a0]
+    rebased = {0: (d0, 0.0, p0)}
+    for a, (d, _, p) in s.items():
+        if a > a0 and p > p0:
+            rebased[a - a0] = (d, (d - d0) / (p - p0), p)
+    series[slug] = rebased
 
 decided = set()
 if DEC.exists():

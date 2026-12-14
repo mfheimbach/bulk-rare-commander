@@ -38,3 +38,11 @@ python scripts/build_userscript.py   # version = build date, e.g. 2026.11.15
 - **Watchdog:** if there is no successful run by 10:41 or 13:41 UTC, the tracker is restarted; at 16:41 UTC it opens an issue.
 - **Alerts** are GitHub issues labelled `pipeline-alert` that mention @mfheimbach; they close themselves on the next successful run. Triggers: too many EDHREC errors, most pages missing (URL change), Scryfall discovery failing, EDHREC numbers unchanged for 2 days, an implausible 10% mark, a failed rotation.
 
+## Commander ban-list changes
+
+- Every run compares Scryfall's `banned:commander` list with the stored one (`data/commander_banned.json`).
+- **Unbanned cards** are treated like new releases: tracked from the day of the change, pending (banned) until their decision. EDHREC shows no data for banned cards, so day 0 is the first day EDHREC reports the card, and its inclusion is measured over the decks built since then (EDHREC otherwise counts the card's whole historical pool of potential decks). The usual day-21 rule then applies.
+- **Newly banned cards** need no action: they leave the Commander-legal pool automatically.
+- Either change opens a `legality-change` issue.
+- 2026-12-14: Griselbrand and Sylvan Primordial were unbanned and added by hand (Scryfall's API still listed them as banned that day).
+

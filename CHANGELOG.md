@@ -1,5 +1,9 @@
 # Ban list changelog
 
+## Commander unbans
+
+- 2026-12-14: **Griselbrand** and **Sylvan Primordial** unbanned in Commander. Pending (banned) until decided like new cards, 3 weeks after EDHREC starts reporting them.
+
 ## Mid-season additions (season 2026-11-15)
 
 - 2026-12-13: **Belladonna Took** (hob, catch-up, provisional; projected 72,281 decks at 6 months)
