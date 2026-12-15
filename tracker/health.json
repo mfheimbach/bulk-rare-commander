@@ -1,13 +1,13 @@
 {
- "date": "2026-12-14",
- "active": 5,
- "rows": 0,
+ "date": "2026-12-15",
+ "active": 1685,
+ "rows": 1681,
  "errors": 0,
- "missing_pages": 5,
+ "missing_pages": 4,
  "new_cards": 0,
  "stale": false,
  "stale_days": 0,
  "status": "ok",
  "problems": [],
- "last_ok": "2026-12-14"
+ "last_ok": "2026-12-15"
 }

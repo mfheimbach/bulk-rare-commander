@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14",
+"updated": "2026-12-15",
 "cards": [
 {
 "oracle_id": "24e3d781-88a2-485f-b86a-3078594ba331",
@@ -99,6 +99,42 @@
 "release": "2026-12-14",
 "status": "new",
 "decision": "2027-01-04"
+},
+{
+"oracle_id": "65e1558c-6b09-4ddc-b520-f19f4fb972af",
+"slug": "blue-elemental-blast",
+"name": "Blue Elemental Blast",
+"set": "sld",
+"release": "2026-12-16",
+"status": "spoiled",
+"decision": "2027-01-06"
+},
+{
+"oracle_id": "e71f4fe8-2ecd-450b-8c41-5e38d749f59d",
+"slug": "druids-call",
+"name": "Druid's Call",
+"set": "sld",
+"release": "2026-12-16",
+"status": "spoiled",
+"decision": "2027-01-06"
+},
+{
+"oracle_id": "3beed054-a099-4887-b1bd-39cf9e514e94",
+"slug": "scurry-of-squirrels",
+"name": "Scurry of Squirrels",
+"set": "sld",
+"release": "2026-12-16",
+"status": "spoiled",
+"decision": "2027-01-06"
+},
+{
+"oracle_id": "2d584333-b25e-4291-a2c9-80c6d9f8732a",
+"slug": "squirrel-nest",
+"name": "Squirrel Nest",
+"set": "sld",
+"release": "2026-12-16",
+"status": "spoiled",
+"decision": "2027-01-06"
 },
 {
 "oracle_id": "3424cd7f-4fe8-4ab5-8e24-fb2eb2478d1b",
