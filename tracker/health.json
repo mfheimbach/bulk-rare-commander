@@ -1,10 +1,10 @@
 {
  "date": "2026-12-18",
- "active": 3,
- "rows": 0,
+ "active": 4,
+ "rows": 1,
  "errors": 0,
  "missing_pages": 3,
- "new_cards": 0,
+ "new_cards": 1,
  "stale": false,
  "stale_days": 0,
  "status": "ok",
