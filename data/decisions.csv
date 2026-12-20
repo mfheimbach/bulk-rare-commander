@@ -119,3 +119,1554 @@ decided,slug,name,set,release,method,age_days,decks,ratio,rate_7d,projected_182d
 2026-12-13,captain-jean-luc-picard,Captain Jean-Luc Picard,trk,2026-11-13,standard-flat,21,3945,1.115,81.1,17009,53812,0,0
 2026-12-13,the-borg-queen,The Borg Queen,trk,2026-11-13,standard-flat,21,3185,1.132,73.7,15053,53812,0,0
 2026-12-13,jace-multiverse-architect,"Jace, Multiverse Architect",fra,2026-10-02,catch-up,72,7618,,54.7,10376,53812,0,1
+2026-12-20,anthropological-mission,Anthropological Mission,trk,2026-11-13,catch-up,37,14405,,504.3,41963,54255,0,1
+2026-12-20,simulacrum-shaper,Simulacrum Shaper,fra,2026-10-02,catch-up,79,24052,,241.6,35942,54255,0,1
+2026-12-20,roiling-canopy,Roiling Canopy,fra,2026-10-02,catch-up,79,23083,,252.0,35486,54255,0,1
+2026-12-20,ajanis-anguish,Ajani's Anguish,fra,2026-10-02,catch-up,79,23227,,229.4,34520,54255,0,1
+2026-12-20,lichs-relic,Lich's Relic,fra,2026-10-02,catch-up,79,21691,,252.4,34116,54255,0,1
+2026-12-20,liliana-the-repentant,Liliana the Repentant,fra,2026-10-02,catch-up,79,20495,,238.4,32230,54255,0,1
+2026-12-20,koth-the-geomancer,"Koth, the Geomancer",fra,2026-10-02,catch-up,79,20201,,242.4,32133,54255,0,1
+2026-12-20,return-to-the-light-realms,Return to the Light Realms,fra,2026-10-02,catch-up,79,21833,,192.6,31311,54255,0,1
+2026-12-20,bilbo-thief-in-the-night,"Bilbo, Thief in the Night",hob,2026-08-14,catch-up,128,21987,,220.1,29825,54255,0,1
+2026-12-20,tomik-izzet-sparkmage,"Tomik, Izzet Sparkmage",fra,2026-10-02,catch-up,79,18591,,184.7,27683,54255,0,1
+2026-12-20,vigorbloom-charm,Vigorbloom Charm,fra,2026-10-02,catch-up,79,18455,,173.7,27005,54255,0,1
+2026-12-20,desert-were-worm,Desert Were-Worm,hob,2026-08-14,catch-up,128,21427,,139.1,26381,54255,0,1
+2026-12-20,gardenize,Gardenize,fra,2026-10-02,catch-up,79,17638,,167.7,25893,54255,0,1
+2026-12-20,fatehold-charm,Fatehold Charm,fra,2026-10-02,catch-up,79,19262,,134.3,25872,54255,0,1
+2026-12-20,brazen-bluff,Brazen Bluff,trk,2026-11-13,catch-up,37,9568,,273.0,24487,54255,0,1
+2026-12-20,modok,M.O.D.O.K.,msh,2026-06-26,catch-up,177,23639,,158.1,24398,54255,0,1
+2026-12-20,bilbo-fellow-conspirator,"Bilbo, Fellow Conspirator",hoc,2026-08-14,catch-up,128,19875,,121.3,24193,54255,0,1
+2026-12-20,dain-lord-of-the-iron-hills,"Dáin, Lord of the Iron Hills",hob,2026-08-14,catch-up,128,20925,,90.7,24155,54255,0,1
+2026-12-20,black-widow-agile-avenger,"Black Widow, Agile Avenger",msc,2026-06-26,catch-up,177,23497,,113.7,24043,54255,0,1
+2026-12-20,baron-strucker-hydra-overlord,"Baron Strucker, HYDRA Overlord",msh,2026-06-26,catch-up,177,23352,,132.0,23985,54255,0,1
+2026-12-20,beorns-hospitality,Beorn's Hospitality,hob,2026-08-14,catch-up,128,19946,,112.6,23954,54255,0,1
+2026-12-20,way-of-the-pyromancer,Way of the Pyromancer,fra,2026-10-02,catch-up,79,17420,,132.1,23924,54255,0,1
+2026-12-20,castle-doom,Castle Doom,msh,2026-06-26,catch-up,177,23108,,127.1,23718,54255,0,1
+2026-12-20,jace-reality-sculptor,"Jace, Reality Sculptor",fra,2026-10-02,catch-up,79,16944,,133.3,23504,54255,0,1
+2026-12-20,swordsmans-steel,Swordsman's Steel,msc,2026-06-26,catch-up,177,22803,,128.9,23421,54255,0,1
+2026-12-20,pym-particles,Pym Particles,msh,2026-06-26,catch-up,177,22538,,115.6,23092,54255,0,1
+2026-12-20,curse-marred-demon,Curse-Marred Demon,fra,2026-10-02,catch-up,79,15120,,161.3,23059,54255,0,1
+2026-12-20,bag-end-banquet,Bag End Banquet,hoc,2026-08-14,catch-up,128,18789,,116.7,22945,54255,0,1
+2026-12-20,cast-away-doubt,Cast Away Doubt,fra,2026-10-02,catch-up,79,14604,,169.0,22922,54255,0,1
+2026-12-20,loki-god-of-mischief,"Loki, God of Mischief",msh,2026-06-26,catch-up,177,22179,,151.4,22905,54255,0,1
+2026-12-20,nivar-science-academy,Ni'Var Science Academy,trk,2026-11-13,catch-up,37,9524,,243.4,22827,54255,0,1
+2026-12-20,hawkeye-young-avenger,"Hawkeye, Young Avenger",msh,2026-06-26,catch-up,177,22194,,127.1,22804,54255,0,1
+2026-12-20,lyra-archangel-of-dawn,"Lyra, Archangel of Dawn",fra,2026-10-02,catch-up,79,15149,,154.1,22736,54255,0,1
+2026-12-20,surveillance-room,Surveillance Room,msh,2026-06-26,catch-up,177,21818,,112.9,22359,54255,0,1
+2026-12-20,thranduil-sindarin-liege,"Thranduil, Sindarin Liege // Silvan Rally",hob,2026-08-14,catch-up,128,18869,,96.6,22308,54255,0,1
+2026-12-20,leader-super-genius,"Leader, Super-Genius",msh,2026-06-26,catch-up,177,21627,,136.7,22283,54255,0,1
+2026-12-20,thorin-oakenshield,Thorin Oakenshield,hob,2026-08-14,catch-up,128,19383,,79.3,22206,54255,0,1
+2026-12-20,enlightened-confidant,Enlightened Confidant,fra,2026-10-02,catch-up,79,15967,,126.7,22204,54255,0,1
+2026-12-20,bloodline-recollector,Bloodline Recollector // Ancestral Craving,fra,2026-10-02,catch-up,79,15807,,117.0,21566,54255,0,1
+2026-12-20,nissa-leyline-tamer,"Nissa, Leyline Tamer",frc,2026-10-02,catch-up,79,15428,,120.4,21356,54255,0,1
+2026-12-20,theorists-sanctum,Theorist's Sanctum,fra,2026-10-02,catch-up,79,15209,,119.3,21080,54255,0,1
+2026-12-20,ori-plate-stacker,"Ori, Plate Stacker",hoc,2026-08-14,catch-up,128,17919,,87.7,21042,54255,0,1
+2026-12-20,galactus-devourer-of-worlds,"Galactus, Devourer of Worlds",msc,2026-06-26,catch-up,177,20472,,110.0,21000,54255,0,1
+2026-12-20,the-needs-of-the-many,The Needs of the Many,trk,2026-11-13,catch-up,37,8274,,232.0,20952,54255,0,1
+2026-12-20,tippy-toe-terrific-partner,"Tippy-Toe, Terrific Partner",msc,2026-06-26,catch-up,177,20407,,101.3,20893,54255,0,1
+2026-12-20,dr-joseph-mbenga,Dr. Joseph M'Benga,trk,2026-11-13,catch-up,37,8617,,222.6,20780,54255,0,1
+2026-12-20,hulkbuster-armor,Hulkbuster Armor,msc,2026-06-26,catch-up,177,20347,,89.6,20777,54255,0,1
+2026-12-20,stable-wormhole,Stable Wormhole,trk,2026-11-13,catch-up,37,8528,,223.6,20745,54255,0,1
+2026-12-20,tinybones-pocket-nuisance,"Tinybones, Pocket Nuisance",fra,2026-10-02,catch-up,79,13406,,147.3,20655,54255,0,1
+2026-12-20,an-unexpected-party,An Unexpected Party // At the Door,hob,2026-08-14,catch-up,128,17943,,74.1,20583,54255,0,1
+2026-12-20,yoshimaru-beloved-companion,"Yoshimaru, Beloved Companion",fra,2026-10-02,catch-up,79,13947,,134.0,20543,54255,0,1
+2026-12-20,herbie-scout-unit,H.E.R.B.I.E. Scout Unit,msh,2026-06-26,catch-up,177,19890,,92.0,20331,54255,0,1
+2026-12-20,thor-god-of-thunder,"Thor, God of Thunder",msh,2026-06-26,catch-up,177,19879,,89.6,20309,54255,0,1
+2026-12-20,bothersome-noisemaker,Bothersome Noisemaker,hob,2026-08-14,catch-up,128,17169,,87.7,20292,54255,0,1
+2026-12-20,desolation-of-smaug,Desolation of Smaug,hob,2026-08-14,catch-up,128,16906,,93.7,20243,54255,0,1
+2026-12-20,iron-man-bleeding-edge,"Iron Man, Bleeding Edge",msc,2026-06-26,catch-up,177,19626,,103.9,20124,54255,0,1
+2026-12-20,sting-bilbos-sword,"Sting, Bilbo's Sword",hob,2026-08-14,catch-up,128,17127,,83.4,20098,54255,0,1
+2026-12-20,greenhouse-propagator,Greenhouse Propagator,fra,2026-10-02,catch-up,79,13102,,141.7,20077,54255,0,1
+2026-12-20,heartwood-crafter,Heartwood Crafter // Soul Tether,fra,2026-10-02,catch-up,79,15270,,97.1,20051,54255,0,1
+2026-12-20,ginger-queen-of-sweets,"Ginger, Queen of Sweets",frc,2026-10-02,catch-up,79,14120,,120.1,20033,54255,0,1
+2026-12-20,taskmaster-mercenary-mimic,"Taskmaster, Mercenary Mimic",msh,2026-06-26,catch-up,177,19462,,116.0,20018,54255,0,1
+2026-12-20,fili-and-kili-joyous,"Fíli and Kíli, Joyous",hoc,2026-08-14,catch-up,128,17418,,71.4,19961,54255,0,1
+2026-12-20,elven-raft-steerer,Elven Raft-Steerer,hob,2026-08-14,catch-up,128,16351,,100.0,19912,54255,0,1
+2026-12-20,bilbo-luckwearer,"Bilbo, Luckwearer // Burglar's Plot",hob,2026-08-14,catch-up,128,16174,,101.3,19780,54255,0,1
+2026-12-20,dain-ironfoot,Dáin Ironfoot,hob,2026-08-14,catch-up,128,17376,,65.6,19711,54255,0,1
+2026-12-20,quarks-bar,Quark's Bar,trk,2026-11-13,catch-up,37,8918,,195.6,19605,54255,0,1
+2026-12-20,confusticate-and-bebother,Confusticate and Bebother,hob,2026-08-14,catch-up,128,15816,,105.1,19560,54255,0,1
+2026-12-20,elrond-moon-reader,"Elrond, Moon-Reader",hob,2026-08-14,catch-up,128,16284,,86.9,19377,54255,0,1
+2026-12-20,super-intelligence,Super Intelligence,msh,2026-06-26,catch-up,177,18883,,98.6,19356,54255,0,1
+2026-12-20,ghalta-the-immovable,Ghalta the Immovable,fra,2026-10-02,catch-up,79,12928,,127.0,19179,54255,0,1
+2026-12-20,lwaxana-troi-charming-guest,"Lwaxana Troi, Charming Guest",trk,2026-11-13,catch-up,37,7738,,208.7,19144,54255,0,1
+2026-12-20,marwyn-the-preserver,"Marwyn, the Preserver",fra,2026-10-02,catch-up,79,12527,,134.3,19137,54255,0,1
+2026-12-20,genesis-device,Genesis Device,trk,2026-11-13,catch-up,37,8054,,201.4,19061,54255,0,1
+2026-12-20,jaces-machinations,Jace's Machinations,fra,2026-10-02,catch-up,79,14263,,95.9,18981,54255,0,1
+2026-12-20,the-eagles-are-coming,The Eagles Are Coming!,hob,2026-08-14,catch-up,128,16241,,75.7,18937,54255,0,1
+2026-12-20,dooms-time-platform,Doom's Time Platform,msc,2026-06-26,catch-up,177,18348,,121.4,18931,54255,0,1
+2026-12-20,thorin-mountain-king,"Thorin, Mountain-king",hob,2026-08-14,catch-up,128,16625,,64.1,18909,54255,0,1
+2026-12-20,ultron-unlimited,"Ultron, Unlimited",msc,2026-06-26,catch-up,177,18338,,115.3,18891,54255,0,1
+2026-12-20,iron-monger-sadistic-tycoon,"Iron Monger, Sadistic Tycoon",msc,2026-06-26,catch-up,177,18337,,105.4,18843,54255,0,1
+2026-12-20,guiding-hydra,Guiding Hydra,fra,2026-10-02,catch-up,79,12319,,131.9,18809,54255,0,1
+2026-12-20,kid-loki,Kid Loki,msh,2026-06-26,catch-up,177,18268,,99.4,18745,54255,0,1
+2026-12-20,multiversal-recruitment,Multiversal Recruitment,msc,2026-06-26,catch-up,177,18194,,93.3,18642,54255,0,1
+2026-12-20,fili-the-pathfinder,Fíli the Pathfinder,hob,2026-08-14,catch-up,128,16507,,57.6,18557,54255,0,1
+2026-12-20,super-soldier-serum,Super-Soldier Serum,msh,2026-06-26,catch-up,177,18068,,88.7,18494,54255,0,1
+2026-12-20,way-of-the-necromancer,Way of the Necromancer,fra,2026-10-02,catch-up,79,13404,,101.7,18410,54255,0,1
+2026-12-20,garruk-curse-breaker,"Garruk, Curse Breaker",fra,2026-10-02,catch-up,79,12885,,112.0,18398,54255,0,1
+2026-12-20,fblthp-impossibly-lost,"Fblthp, Impossibly Lost",fra,2026-10-02,catch-up,79,12240,,125.0,18393,54255,0,1
+2026-12-20,dori-bearer-of-friends,"Dori, Bearer of Friends",hob,2026-08-14,catch-up,128,15925,,68.0,18346,54255,0,1
+2026-12-20,gigantic-big-bear,Gigantic Big Bear,hob,2026-08-14,catch-up,128,15580,,72.3,18154,54255,0,1
+2026-12-20,kang-temporal-tyrant,"Kang, Temporal Tyrant",msh,2026-06-26,catch-up,177,17555,,118.7,18125,54255,0,1
+2026-12-20,way-of-the-paradox,Way of the Paradox,fra,2026-10-02,catch-up,79,13261,,96.4,18007,54255,0,1
+2026-12-20,dains-company,Dáin's Company,hob,2026-08-14,catch-up,128,15774,,53.7,17687,54255,0,1
+2026-12-20,iron-man-armor,Iron Man Armor,msh,2026-06-26,catch-up,177,17347,,69.4,17680,54255,0,1
+2026-12-20,thranduils-company,Thranduil's Company,hob,2026-08-14,catch-up,128,14832,,77.9,17604,54255,0,1
+2026-12-20,puppet-master-string-puller,"Puppet Master, String Puller",msc,2026-06-26,catch-up,177,17075,,103.0,17569,54255,0,1
+2026-12-20,panther-robot,Panther Robot,msc,2026-06-26,catch-up,177,17108,,94.7,17562,54255,0,1
+2026-12-20,federation-resupply,Federation Resupply,trk,2026-11-13,catch-up,37,7518,,183.4,17542,54255,0,1
+2026-12-20,carnivorous-cultivator,Carnivorous Cultivator // Enroot,fra,2026-10-02,catch-up,79,11874,,115.0,17534,54255,0,1
+2026-12-20,herbie-lovable-robot,"H.E.R.B.I.E., Lovable Robot",msc,2026-06-26,catch-up,177,16941,,97.0,17406,54255,0,1
+2026-12-20,doc-samson-super-psychiatrist,"Doc Samson, Super Psychiatrist",msh,2026-06-26,catch-up,177,16905,,78.4,17281,54255,0,1
+2026-12-20,dwalin-weaponmaster,"Dwalin, Weaponmaster",hob,2026-08-14,catch-up,128,15212,,56.3,17216,54255,0,1
+2026-12-20,azog-morias-ruin,"Azog, Moria's Ruin",hob,2026-08-14,catch-up,128,14926,,63.9,17200,54255,0,1
+2026-12-20,bifur-melodic-rider,"Bifur, Melodic Rider",hob,2026-08-14,catch-up,128,15314,,52.0,17166,54255,0,1
+2026-12-20,overwrite-the-multiverse,Overwrite the Multiverse,fra,2026-10-02,catch-up,79,12475,,92.1,17010,54255,0,1
+2026-12-20,epic-fight,Epic Fight,msh,2026-06-26,catch-up,177,16515,,78.4,16891,54255,0,1
+2026-12-20,thrors-map,Thrór's Map,hob,2026-08-14,catch-up,128,14184,,70.3,16687,54255,0,1
+2026-12-20,inside-information,Inside Information,hob,2026-08-14,catch-up,128,13845,,76.1,16556,54255,0,1
+2026-12-20,tom-bert-and-william,"Tom, Bert, and William",hob,2026-08-14,catch-up,128,13376,,86.3,16448,54255,0,1
+2026-12-20,the-notary-hobbits,The Notary Hobbits,hob,2026-08-14,catch-up,128,13768,,73.9,16398,54255,0,1
+2026-12-20,balin-loremaster,"Balin, Loremaster",hob,2026-08-14,catch-up,128,14343,,53.3,16240,54255,0,1
+2026-12-20,jhoira-weatherlight-corsair,"Jhoira, Weatherlight Corsair",frc,2026-10-02,catch-up,79,11993,,81.9,16022,54255,0,1
+2026-12-20,falcon-and-redwing,Falcon and Redwing,msc,2026-06-26,catch-up,177,15537,,78.6,15914,54255,0,1
+2026-12-20,replicator,Replicator,trk,2026-11-13,catch-up,37,6953,,163.9,15907,54255,0,1
+2026-12-20,countersculpt,Countersculpt,fra,2026-10-02,catch-up,79,11419,,90.7,15884,54255,0,1
+2026-12-20,vraska-soul-of-stone,"Vraska, Soul of Stone",fra,2026-10-02,catch-up,79,10508,,108.7,15859,54255,0,1
+2026-12-20,ironheart-clever-champion,"Ironheart, Clever Champion",msh,2026-06-26,catch-up,177,15476,,64.0,15783,54255,0,1
+2026-12-20,oin-the-brave,Óin the Brave,hob,2026-08-14,catch-up,128,13578,,60.9,15745,54255,0,1
+2026-12-20,multiversal-incursion,Multiversal Incursion,msh,2026-06-26,catch-up,177,15381,,75.1,15741,54255,0,1
+2026-12-20,long-lost-lances,Long-Lost Lances,hoc,2026-08-14,catch-up,128,13448,,64.0,15727,54255,0,1
+2026-12-20,training-regimen,Training Regimen,msh,2026-06-26,catch-up,177,15338,,78.1,15713,54255,0,1
+2026-12-20,professor-hulk,Professor Hulk,msc,2026-06-26,catch-up,177,15388,,65.1,15701,54255,0,1
+2026-12-20,data-exploring-humanity,"Data, Exploring Humanity",trc,2026-11-13,catch-up,37,6515,,163.6,15454,54255,0,1
+2026-12-20,valeria-richards-precocious,"Valeria Richards, Precocious",msc,2026-06-26,catch-up,177,15006,,87.6,15426,54255,0,1
+2026-12-20,claim-the-kingdom,Claim the Kingdom,msh,2026-06-26,catch-up,177,15043,,79.0,15422,54255,0,1
+2026-12-20,hawkeyes-bow,Hawkeye's Bow,msh,2026-06-26,catch-up,177,15044,,69.6,15378,54255,0,1
+2026-12-20,doctor-doom-unrivaled,"Doctor Doom, Unrivaled",msc,2026-06-26,catch-up,177,14505,,163.4,15289,54255,0,1
+2026-12-20,glorious-purpose,Glorious Purpose,msc,2026-06-26,catch-up,177,14801,,91.4,15240,54255,0,1
+2026-12-20,identity-echo,Identity Echo,fra,2026-10-02,catch-up,79,10899,,88.0,15230,54255,0,1
+2026-12-20,doctor-doom,Doctor Doom,msh,2026-06-26,catch-up,177,14754,,93.1,15201,54255,0,1
+2026-12-20,woodwork-prodigy,Woodwork Prodigy // Soul Tether,fra,2026-10-02,catch-up,79,11820,,68.0,15167,54255,0,1
+2026-12-20,ingris-stingerquill,Ingris Stingerquill,fra,2026-10-02,catch-up,79,10361,,97.6,15163,54255,0,1
+2026-12-20,way-of-the-mind-sculptor,Way of the Mind Sculptor,fra,2026-10-02,catch-up,79,11593,,72.3,15151,54255,0,1
+2026-12-20,hit-it,Hit It!,trk,2026-11-13,catch-up,37,5699,,170.0,14989,54255,0,1
+2026-12-20,doom-reigns-supreme,Doom Reigns Supreme,msh,2026-06-26,catch-up,177,14484,,98.4,14956,54255,0,1
+2026-12-20,q-continuum,Q Continuum,trk,2026-11-13,catch-up,37,6142,,160.6,14917,54255,0,1
+2026-12-20,way-of-the-mentor,Way of the Mentor,fra,2026-10-02,catch-up,79,10879,,80.7,14852,54255,0,1
+2026-12-20,red-hulk,Red Hulk,msh,2026-06-26,catch-up,177,14551,,61.9,14848,54255,0,1
+2026-12-20,agent-phil-coulson,Agent Phil Coulson,msh,2026-06-26,catch-up,177,14524,,65.3,14837,54255,0,1
+2026-12-20,nyami-class-mother-ship,N'Yami-Class Mother Ship,msc,2026-06-26,catch-up,177,14436,,74.1,14792,54255,0,1
+2026-12-20,echo-perceptive-prodigy,"Echo, Perceptive Prodigy",msh,2026-06-26,catch-up,177,14296,,78.4,14672,54255,0,1
+2026-12-20,captain-america-super-soldier,"Captain America, Super-Soldier",msh,2026-06-26,catch-up,177,14362,,63.3,14666,54255,0,1
+2026-12-20,vibranium-strike-gauntlets,Vibranium Strike Gauntlets,msc,2026-06-26,catch-up,177,14321,,70.0,14657,54255,0,1
+2026-12-20,kwia-vigorbloom,Kwia Vigorbloom,fra,2026-10-02,catch-up,79,9792,,97.1,14573,54255,0,1
+2026-12-20,uncover-the-moon-letters,Uncover the Moon-Letters,hob,2026-08-14,catch-up,128,11910,,72.9,14504,54255,0,1
+2026-12-20,panther-habit,Panther Habit,msc,2026-06-26,catch-up,177,14123,,64.9,14434,54255,0,1
+2026-12-20,dwarven-mauler,Dwarven Mauler,hob,2026-08-14,catch-up,128,12450,,55.0,14408,54255,0,1
+2026-12-20,moonstone-harsh-mistress,"Moonstone, Harsh Mistress",msh,2026-06-26,catch-up,177,13971,,86.0,14384,54255,0,1
+2026-12-20,thalia-the-survivor,"Thalia, the Survivor",fra,2026-10-02,catch-up,79,9317,,102.3,14352,54255,0,1
+2026-12-20,saheeli-jewel-of-avishkar,"Saheeli, Jewel of Avishkar",fra,2026-10-02,catch-up,79,9843,,91.4,14343,54255,0,1
+2026-12-20,gideons-memorial,Gideon's Memorial,fra,2026-10-02,catch-up,79,10501,,76.9,14284,54255,0,1
+2026-12-20,the-great-goblin,The Great Goblin,hob,2026-08-14,catch-up,128,11782,,69.4,14254,54255,0,1
+2026-12-20,multiply-by-zero,Multiply by Zero,fra,2026-10-02,catch-up,79,9757,,91.3,14250,54255,0,1
+2026-12-20,plan-for-all-outcomes,Plan for All Outcomes,fra,2026-10-02,catch-up,79,10872,,67.9,14212,54255,0,1
+2026-12-20,iron-hills-blacksmith,Iron Hills Blacksmith,hob,2026-08-14,catch-up,128,12463,,48.9,14203,54255,0,1
+2026-12-20,unstable-molecule-suit,Unstable Molecule Suit,msc,2026-06-26,catch-up,177,13794,,75.4,14156,54255,0,1
+2026-12-20,the-sentry-golden-guardian,"The Sentry, Golden Guardian",msh,2026-06-26,catch-up,177,13823,,58.9,14105,54255,0,1
+2026-12-20,smaug-the-impenetrable,Smaug the Impenetrable,hoc,2026-08-14,catch-up,128,11375,,74.9,14040,54255,0,1
+2026-12-20,little-bear,Little Bear,hob,2026-08-14,catch-up,128,12156,,52.9,14038,54255,0,1
+2026-12-20,pyre-rhymer,Pyre Rhymer // Molten Tide,fra,2026-10-02,catch-up,79,9847,,84.7,14017,54255,0,1
+2026-12-20,uss-discovery-at-black-alert,"U.S.S. Discovery, at Black Alert",trk,2026-11-13,catch-up,37,6728,,132.9,13988,54255,0,1
+2026-12-20,jadzia-dax-living-legacy,"Jadzia Dax, Living Legacy",trk,2026-11-13,catch-up,37,5677,,151.0,13929,54255,0,1
+2026-12-20,dal-rel-augment-orphan,"Dal R'El, Augment Orphan",trk,2026-11-13,catch-up,37,5521,,151.6,13804,54255,0,1
+2026-12-20,planet-killer,Planet Killer,trc,2026-11-13,catch-up,37,5825,,145.9,13796,54255,0,1
+2026-12-20,the-squadron-sinister,The Squadron Sinister,msc,2026-06-26,catch-up,177,13389,,77.9,13763,54255,0,1
+2026-12-20,venser-fervent-forger,"Venser, Fervent Forger",frc,2026-10-02,catch-up,79,9771,,81.0,13758,54255,0,1
+2026-12-20,loki-lord-of-misrule,"Loki, Lord of Misrule",msc,2026-06-26,catch-up,177,13304,,84.0,13707,54255,0,1
+2026-12-20,war-machine-avenging-arsenal,"War Machine, Avenging Arsenal",msc,2026-06-26,catch-up,177,13287,,64.1,13595,54255,0,1
+2026-12-20,bloombrute,Bloombrute,fra,2026-10-02,catch-up,79,9667,,78.9,13548,54255,0,1
+2026-12-20,construct-a-cosmic-cube,Construct a Cosmic Cube,msh,2026-06-26,catch-up,177,12977,,96.1,13438,54255,0,1
+2026-12-20,loot-the-nexus,"Loot, the Nexus",fra,2026-10-02,catch-up,79,9131,,86.9,13406,54255,0,1
+2026-12-20,dark-matter-manipulator,Dark Matter Manipulator,fra,2026-10-02,catch-up,79,8215,,105.4,13404,54255,0,1
+2026-12-20,iron-lad-diverging-destiny,"Iron Lad, Diverging Destiny",msh,2026-06-26,catch-up,177,13087,,58.4,13367,54255,0,1
+2026-12-20,tamiyo-upriser-crowned,"Tamiyo, Upriser Crowned",frc,2026-10-02,catch-up,79,9768,,73.0,13361,54255,0,1
+2026-12-20,murmuring-volume,Murmuring Volume,fra,2026-10-02,catch-up,79,8516,,98.3,13354,54255,0,1
+2026-12-20,hulk-smash,HULK SMASH!,msh,2026-06-26,catch-up,177,13104,,51.3,13350,54255,0,1
+2026-12-20,teferis-reproach,Teferi's Reproach,frc,2026-10-02,catch-up,79,9876,,70.4,13343,54255,0,1
+2026-12-20,restorative-technique,Restorative Technique,msh,2026-06-26,catch-up,177,13017,,66.4,13336,54255,0,1
+2026-12-20,aerid-konstrari,Aerid Konstrari,fra,2026-10-02,catch-up,79,8800,,89.7,13216,54255,0,1
+2026-12-20,fatehold-annex,Fatehold Annex,fra,2026-10-02,catch-up,79,9511,,75.0,13203,54255,0,1
+2026-12-20,iron-hills,Iron Hills,hob,2026-08-14,catch-up,128,11305,,52.0,13157,54255,0,1
+2026-12-20,the-echoverse-fulcrum,The Echoverse Fulcrum,fra,2026-10-02,catch-up,79,8523,,92.4,13072,54255,0,1
+2026-12-20,beorn-reluctant-host,"Beorn, Reluctant Host // Till and Tend",hob,2026-08-14,catch-up,128,11093,,55.4,13067,54255,0,1
+2026-12-20,nico-minoru-runaway,"Nico Minoru, Runaway",msc,2026-06-26,catch-up,177,12531,,75.6,12894,54255,0,1
+2026-12-20,heroic-feast,Heroic Feast,msh,2026-06-26,catch-up,177,12627,,52.7,12880,54255,0,1
+2026-12-20,devil-dinosaur,Devil Dinosaur,msc,2026-06-26,catch-up,177,12579,,58.1,12858,54255,0,1
+2026-12-20,archnemesis,Archnemesis,msc,2026-06-26,catch-up,177,12520,,68.6,12849,54255,0,1
+2026-12-20,she-hulk-wallbreaker,"She-Hulk, Wallbreaker",msc,2026-06-26,catch-up,177,12557,,56.3,12827,54255,0,1
+2026-12-20,call-damage-control,Call Damage Control,msh,2026-06-26,catch-up,177,12459,,70.6,12798,54255,0,1
+2026-12-20,the-scarlet-witch,The Scarlet Witch,msh,2026-06-26,catch-up,177,12489,,61.0,12782,54255,0,1
+2026-12-20,the-great-mound,The Great Mound,msc,2026-06-26,catch-up,177,12462,,64.0,12769,54255,0,1
+2026-12-20,bast-panther-goddess,"Bast, Panther Goddess",msc,2026-06-26,catch-up,177,12422,,66.4,12741,54255,0,1
+2026-12-20,goblin-town,Goblin-town,hob,2026-08-14,catch-up,128,10484,,62.7,12717,54255,0,1
+2026-12-20,attuma-atlantean-warlord,"Attuma, Atlantean Warlord",msh,2026-06-26,catch-up,177,12413,,56.3,12683,54255,0,1
+2026-12-20,loki-the-deceiver,"Loki, the Deceiver",msc,2026-06-26,catch-up,177,12211,,79.1,12591,54255,0,1
+2026-12-20,ares-god-of-war,"Ares, God of War",msh,2026-06-26,catch-up,177,12298,,54.1,12558,54255,0,1
+2026-12-20,collective-override,Collective Override,trc,2026-11-13,catch-up,37,6972,,102.0,12546,54255,0,1
+2026-12-20,bejeweled-warg,Bejeweled Warg,hob,2026-08-14,catch-up,128,10318,,61.9,12520,54255,0,1
+2026-12-20,riddles-in-the-dark,Riddles in the Dark,hob,2026-08-14,catch-up,128,10658,,52.0,12510,54255,0,1
+2026-12-20,variable-chaser,Variable Chaser // Arc of Fortune,fra,2026-10-02,catch-up,79,8981,,71.4,12497,54255,0,1
+2026-12-20,supplementation-node,Supplementation Node,trc,2026-11-13,catch-up,37,6919,,102.0,12493,54255,0,1
+2026-12-20,tri-sentinel-act-of-vengeance,"Tri-Sentinel, Act of Vengeance",msc,2026-06-26,catch-up,177,12232,,53.0,12486,54255,0,1
+2026-12-20,madame-hydra,Madame Hydra,msh,2026-06-26,catch-up,177,11990,,68.0,12316,54255,0,1
+2026-12-20,woodland-weavemaster,Woodland Weavemaster,hob,2026-08-14,catch-up,128,10385,,51.4,12216,54255,0,1
+2026-12-20,lyra-tolarian-archangel,"Lyra, Tolarian Archangel",fra,2026-10-02,catch-up,79,7772,,90.1,12209,54255,0,1
+2026-12-20,borg-incursion,Borg Incursion,trc,2026-11-13,catch-up,37,6749,,99.9,12206,54255,0,1
+2026-12-20,germinate-recruits,Germinate Recruits,fra,2026-10-02,catch-up,79,8367,,77.1,12164,54255,0,1
+2026-12-20,we-say-thee-nay,We Say Thee Nay!,msh,2026-06-26,catch-up,177,11853,,57.9,12131,54255,0,1
+2026-12-20,tomik-orzhov-lawmage,"Tomik, Orzhov Lawmage",fra,2026-10-02,catch-up,79,9060,,62.3,12126,54255,0,1
+2026-12-20,shang-chi-and-the-ten-rings,Shang-Chi and the Ten Rings,msc,2026-06-26,catch-up,177,11809,,63.4,12113,54255,0,1
+2026-12-20,stardew-valley,Stardew Valley,sld,2026-07-27,catch-up,146,10245,,67.9,12082,54255,0,1
+2026-12-20,uss-voyager-lone-wanderer,"U.S.S. Voyager, Lone Wanderer",trk,2026-11-13,catch-up,37,5646,,117.6,12071,54255,0,1
+2026-12-20,stark-industries,Stark Industries,msh,2026-06-26,catch-up,177,11769,,61.7,12065,54255,0,1
+2026-12-20,the-vision-and-scarlet-witch,The Vision and Scarlet Witch,msc,2026-06-26,catch-up,177,11778,,47.1,12004,54255,0,1
+2026-12-20,face-yourself,Face Yourself,fra,2026-10-02,catch-up,79,8229,,76.4,11991,54255,0,1
+2026-12-20,sphinx-of-false-conclusions,Sphinx of False Conclusions,fra,2026-10-02,catch-up,79,9173,,56.9,11972,54255,0,1
+2026-12-20,the-mighty-thor-jane-foster,"The Mighty Thor, Jane Foster",msh,2026-06-26,catch-up,177,11672,,54.3,11932,54255,0,1
+2026-12-20,avengers-assemble,Avengers Assemble!,msh,2026-06-26,catch-up,177,11647,,53.4,11903,54255,0,1
+2026-12-20,iron-man-master-of-machines,"Iron Man, Master of Machines",msh,2026-06-26,catch-up,177,11687,,43.6,11896,54255,0,1
+2026-12-20,key-to-the-side-door,Key to the Side-Door,hob,2026-08-14,catch-up,128,9686,,60.4,11838,54255,0,1
+2026-12-20,stingcaster-mage,Stingcaster Mage,fra,2026-10-02,catch-up,79,7826,,80.7,11799,54255,0,1
+2026-12-20,captain-america-wings-of-freedom,"Captain America, Wings of Freedom",msh,2026-06-26,catch-up,177,11545,,51.4,11792,54255,0,1
+2026-12-20,hit-monkey,Hit-Monkey,msc,2026-06-26,catch-up,177,11410,,70.0,11746,54255,0,1
+2026-12-20,living-laser,Living Laser,msc,2026-06-26,catch-up,177,11414,,66.0,11731,54255,0,1
+2026-12-20,dragons-desire,Dragon's Desire,hoc,2026-08-14,catch-up,128,10165,,42.6,11681,54255,0,1
+2026-12-20,gandalf-shadows-foe,"Gandalf, Shadow's Foe",hoc,2026-08-14,catch-up,128,9627,,57.6,11677,54255,0,1
+2026-12-20,rage-into-the-valley,Rage into the Valley,hob,2026-08-14,catch-up,128,9953,,47.0,11626,54255,0,1
+2026-12-20,troubling-tribbles,Troubling Tribbles,trk,2026-11-13,catch-up,37,5024,,120.3,11597,54255,0,1
+2026-12-20,rise-of-the-deathbringer,Rise of the Deathbringer,fra,2026-10-02,catch-up,79,7712,,78.0,11551,54255,0,1
+2026-12-20,dwarven-mattock,Dwarven Mattock,hob,2026-08-14,catch-up,128,10230,,36.4,11527,54255,0,1
+2026-12-20,death-is-irrelevant,Death Is Irrelevant,trk,2026-11-13,catch-up,37,5802,,104.3,11501,54255,0,1
+2026-12-20,warp-speed,Warp Speed,trk,2026-11-13,catch-up,37,4835,,121.3,11463,54255,0,1
+2026-12-20,plunder-the-trollshaws,Plunder the Trollshaws,hob,2026-08-14,catch-up,128,9268,,59.4,11384,54255,0,1
+2026-12-20,head-of-the-hunt,Head of the Hunt,hob,2026-08-14,catch-up,128,9725,,46.6,11383,54255,0,1
+2026-12-20,invisible-woman-sue-storm,"Invisible Woman, Sue Storm",msh,2026-06-26,catch-up,177,11110,,48.6,11343,54255,0,1
+2026-12-20,bilbos-deadly-slice,Bilbo's Deadly Slice,hob,2026-08-14,catch-up,128,8986,,65.4,11316,54255,0,1
+2026-12-20,dominion-saboteur,Dominion Saboteur,trk,2026-11-13,catch-up,37,5129,,112.1,11257,54255,0,1
+2026-12-20,innovative-commons,Innovative Commons,fra,2026-10-02,catch-up,79,7871,,67.4,11190,54255,0,1
+2026-12-20,typhoid-mary-fractured,"Typhoid Mary, Fractured",msc,2026-06-26,catch-up,177,10849,,62.1,11147,54255,0,1
+2026-12-20,cruel-calculations,Cruel Calculations,fra,2026-10-02,catch-up,79,7257,,78.1,11103,54255,0,1
+2026-12-20,red-ghost-intangible-genius,"Red Ghost, Intangible Genius",msc,2026-06-26,catch-up,177,10738,,67.0,11059,54255,0,1
+2026-12-20,the-lord-of-the-eagles,The Lord of the Eagles,hob,2026-08-14,catch-up,128,9043,,56.1,11042,54255,0,1
+2026-12-20,willie-lumpkin-postman,"Willie Lumpkin, Postman",msc,2026-06-26,catch-up,177,10746,,61.3,11040,54255,0,1
+2026-12-20,maturation-chamber,Maturation Chamber,trc,2026-11-13,catch-up,37,6140,,89.3,11019,54255,0,1
+2026-12-20,scarlet-witch-chaotic-avenger,"Scarlet Witch, Chaotic Avenger",msc,2026-06-26,catch-up,177,10728,,51.6,10975,54255,0,1
+2026-12-20,winter-soldier-reborn-avenger,"Winter Soldier, Reborn Avenger",msc,2026-06-26,catch-up,177,10688,,50.0,10928,54255,0,1
+2026-12-20,director-nick-fury,Director Nick Fury,msc,2026-06-26,catch-up,177,10675,,52.4,10927,54255,0,1
+2026-12-20,vraskas-final-mercy,Vraska's Final Mercy,fra,2026-10-02,catch-up,79,7803,,62.4,10876,54255,0,1
+2026-12-20,eye-of-jace,Eye of Jace,fra,2026-10-02,catch-up,79,7981,,57.7,10822,54255,0,1
+2026-12-20,celebrate-the-mountain-king,Celebrate the Mountain-king,hob,2026-08-14,catch-up,128,9014,,50.7,10820,54255,0,1
+2026-12-20,deanna-troi-psychic-counsel,"Deanna Troi, Psychic Counsel",trk,2026-11-13,catch-up,37,4721,,111.1,10795,54255,0,1
+2026-12-20,the-wondrous-wasp,The Wondrous Wasp,msh,2026-06-26,catch-up,177,10536,,53.6,10793,54255,0,1
+2026-12-20,theorix-annex,Theorix Annex,fra,2026-10-02,catch-up,79,7591,,64.1,10748,54255,0,1
+2026-12-20,way-of-the-cryomancer,Way of the Cryomancer,fra,2026-10-02,catch-up,79,7959,,56.6,10743,54255,0,1
+2026-12-20,misty-mountains-raider,Misty Mountains Raider,hob,2026-08-14,catch-up,128,9146,,44.7,10738,54255,0,1
+2026-12-20,along-the-crooked-way,Along the Crooked Way,hob,2026-08-14,catch-up,128,9204,,42.6,10720,54255,0,1
+2026-12-20,room-of-refuge,Room of Refuge,fra,2026-10-02,catch-up,79,6494,,85.7,10713,54255,0,1
+2026-12-20,warg-tactics,Warg Tactics,hob,2026-08-14,catch-up,128,8636,,57.7,10691,54255,0,1
+2026-12-20,supper-for-spiders,Supper for Spiders,hob,2026-08-14,catch-up,128,8906,,49.4,10666,54255,0,1
+2026-12-20,garruk-veiled-butcher,"Garruk, Veiled Butcher",fra,2026-10-02,catch-up,79,7712,,59.9,10658,54255,0,1
+2026-12-20,dedicated-commons,Dedicated Commons,fra,2026-10-02,catch-up,79,7533,,62.6,10613,54255,0,1
+2026-12-20,omnipresence,Omnipresence,fra,2026-10-02,catch-up,79,7428,,64.7,10613,54255,0,1
+2026-12-20,royal-talon-fighter-jet,Royal Talon Fighter Jet,msc,2026-06-26,catch-up,177,10337,,49.9,10576,54255,0,1
+2026-12-20,council-of-reeds,Council of Reeds,msc,2026-06-26,catch-up,177,10270,,60.9,10562,54255,0,1
+2026-12-20,danitha-sword-of-hope,"Danitha, Sword of Hope",fra,2026-10-02,catch-up,79,7060,,70.9,10548,54255,0,1
+2026-12-20,bolgs-company,Bolg's Company,hob,2026-08-14,catch-up,128,9073,,41.3,10543,54255,0,1
+2026-12-20,nori-teller-of-tales,"Nori, Teller of Tales",hob,2026-08-14,catch-up,128,9378,,32.6,10538,54255,0,1
+2026-12-20,assimilation-assessor,Assimilation Assessor,trc,2026-11-13,catch-up,37,5754,,86.9,10500,54255,0,1
+2026-12-20,vibranium-mining-mech,Vibranium Mining Mech,msc,2026-06-26,catch-up,177,10218,,48.0,10448,54255,0,1
+2026-12-20,asgardian-citadel,Asgardian Citadel,msh,2026-06-26,catch-up,177,10190,,52.7,10443,54255,0,1
+2026-12-20,teyo-lightshield-expert,"Teyo, Lightshield Expert",fra,2026-10-02,catch-up,79,7134,,66.9,10425,54255,0,1
+2026-12-20,bolg-of-the-north,Bolg of the North,hob,2026-08-14,catch-up,128,9058,,37.7,10401,54255,0,1
+2026-12-20,thorin-companys-leader,"Thorin, Company's Leader",hoc,2026-08-14,catch-up,128,9204,,32.4,10359,54255,0,1
+2026-12-20,reed-richards-smartest-man,"Reed Richards, Smartest Man",msc,2026-06-26,catch-up,177,10140,,45.1,10357,54255,0,1
+2026-12-20,tidings-of-war,Tidings of War,hob,2026-08-14,catch-up,128,8749,,45.0,10351,54255,0,1
+2026-12-20,avengers-hangar,Avengers Hangar,msh,2026-06-26,catch-up,177,10044,,55.6,10311,54255,0,1
+2026-12-20,meticulous-commons,Meticulous Commons,fra,2026-10-02,catch-up,79,7074,,65.4,10294,54255,0,1
+2026-12-20,birnin-zana-plaza,Birnin Zana Plaza,msh,2026-06-26,catch-up,177,10020,,55.0,10284,54255,0,1
+2026-12-20,hive-mind-coprocessor,Hive Mind Coprocessor,trk,2026-11-13,catch-up,37,5920,,79.3,10253,54255,0,1
+2026-12-20,fearsome-goblin-pair,Fearsome Goblin Pair,hob,2026-08-14,catch-up,128,8856,,38.7,10234,54255,0,1
+2026-12-20,ant-man-elusive-avenger,"Ant-Man, Elusive Avenger",msc,2026-06-26,catch-up,177,9966,,48.3,10198,54255,0,1
+2026-12-20,gathering-of-darkness,Gathering of Darkness,hob,2026-08-14,catch-up,128,8742,,40.7,10192,54255,0,1
+2026-12-20,yuriko-blade-of-the-mighty,"Yuriko, Blade of the Mighty",fra,2026-10-02,catch-up,79,6682,,71.3,10191,54255,0,1
+2026-12-20,the-frightful-four,The Frightful Four,msc,2026-06-26,catch-up,177,9911,,56.4,10182,54255,0,1
+2026-12-20,goblin-town-flunkies,Goblin-town Flunkies,hob,2026-08-14,catch-up,128,8588,,44.3,10165,54255,0,1
+2026-12-20,shuttlecraft-galileo,Shuttlecraft Galileo,trc,2026-11-13,catch-up,37,5495,,84.9,10132,54255,0,1
+2026-12-20,human-torch-johnny-storm,"Human Torch, Johnny Storm",msh,2026-06-26,catch-up,177,9877,,41.6,10076,54255,0,1
+2026-12-20,proctor-of-potential,Proctor of Potential,fra,2026-10-02,catch-up,79,7600,,50.1,10068,54255,0,1
+2026-12-20,bard-the-bowman,Bard the Bowman,hob,2026-08-14,catch-up,128,8291,,49.6,10056,54255,0,1
+2026-12-20,political-triumph,Political Triumph,msh,2026-06-26,catch-up,177,9805,,47.3,10032,54255,0,1
+2026-12-20,thor-asgards-avenger,"Thor, Asgard's Avenger",msc,2026-06-26,catch-up,177,9745,,53.7,10003,54255,0,1
+2026-12-20,jarvis-earths-mightiest-butler,"Jarvis, Earth's Mightiest Butler",msc,2026-06-26,catch-up,177,9753,,45.0,9969,54255,0,1
+2026-12-20,massacre-girl-most-wanted,"Massacre Girl, Most Wanted",fra,2026-10-02,catch-up,79,6954,,61.1,9963,54255,0,1
+2026-12-20,koth-of-the-homestead,Koth of the Homestead,fra,2026-10-02,catch-up,79,6627,,66.9,9918,54255,0,1
+2026-12-20,doctor-strange-surgeon,"Doctor Strange, Surgeon",msc,2026-06-26,catch-up,177,9673,,50.9,9917,54255,0,1
+2026-12-20,heroic-sacrifice,Heroic Sacrifice,msc,2026-06-26,catch-up,177,9701,,40.6,9896,54255,0,1
+2026-12-20,uss-defiant-mirror-migrant,"U.S.S. Defiant, Mirror Migrant",trc,2026-11-13,catch-up,37,5101,,87.1,9863,54255,0,1
+2026-12-20,konstrari-charm,Konstrari Charm,fra,2026-10-02,catch-up,79,6703,,62.0,9755,54255,0,1
+2026-12-20,quark-humble-proprietor,"Quark, Humble Proprietor",trk,2026-11-13,catch-up,37,4198,,101.4,9741,54255,0,1
+2026-12-20,uss-prometheus-prototype,"U.S.S. Prometheus, Prototype",trc,2026-11-13,catch-up,37,5295,,81.3,9737,54255,0,1
+2026-12-20,hexhaven-dueling-arena,Hexhaven Dueling Arena,fra,2026-10-02,catch-up,79,7185,,51.4,9716,54255,0,1
+2026-12-20,dack-fayden-helping-hand,"Dack Fayden, Helping Hand",frc,2026-10-02,catch-up,79,6116,,73.0,9709,54255,0,1
+2026-12-20,gul-dukat-colonial-prefect,"Gul Dukat, Colonial Prefect",trk,2026-11-13,catch-up,37,3328,,116.7,9706,54255,0,1
+2026-12-20,thorins-last-stand,Thorin's Last Stand,hob,2026-08-14,catch-up,128,8125,,44.1,9697,54255,0,1
+2026-12-20,diviner-of-victory,Diviner of Victory // Unwind History,fra,2026-10-02,catch-up,79,7557,,43.3,9688,54255,0,1
+2026-12-20,last-light-of-durins-day,Last Light of Durin's Day,hob,2026-08-14,catch-up,128,8385,,35.7,9657,54255,0,1
+2026-12-20,armor-wars,Armor Wars,msh,2026-06-26,catch-up,177,9435,,40.0,9627,54255,0,1
+2026-12-20,jocasta-automaton-avenger,"Jocasta, Automaton Avenger",msc,2026-06-26,catch-up,177,9397,,43.7,9607,54255,0,1
+2026-12-20,impossible-choice,Impossible Choice,trk,2026-11-13,catch-up,37,4063,,101.4,9606,54255,0,1
+2026-12-20,winter-tormented-loner,"Winter, Tormented Loner",fra,2026-10-02,catch-up,79,6367,,65.7,9601,54255,0,1
+2026-12-20,tony-stark,Tony Stark // The Invincible Iron Man,msh,2026-06-26,catch-up,177,9402,,37.9,9584,54255,0,1
+2026-12-20,rewrite-regrets,Rewrite Regrets,fra,2026-10-02,catch-up,79,6971,,52.9,9573,54255,0,1
+2026-12-20,fisk-tower,Fisk Tower,msh,2026-06-26,catch-up,177,9284,,49.9,9523,54255,0,1
+2026-12-20,seven-of-nine-tertiary-adjunct,"Seven of Nine, Tertiary Adjunct",trc,2026-11-13,catch-up,37,5455,,74.4,9522,54255,0,1
+2026-12-20,deliver-from-chaos,Deliver from Chaos,trc,2026-11-13,catch-up,37,5376,,75.4,9498,54255,0,1
+2026-12-20,captain-marvel-apex-avenger,"Captain Marvel, Apex Avenger",msc,2026-06-26,catch-up,177,9290,,43.0,9496,54255,0,1
+2026-12-20,master-of-barbs,Master of Barbs,fra,2026-10-02,catch-up,79,6934,,51.7,9479,54255,0,1
+2026-12-20,uss-enterprise-a-free-spirit,"U.S.S. Enterprise-A, Free Spirit",trk,2026-11-13,catch-up,37,5535,,72.1,9477,54255,0,1
+2026-12-20,reclamation-specialist,Reclamation Specialist,trc,2026-11-13,catch-up,37,5394,,74.7,9477,54255,0,1
+2026-12-20,theorix-charm,Theorix Charm,fra,2026-10-02,catch-up,79,6117,,68.0,9464,54255,0,1
+2026-12-20,wilderland-scrounger,Wilderland Scrounger,hob,2026-08-14,catch-up,128,8013,,40.7,9463,54255,0,1
+2026-12-20,visions-of-villainy,Visions of Villainy,msh,2026-06-26,catch-up,177,9176,,49.6,9414,54255,0,1
+2026-12-20,rank-rat,Rank Rat,fra,2026-10-02,catch-up,79,5925,,70.4,9392,54255,0,1
+2026-12-20,alicia-masters-skilled-sculptor,"Alicia Masters, Skilled Sculptor",msc,2026-06-26,catch-up,177,9096,,60.3,9385,54255,0,1
+2026-12-20,tenured-tethermage,Tenured Tethermage,fra,2026-10-02,catch-up,79,7083,,46.7,9382,54255,0,1
+2026-12-20,vigorbloom-annex,Vigorbloom Annex,fra,2026-10-02,catch-up,79,6586,,56.4,9363,54255,0,1
+2026-12-20,elvenkings-halls,Elvenking's Halls,hob,2026-08-14,catch-up,128,7546,,50.4,9342,54255,0,1
+2026-12-20,twinned-vision,Twinned Vision,fra,2026-10-02,catch-up,79,6252,,62.7,9339,54255,0,1
+2026-12-20,jiang-yanggu-never-alone,"Jiang Yanggu, Never Alone",fra,2026-10-02,catch-up,79,6734,,52.0,9293,54255,0,1
+2026-12-20,peace-in-our-time,Peace in Our Time,trk,2026-11-13,catch-up,37,3927,,98.1,9290,54255,0,1
+2026-12-20,bards-company,Bard's Company,hob,2026-08-14,catch-up,128,7821,,38.6,9194,54255,0,1
+2026-12-20,ordinary-bear,Ordinary Bear,hob,2026-08-14,catch-up,128,8022,,32.9,9192,54255,0,1
+2026-12-20,bombur-gentle-dreamer,"Bombur, Gentle Dreamer",hob,2026-08-14,catch-up,128,8076,,30.7,9170,54255,0,1
+2026-12-20,part-in-friendship,Part in Friendship,hob,2026-08-14,catch-up,128,7758,,39.3,9157,54255,0,1
+2026-12-20,hydra-assault-robot,HYDRA Assault Robot,msh,2026-06-26,catch-up,177,8937,,43.6,9146,54255,0,1
+2026-12-20,dwarven-shortsword,Dwarven Shortsword,hob,2026-08-14,catch-up,128,8009,,31.1,9118,54255,0,1
+2026-12-20,ultron-the-annihilator,Ultron the Annihilator,msc,2026-06-26,catch-up,177,8905,,43.6,9114,54255,0,1
+2026-12-20,way-of-the-healer,Way of the Healer,fra,2026-10-02,catch-up,79,6983,,43.1,9106,54255,0,1
+2026-12-20,great-ugly-looking-goblin,Great Ugly-Looking Goblin // Clap! Snap!,hob,2026-08-14,catch-up,128,7857,,34.9,9098,54255,0,1
+2026-12-20,uss-enterprise-e-sovereign,"U.S.S. Enterprise-E, Sovereign",trc,2026-11-13,catch-up,37,5023,,74.4,9090,54255,0,1
+2026-12-20,denzilore-fatehold,Denzilore Fatehold,fra,2026-10-02,catch-up,79,6788,,46.7,9087,54255,0,1
+2026-12-20,shuris-fabricator,Shuri's Fabricator,msc,2026-06-26,catch-up,177,8893,,38.7,9079,54255,0,1
+2026-12-20,daughter-of-the-deep,Daughter of the Deep,msc,2026-06-26,catch-up,177,8812,,52.4,9064,54255,0,1
+2026-12-20,stingerquill-annex,Stingerquill Annex,fra,2026-10-02,catch-up,79,6277,,56.4,9054,54255,0,1
+2026-12-20,the-thing-ben-grimm,"The Thing, Ben Grimm",msh,2026-06-26,catch-up,177,8857,,39.1,9045,54255,0,1
+2026-12-20,black-widow-super-spy,"Black Widow, Super Spy",msh,2026-06-26,catch-up,177,8835,,43.7,9045,54255,0,1
+2026-12-20,abomination-world-ravager,"Abomination, World Ravager",msc,2026-06-26,catch-up,177,8830,,41.9,9031,54255,0,1
+2026-12-20,primal-witchstalker,Primal Witchstalker,fra,2026-10-02,catch-up,79,6028,,61.0,9030,54255,0,1
+2026-12-20,collation-trimatrix,Collation Trimatrix,trk,2026-11-13,catch-up,37,4276,,86.9,9022,54255,0,1
+2026-12-20,gideon-the-oathless,Gideon the Oathless,fra,2026-10-02,catch-up,79,6152,,58.3,9021,54255,0,1
+2026-12-20,kang-dynasty,Kang Dynasty,msc,2026-06-26,catch-up,177,8780,,50.3,9021,54255,0,1
+2026-12-20,fight-for-the-throne,Fight for the Throne,msc,2026-06-26,catch-up,177,8823,,40.3,9016,54255,0,1
+2026-12-20,artifist-acumen,Artifist Acumen,fra,2026-10-02,catch-up,79,6086,,59.1,8997,54255,0,1
+2026-12-20,aim-labs,A.I.M. Labs,msh,2026-06-26,catch-up,177,8748,,46.3,8970,54255,0,1
+2026-12-20,konstrari-improviser,Konstrari Improviser // Soul Tether,fra,2026-10-02,catch-up,79,6879,,42.4,8967,54255,0,1
+2026-12-20,uldaros-theorix,Uldaros Theorix,fra,2026-10-02,catch-up,79,6960,,40.4,8950,54255,0,1
+2026-12-20,daredevil-man-without-fear,"Daredevil, Man Without Fear",msh,2026-06-26,catch-up,177,8737,,42.6,8941,54255,0,1
+2026-12-20,ultron-machine-overlord,"Ultron, Machine Overlord",msc,2026-06-26,catch-up,177,8680,,41.3,8878,54255,0,1
+2026-12-20,class-f-shuttlecraft,Class-F Shuttlecraft,trk,2026-11-13,catch-up,37,4825,,74.1,8877,54255,0,1
+2026-12-20,gollum-riddle-master,"Gollum, Riddle Master",hob,2026-08-14,catch-up,128,7298,,44.0,8865,54255,0,1
+2026-12-20,formidable-commons,Formidable Commons,fra,2026-10-02,catch-up,79,6237,,53.3,8860,54255,0,1
+2026-12-20,mirkwood-pathmaker,Mirkwood Pathmaker,hob,2026-08-14,catch-up,128,7471,,38.9,8855,54255,0,1
+2026-12-20,subterranean-cavern,Subterranean Cavern,msh,2026-06-26,catch-up,177,8609,,49.3,8845,54255,0,1
+2026-12-20,old-thrush,Old Thrush,hob,2026-08-14,catch-up,128,7328,,42.6,8844,54255,0,1
+2026-12-20,monica-rambeau,"Monica Rambeau // Photon, Living Light",msh,2026-06-26,catch-up,177,8644,,33.4,8804,54255,0,1
+2026-12-20,hells-kitchen,Hell's Kitchen,msh,2026-06-26,catch-up,177,8581,,42.4,8785,54255,0,1
+2026-12-20,age-of-ultron,Age of Ultron,msc,2026-06-26,catch-up,177,8573,,44.0,8784,54255,0,1
+2026-12-20,uss-defiant-tough-little-ship,"U.S.S. Defiant, Tough Little Ship",trc,2026-11-13,catch-up,37,4847,,71.9,8774,54255,0,1
+2026-12-20,transformative-commons,Transformative Commons,fra,2026-10-02,catch-up,79,6214,,51.9,8766,54255,0,1
+2026-12-20,vulcan,Vulcan,trk,2026-11-13,catch-up,37,4207,,83.0,8743,54255,0,1
+2026-12-20,burn-burn-tree-and-fern,"Burn, Burn, Tree and Fern",hob,2026-08-14,catch-up,128,7355,,38.9,8739,54255,0,1
+2026-12-20,namor-the-sub-mariner,Namor the Sub-Mariner,msh,2026-06-26,catch-up,177,8501,,46.7,8725,54255,0,1
+2026-12-20,franklin-richards-ascendant,"Franklin Richards, Ascendant",msc,2026-06-26,catch-up,177,8470,,51.4,8717,54255,0,1
+2026-12-20,rhovanion-rampager,Rhovanion Rampager,hob,2026-08-14,catch-up,128,7662,,28.9,8689,54255,0,1
+2026-12-20,baron-helmut-zemo,Baron Helmut Zemo,msh,2026-06-26,catch-up,177,8461,,45.0,8677,54255,0,1
+2026-12-20,giants-boulder,Giant's Boulder,hob,2026-08-14,catch-up,128,6988,,46.3,8636,54255,0,1
+2026-12-20,super-adaptoid,Super-Adaptoid,msh,2026-06-26,catch-up,177,8470,,34.6,8636,54255,0,1
+2026-12-20,join-the-collective,Join the Collective,trc,2026-11-13,catch-up,37,4830,,69.6,8632,54255,0,1
+2026-12-20,stone-by-sunlight,Stone by Sunlight,hob,2026-08-14,catch-up,128,7201,,40.1,8630,54255,0,1
+2026-12-20,photon-mighty-marvel,"Photon, Mighty Marvel",msc,2026-06-26,catch-up,177,8426,,41.4,8625,54255,0,1
+2026-12-20,earths-mightiest-heroes,Earth's Mightiest Heroes,msh,2026-06-26,catch-up,177,8454,,35.4,8624,54255,0,1
+2026-12-20,vox-child-of-the-collective,"Võx, Child of the Collective",trc,2026-11-13,catch-up,37,4854,,68.9,8617,54255,0,1
+2026-12-20,avatar-of-burgeoning-echoes,Avatar of Burgeoning Echoes,fra,2026-10-02,catch-up,79,6086,,51.1,8603,54255,0,1
+2026-12-20,down-in-the-valley,Down in the Valley,hob,2026-08-14,catch-up,128,7125,,39.6,8534,54255,0,1
+2026-12-20,misty-knight-hero-for-hire,"Misty Knight, Hero for Hire",msh,2026-06-26,catch-up,177,8313,,42.9,8519,54255,0,1
+2026-12-20,the-thanos-copter,The Thanos-Copter,msc,2026-06-26,catch-up,177,8289,,47.9,8519,54255,0,1
+2026-12-20,everett-k-ross-hapless-attache,"Everett K. Ross, Hapless Attaché",msc,2026-06-26,catch-up,177,8291,,39.6,8481,54255,0,1
+2026-12-20,lt-cmdr-geordi-la-forge,Lt. Cmdr. Geordi La Forge,trk,2026-11-13,catch-up,37,4551,,71.9,8478,54255,0,1
+2026-12-20,solarium-sentry,Solarium Sentry,fra,2026-10-02,catch-up,79,6114,,47.7,8463,54255,0,1
+2026-12-20,unexplored-territory,Unexplored Territory,trk,2026-11-13,catch-up,37,3765,,85.7,8449,54255,0,1
+2026-12-20,frozen-in-ice,Frozen in Ice,msh,2026-06-26,catch-up,177,8237,,40.0,8429,54255,0,1
+2026-12-20,roads-go-ever-ever-on,"Roads Go Ever, Ever On",hob,2026-08-14,catch-up,128,7034,,39.0,8423,54255,0,1
+2026-12-20,test-of-priorities,Test of Priorities,trk,2026-11-13,catch-up,37,3925,,81.6,8383,54255,0,1
+2026-12-20,antagonist-incorporator,Antagonist Incorporator,trk,2026-11-13,catch-up,37,4566,,69.7,8376,54255,0,1
+2026-12-20,data-professor-of-humanities,"Data, Professor of Humanities",trc,2026-11-13,catch-up,37,3390,,90.9,8355,54255,0,1
+2026-12-20,chief-miles-obrien,Chief Miles O'Brien,trc,2026-11-13,catch-up,37,4153,,76.3,8322,54255,0,1
+2026-12-20,the-mountain-kings-return,The Mountain-king's Return,hob,2026-08-14,catch-up,128,6996,,37.1,8319,54255,0,1
+2026-12-20,captain-michael-burnham,Captain Michael Burnham,trk,2026-11-13,catch-up,37,4173,,75.9,8318,54255,0,1
+2026-12-20,avengers-quinjet,Avengers Quinjet,msc,2026-06-26,catch-up,177,8152,,34.1,8316,54255,0,1
+2026-12-20,stony-voiced-goblins,Stony-Voiced Goblins,hob,2026-08-14,catch-up,128,6810,,42.1,8311,54255,0,1
+2026-12-20,cosmic-crucible,Cosmic Crucible,msc,2026-06-26,catch-up,177,8107,,39.6,8297,54255,0,1
+2026-12-20,go-nuts,Go Nuts!,msh,2026-06-26,catch-up,177,8109,,34.6,8275,54255,0,1
+2026-12-20,reverent-howl,Reverent Howl,hob,2026-08-14,catch-up,128,6682,,44.0,8249,54255,0,1
+2026-12-20,stingerquill-charm,Stingerquill Charm,fra,2026-10-02,catch-up,79,5679,,51.6,8217,54255,0,1
+2026-12-20,theorists-proxy,Theorist's Proxy,fra,2026-10-02,catch-up,79,6073,,43.4,8211,54255,0,1
+2026-12-20,the-ur-sphinx,The Ur-Sphinx,frc,2026-10-02,catch-up,79,5992,,44.9,8200,54255,0,1
+2026-12-20,yuriko-hope-from-the-shadows,"Yuriko, Hope from the Shadows",fra,2026-10-02,catch-up,79,5463,,55.4,8191,54255,0,1
+2026-12-20,risa,Risa,trk,2026-11-13,catch-up,37,3943,,77.7,8190,54255,0,1
+2026-12-20,damocles-base-sword-of-kang,"Damocles Base, Sword of Kang",msc,2026-06-26,catch-up,177,7945,,49.4,8182,54255,0,1
+2026-12-20,ferocity-of-the-hunt,Ferocity of the Hunt,fra,2026-10-02,catch-up,79,5655,,51.3,8179,54255,0,1
+2026-12-20,modok-evil-intellect,"M.O.D.O.K., Evil Intellect",msc,2026-06-26,catch-up,177,7620,,115.7,8175,54255,0,1
+2026-12-20,mirkwood,Mirkwood,hob,2026-08-14,catch-up,128,6580,,44.4,8162,54255,0,1
+2026-12-20,too-evil-to-stay-dead,Too Evil to Stay Dead,msh,2026-06-26,catch-up,177,7947,,38.0,8129,54255,0,1
+2026-12-20,ragged-short-spear,Ragged Short Spear,hob,2026-08-14,catch-up,128,6771,,37.9,8119,54255,0,1
+2026-12-20,stir-up-trouble,Stir Up Trouble,hob,2026-08-14,catch-up,128,6822,,35.9,8099,54255,0,1
+2026-12-20,earth-sector-001,"Earth, Sector 001",trk,2026-11-13,catch-up,37,3984,,75.1,8090,54255,0,1
+2026-12-20,assimilate-the-wounded,Assimilate the Wounded,trc,2026-11-13,catch-up,37,4363,,68.0,8079,54255,0,1
+2026-12-20,fantastic-elasticity,Fantastic Elasticity,msc,2026-06-26,catch-up,177,7809,,54.9,8072,54255,0,1
+2026-12-20,optimization-annex,Optimization Annex,trc,2026-11-13,catch-up,37,4567,,63.7,8049,54255,0,1
+2026-12-20,killmonger-ruthless-usurper,"Killmonger, Ruthless Usurper",msc,2026-06-26,catch-up,177,7831,,40.7,8026,54255,0,1
+2026-12-20,seven-of-nine-unassimilated,"Seven of Nine, Unassimilated",trk,2026-11-13,catch-up,37,3907,,74.3,7966,54255,0,1
+2026-12-20,stratagem-emulator,Stratagem Emulator,trc,2026-11-13,catch-up,37,4537,,62.6,7956,54255,0,1
+2026-12-20,the-wasp-winsome-avenger,"The Wasp, Winsome Avenger",msc,2026-06-26,catch-up,177,7777,,36.3,7951,54255,0,1
+2026-12-20,matt-murdock-justice-seeker,"Matt Murdock, Justice Seeker",msc,2026-06-26,catch-up,177,7777,,34.3,7941,54255,0,1
+2026-12-20,konstrari-annex,Konstrari Annex,fra,2026-10-02,catch-up,79,5547,,48.6,7938,54255,0,1
+2026-12-20,lake-town,Lake-town,hob,2026-08-14,catch-up,128,6240,,47.0,7913,54255,0,1
+2026-12-20,reconnaissance-partition,Reconnaissance Partition,trc,2026-11-13,catch-up,37,4539,,61.7,7911,54255,0,1
+2026-12-20,iron-lad-young-avenger,"Iron Lad, Young Avenger",msc,2026-06-26,catch-up,177,7727,,37.3,7906,54255,0,1
+2026-12-20,surgical-precision,Surgical Precision,fra,2026-10-02,catch-up,79,5179,,55.3,7900,54255,0,1
+2026-12-20,invisible-force-field,Invisible Force Field,msc,2026-06-26,catch-up,177,7703,,39.7,7894,54255,0,1
+2026-12-20,sphinxs-approach,Sphinx's Approach,fra,2026-10-02,catch-up,79,6086,,36.7,7893,54255,0,1
+2026-12-20,attercop,Attercop,hob,2026-08-14,catch-up,128,6298,,44.3,7875,54255,0,1
+2026-12-20,transwarp-hub,Transwarp Hub,trc,2026-11-13,catch-up,37,4388,,63.1,7839,54255,0,1
+2026-12-20,merciful-mandate,Merciful Mandate,trc,2026-11-13,catch-up,37,3697,,75.7,7835,54255,0,1
+2026-12-20,kingpin-wilson-fisk,"Kingpin, Wilson Fisk",msc,2026-06-26,catch-up,177,7669,,34.1,7833,54255,0,1
+2026-12-20,ravenhill-flock,Ravenhill Flock,hob,2026-08-14,catch-up,128,6430,,39.1,7824,54255,0,1
+2026-12-20,crossbones-malicious-mercenary,"Crossbones, Malicious Mercenary",msh,2026-06-26,catch-up,177,7665,,32.3,7820,54255,0,1
+2026-12-20,kimoyo-beads,Kimoyo Beads,msc,2026-06-26,catch-up,177,7596,,41.9,7797,54255,0,1
+2026-12-20,quicksilver-brash-blur,"Quicksilver, Brash Blur",msh,2026-06-26,catch-up,177,7599,,31.9,7752,54255,0,1
+2026-12-20,entrust-the-spark,Entrust the Spark,fra,2026-10-02,catch-up,79,5984,,35.9,7749,54255,0,1
+2026-12-20,karn-argent-defender,"Karn, Argent Defender",fra,2026-10-02,catch-up,79,4853,,58.4,7729,54255,0,1
+2026-12-20,roll-roll-roll-roll,Roll-Roll-Roll-Roll,hob,2026-08-14,catch-up,128,6338,,38.7,7716,54255,0,1
+2026-12-20,daily-bugle-newspaper,Daily Bugle Newspaper,msc,2026-06-26,catch-up,177,7524,,37.9,7706,54255,0,1
+2026-12-20,resistance-is-futile,Resistance Is Futile,trk,2026-11-13,catch-up,37,4071,,66.4,7701,54255,0,1
+2026-12-20,lockjaw-slobbering-teleporter,"Lockjaw, Slobbering Teleporter",msc,2026-06-26,catch-up,177,7488,,44.4,7701,54255,0,1
+2026-12-20,vibranium-energy-daggers,Vibranium Energy Daggers,msh,2026-06-26,catch-up,177,7533,,34.0,7696,54255,0,1
+2026-12-20,chief-wargs-company,Chief Warg's Company,hob,2026-08-14,catch-up,128,6565,,28.6,7582,54255,0,1
+2026-12-20,ori-keeper-of-songs,"Ori, Keeper of Songs",hob,2026-08-14,catch-up,128,6568,,28.0,7565,54255,0,1
+2026-12-20,hunters-axe,Hunter's Axe,fra,2026-10-02,catch-up,79,5010,,51.6,7548,54255,0,1
+2026-12-20,the-coming-of-galactus,The Coming of Galactus,msh,2026-06-26,catch-up,177,7396,,28.7,7534,54255,0,1
+2026-12-20,hawkeye-trick-shot,"Hawkeye, Trick Shot",msc,2026-06-26,catch-up,177,7340,,36.9,7517,54255,0,1
+2026-12-20,ancestral-communion,Ancestral Communion,msc,2026-06-26,catch-up,177,7324,,39.4,7513,54255,0,1
+2026-12-20,archive-arbiter,Archive Arbiter,fra,2026-10-02,catch-up,79,5389,,43.1,7512,54255,0,1
+2026-12-20,quarrel,Quarrel,hob,2026-08-14,catch-up,128,6134,,38.1,7492,54255,0,1
+2026-12-20,wandas-vision,Wanda's Vision,msc,2026-06-26,catch-up,177,7312,,33.3,7472,54255,0,1
+2026-12-20,ka-zar-of-the-savage-land,Ka-Zar of the Savage Land,msh,2026-06-26,catch-up,177,7298,,34.9,7465,54255,0,1
+2026-12-20,night-nurse-healer-of-heroes,"Night Nurse, Healer of Heroes",msh,2026-06-26,catch-up,177,7285,,34.4,7450,54255,0,1
+2026-12-20,will-riker-first-in-the-field,"Will Riker, First in the Field",trk,2026-11-13,catch-up,37,3477,,72.3,7427,54255,0,1
+2026-12-20,enchanted-rivers-grasp,Enchanted River's Grasp,hob,2026-08-14,catch-up,128,5895,,42.7,7416,54255,0,1
+2026-12-20,avengers-disassembled,Avengers Disassembled,msh,2026-06-26,catch-up,177,7225,,36.6,7400,54255,0,1
+2026-12-20,thranduil-the-strategist,Thranduil the Strategist,hoc,2026-08-14,catch-up,128,6257,,31.9,7391,54255,0,1
+2026-12-20,pym-technologies,Pym Technologies,msh,2026-06-26,catch-up,177,7201,,39.6,7391,54255,0,1
+2026-12-20,dain-of-the-ancient-halls,Dáin of the Ancient Halls,hoc,2026-08-14,catch-up,128,6580,,22.7,7389,54255,0,1
+2026-12-20,worzel-the-protector,"Worzel, the Protector",mbc,2026-10-19,catch-up,62,5092,,43.7,7360,54255,0,1
+2026-12-20,seasoned-cryomancer,Seasoned Cryomancer,fra,2026-10-02,catch-up,79,4849,,51.0,7359,54255,0,1
+2026-12-20,rescue-pepper-potts,"Rescue, Pepper Potts",msc,2026-06-26,catch-up,177,7229,,25.6,7352,54255,0,1
+2026-12-20,west-coast-expansion,West Coast Expansion,msc,2026-06-26,catch-up,177,7206,,30.0,7350,54255,0,1
+2026-12-20,goblin-plate-mail,Goblin Plate Mail,hob,2026-08-14,catch-up,128,6320,,28.7,7342,54255,0,1
+2026-12-20,thunderbolts-conspiracy,Thunderbolts Conspiracy,msh,2026-06-26,catch-up,177,7130,,34.1,7294,54255,0,1
+2026-12-20,darklight-phoenix,Darklight Phoenix,fra,2026-10-02,catch-up,79,4879,,49.0,7291,54255,0,1
+2026-12-20,titania-proud-pummeler,"Titania, Proud Pummeler",msc,2026-06-26,catch-up,177,7103,,33.4,7263,54255,0,1
+2026-12-20,silvan-reveler,Silvan Reveler,hob,2026-08-14,catch-up,128,6231,,28.7,7253,54255,0,1
+2026-12-20,beverly-crusher-ships-doctor,"Beverly Crusher, Ship's Doctor",trc,2026-11-13,catch-up,37,3514,,68.3,7246,54255,0,1
+2026-12-20,iron-hills-stalwart,Iron Hills Stalwart,hob,2026-08-14,catch-up,128,6287,,26.6,7233,54255,0,1
+2026-12-20,absorbing-man-and-titania,Absorbing Man and Titania,msc,2026-06-26,catch-up,177,7037,,39.4,7226,54255,0,1
+2026-12-20,shields-up,Shields Up!,trk,2026-11-13,catch-up,37,3638,,65.1,7198,54255,0,1
+2026-12-20,bushmaster-coiled-henchman,"Bushmaster, Coiled Henchman",msc,2026-06-26,catch-up,177,6946,,36.1,7119,54255,0,1
+2026-12-20,avenge,Avenge,msc,2026-06-26,catch-up,177,6952,,33.9,7114,54255,0,1
+2026-12-20,spaceshift,Spaceshift,msc,2026-06-26,catch-up,177,6898,,42.6,7102,54255,0,1
+2026-12-20,restore-with-empathy,Restore with Empathy,fra,2026-10-02,catch-up,79,4633,,50.1,7101,54255,0,1
+2026-12-20,thranduils-decree,Thranduil's Decree,hob,2026-08-14,catch-up,128,5963,,31.9,7097,54255,0,1
+2026-12-20,crystal-inhuman-princess,"Crystal, Inhuman Princess",msc,2026-06-26,catch-up,177,6939,,32.9,7097,54255,0,1
+2026-12-20,vow-to-erebor,Vow to Erebor,hob,2026-08-14,catch-up,128,6266,,23.1,7090,54255,0,1
+2026-12-20,dependable-quinjet,Dependable Quinjet,msh,2026-06-26,catch-up,177,6944,,29.7,7087,54255,0,1
+2026-12-20,mress-crew-coordinator,"M'Ress, Crew Coordinator",trc,2026-11-13,catch-up,37,3833,,59.4,7081,54255,0,1
+2026-12-20,savvy-profiteer,Savvy Profiteer,trk,2026-11-13,catch-up,37,2680,,79.9,7044,54255,0,1
+2026-12-20,heart-shaped-herb,Heart-Shaped Herb,msc,2026-06-26,catch-up,177,6891,,29.6,7033,54255,0,1
+2026-12-20,hungering-puppetbeast,Hungering Puppetbeast,fra,2026-10-02,catch-up,79,5375,,33.3,7013,54255,0,1
+2026-12-20,methods-of-the-mighty,Methods of the Mighty,msc,2026-06-26,catch-up,177,6851,,33.4,7011,54255,0,1
+2026-12-20,madame-masque,Madame Masque,msh,2026-06-26,catch-up,177,6828,,32.6,6984,54255,0,1
+2026-12-20,the-black-arrow,The Black Arrow,hob,2026-08-14,catch-up,128,5842,,31.4,6961,54255,0,1
+2026-12-20,hercules-olympian-hero,"Hercules, Olympian Hero",msc,2026-06-26,catch-up,177,6802,,32.3,6957,54255,0,1
+2026-12-20,lieutenant-commander-data,Lieutenant Commander Data,trk,2026-11-13,catch-up,37,3622,,61.0,6955,54255,0,1
+2026-12-20,vision-synthezoid-avenger,"Vision, Synthezoid Avenger",msc,2026-06-26,catch-up,177,6786,,32.4,6942,54255,0,1
+2026-12-20,bruce-banner,Bruce Banner // The Incredible Hulk,msh,2026-06-26,catch-up,177,6779,,28.4,6915,54255,0,1
+2026-12-20,live-long-and-prosper,Live Long and Prosper,trk,2026-11-13,catch-up,37,2756,,75.9,6901,54255,0,1
+2026-12-20,undercover-skrull,Undercover Skrull,msh,2026-06-26,catch-up,177,6720,,36.9,6897,54255,0,1
+2026-12-20,king-solomons-frogs,King Solomon's Frogs,msc,2026-06-26,catch-up,177,6708,,36.6,6883,54255,0,1
+2026-12-20,temporal-tribulation,Temporal Tribulation,trc,2026-11-13,catch-up,37,3447,,62.7,6874,54255,0,1
+2026-12-20,death-to-our-enemies,Death to Our Enemies,msh,2026-06-26,catch-up,177,6663,,38.4,6847,54255,0,1
+2026-12-20,endless-ranks-of-hydra,Endless Ranks of HYDRA,msc,2026-06-26,catch-up,177,6679,,31.9,6832,54255,0,1
+2026-12-20,storm-queen-of-wakanda,"Storm, Queen of Wakanda",msc,2026-06-26,catch-up,177,6672,,30.9,6820,54255,0,1
+2026-12-20,uss-stargazer-here-and-there,"U.S.S. Stargazer, Here and There",trc,2026-11-13,catch-up,37,3781,,55.4,6810,54255,0,1
+2026-12-20,the-astonishing-ant-man,The Astonishing Ant-Man,msh,2026-06-26,catch-up,177,6660,,31.3,6810,54255,0,1
+2026-12-20,old-fat-spider-cant-see-me,Old Fat Spider Can't See Me,hob,2026-08-14,catch-up,128,5614,,32.6,6774,54255,0,1
+2026-12-20,origin-of-the-avengers,Origin of the Avengers,msh,2026-06-26,catch-up,177,6629,,27.9,6763,54255,0,1
+2026-12-20,los-diablos-missile-base,Los Diablos Missile Base,msh,2026-06-26,catch-up,177,6558,,41.1,6755,54255,0,1
+2026-12-20,storm-windrider,"Storm, Windrider",msh,2026-06-26,catch-up,177,6595,,33.4,6755,54255,0,1
+2026-12-20,final-frontier,Final Frontier,trk,2026-11-13,catch-up,37,3038,,68.0,6754,54255,0,1
+2026-12-20,hawkeye-master-marksman,"Hawkeye, Master Marksman",msh,2026-06-26,catch-up,177,6604,,30.7,6751,54255,0,1
+2026-12-20,something-worth-saving,Something Worth Saving,fra,2026-10-02,catch-up,79,4382,,48.0,6745,54255,0,1
+2026-12-20,black-widow-deadly-hunter,"Black Widow, Deadly Hunter",msc,2026-06-26,catch-up,177,6579,,32.7,6736,54255,0,1
+2026-12-20,firebird-blazing-ranger,"Firebird, Blazing Ranger",msc,2026-06-26,catch-up,177,6578,,32.9,6736,54255,0,1
+2026-12-20,super-strength,Super Strength,msh,2026-06-26,catch-up,177,6574,,33.3,6734,54255,0,1
+2026-12-20,cantankerous-keepers,Cantankerous Keepers,hob,2026-08-14,catch-up,128,5847,,24.6,6722,54255,0,1
+2026-12-20,rom-and-leeta-unlikely-pair,"Rom and Leeta, Unlikely Pair",trc,2026-11-13,catch-up,37,3442,,59.6,6697,54255,0,1
+2026-12-20,extract-power,Extract Power,msc,2026-06-26,catch-up,177,6516,,37.7,6697,54255,0,1
+2026-12-20,nova-flame,Nova Flame,msc,2026-06-26,catch-up,177,6502,,31.1,6651,54255,0,1
+2026-12-20,wargling,Wargling,hob,2026-08-14,catch-up,128,5613,,27.9,6605,54255,0,1
+2026-12-20,vigorbloom-vanguard,Vigorbloom Vanguard // Seed Suture,fra,2026-10-02,catch-up,79,4807,,35.6,6558,54255,0,1
+2026-12-20,the-masters-of-evil,The Masters of Evil,msh,2026-06-26,catch-up,177,6410,,29.4,6551,54255,0,1
+2026-12-20,smaug-the-great-calamity,"Smaug, the Great Calamity // Spew Flame",hob,2026-08-14,catch-up,128,5497,,29.6,6550,54255,0,1
+2026-12-20,loki-laufeyson,Loki Laufeyson,msh,2026-06-26,catch-up,177,6389,,31.0,6538,54255,0,1
+2026-12-20,captain-marvel-earths-protector,"Captain Marvel, Earth's Protector",msh,2026-06-26,catch-up,177,6363,,31.7,6515,54255,0,1
+2026-12-20,colossal-clone-master,Colossal Clone Master,trc,2026-11-13,catch-up,37,3067,,63.0,6510,54255,0,1
+2026-12-20,ms-marvel-kamala-khan,"Ms. Marvel, Kamala Khan",msh,2026-06-26,catch-up,177,6369,,29.0,6508,54255,0,1
+2026-12-20,great-gilded-boat,Great Gilded Boat,hob,2026-08-14,catch-up,128,5411,,30.4,6494,54255,0,1
+2026-12-20,pompous-battlemage,Pompous Battlemage // Improvised Act,fra,2026-10-02,catch-up,79,4730,,35.7,6488,54255,0,1
+2026-12-20,iron-man-modern-marvel,"Iron Man, Modern Marvel",msc,2026-06-26,catch-up,177,6337,,29.4,6478,54255,0,1
+2026-12-20,data-new-life,"Data, New Life",trk,2026-11-13,catch-up,37,2883,,65.3,6451,54255,0,1
+2026-12-20,brad-boimler-eager-ensign,"Brad Boimler, Eager Ensign",trk,2026-11-13,catch-up,37,3842,,47.4,6434,54255,0,1
+2026-12-20,the-serpent-society,The Serpent Society,msh,2026-06-26,catch-up,177,6277,,31.4,6428,54255,0,1
+2026-12-20,robot-domination,Robot Domination,msh,2026-06-26,catch-up,177,6292,,27.1,6422,54255,0,1
+2026-12-20,dora-milaje-elite,Dora Milaje Elite,msc,2026-06-26,catch-up,177,6276,,27.9,6410,54255,0,1
+2026-12-20,titanbones-towering-heart,"Titanbones, Towering Heart",fra,2026-10-02,catch-up,79,4559,,37.6,6408,54255,0,1
+2026-12-20,spider-man-new-champion,"Spider-Man, New Champion",msc,2026-06-26,catch-up,177,6212,,34.3,6376,54255,0,1
+2026-12-20,kang-prime,Kang Prime,msc,2026-06-26,catch-up,177,6218,,30.6,6365,54255,0,1
+2026-12-20,great-goblin-foul-hearted,"Great Goblin, Foul-Hearted",hoc,2026-08-14,catch-up,128,5497,,24.0,6352,54255,0,1
+2026-12-20,starks-ingenuity,Stark's Ingenuity,msc,2026-06-26,catch-up,177,6177,,33.7,6339,54255,0,1
+2026-12-20,uss-enterprise-c-time-tossed,"U.S.S. Enterprise-C, Time-Tossed",trc,2026-11-13,catch-up,37,3551,,50.9,6330,54255,0,1
+2026-12-20,proteges-awakening,Protege's Awakening,fra,2026-10-02,catch-up,79,4866,,29.6,6322,54255,0,1
+2026-12-20,smaugs-fury,Smaug's Fury,hob,2026-08-14,catch-up,128,5324,,27.9,6316,54255,0,1
+2026-12-20,vision-quest,Vision Quest,msh,2026-06-26,catch-up,177,6181,,25.9,6305,54255,0,1
+2026-12-20,starfleet-academy,Starfleet Academy,trk,2026-11-13,catch-up,37,3299,,54.9,6297,54255,0,1
+2026-12-20,warp-core,Warp Core,trk,2026-11-13,catch-up,37,3545,,50.1,6285,54255,0,1
+2026-12-20,most-decrepit-old-bird,Most Decrepit Old Bird // Speak Secrets,hob,2026-08-14,catch-up,128,5318,,27.0,6279,54255,0,1
+2026-12-20,captain-pike-fullness-of-time,"Captain Pike, Fullness of Time",trk,2026-11-13,catch-up,37,3005,,59.9,6276,54255,0,1
+2026-12-20,wolverine-fierce-fighter,"Wolverine, Fierce Fighter",msh,2026-06-26,catch-up,177,6167,,21.9,6272,54255,0,1
+2026-12-20,elektra-daughter-of-the-hand,"Elektra, Daughter of the Hand",msh,2026-06-26,catch-up,177,6117,,29.7,6260,54255,0,1
+2026-12-20,unflinching-hortimancer,Unflinching Hortimancer,fra,2026-10-02,catch-up,79,4225,,41.3,6257,54255,0,1
+2026-12-20,ravening-warg,Ravening Warg,hob,2026-08-14,catch-up,128,5050,,33.0,6225,54255,0,1
+2026-12-20,gift-of-perfection,Gift of Perfection,trc,2026-11-13,catch-up,37,3395,,51.7,6221,54255,0,1
+2026-12-20,vision-spectral-synthezoid,"Vision, Spectral Synthezoid",msc,2026-06-26,catch-up,177,6046,,36.6,6221,54255,0,1
+2026-12-20,its-clobberin-time,It's Clobberin' Time!,msc,2026-06-26,catch-up,177,6054,,29.3,6194,54255,0,1
+2026-12-20,overflow-submatrix,Overflow Submatrix,trk,2026-11-13,catch-up,37,3191,,54.7,6181,54255,0,1
+2026-12-20,doctor-doom-king-of-latveria,"Doctor Doom, King of Latveria",msc,2026-06-26,catch-up,177,6035,,24.6,6153,54255,0,1
+2026-12-20,machinesmith-automaton,Machinesmith Automaton,msh,2026-06-26,catch-up,177,6007,,30.1,6152,54255,0,1
+2026-12-20,mister-hyde-monster-within,"Mister Hyde, Monster Within",msh,2026-06-26,catch-up,177,6001,,27.7,6134,54255,0,1
+2026-12-20,avengers-under-siege,Avengers: Under Siege,msh,2026-06-26,catch-up,177,5977,,31.0,6126,54255,0,1
+2026-12-20,georgiou-terran-emperor,"Georgiou, Terran Emperor",trk,2026-11-13,catch-up,37,1967,,75.9,6112,54255,0,1
+2026-12-20,kvort-class-raider,K'Vort-Class Raider,trc,2026-11-13,catch-up,37,3189,,53.4,6109,54255,0,1
+2026-12-20,fogwells-gym,Fogwell's Gym,msc,2026-06-26,catch-up,177,5964,,29.4,6105,54255,0,1
+2026-12-20,temporal-anomaly,Temporal Anomaly,trk,2026-11-13,catch-up,37,2577,,64.4,6098,54255,0,1
+2026-12-20,perfected-theory,Perfected Theory,fra,2026-10-02,catch-up,79,4086,,40.9,6097,54255,0,1
+2026-12-20,repurposed-enforcer,Repurposed Enforcer,fra,2026-10-02,catch-up,79,4420,,33.4,6065,54255,0,1
+2026-12-20,captain-marvel-shooting-star,"Captain Marvel, Shooting Star",msc,2026-06-26,catch-up,177,5892,,30.0,6036,54255,0,1
+2026-12-20,captain-mar-vell-space-born,"Captain Mar-Vell, Space-Born",msh,2026-06-26,catch-up,177,5938,,19.6,6032,54255,0,1
+2026-12-20,down-down-to-goblin-town,"Down, Down to Goblin-town",hob,2026-08-14,catch-up,128,5080,,26.7,6031,54255,0,1
+2026-12-20,command-the-stage,Command the Stage,fra,2026-10-02,catch-up,79,4214,,36.4,6007,54255,0,1
+2026-12-20,long-bodied-grey-dog,Long-Bodied Grey Dog,hob,2026-08-14,catch-up,128,5026,,27.4,6003,54255,0,1
+2026-12-20,stingerquill-voxmancer,Stingerquill Voxmancer // Vicious Verse,fra,2026-10-02,catch-up,79,4394,,32.1,5976,54255,0,1
+2026-12-20,janice-rand-essential-aide,"Janice Rand, Essential Aide",trc,2026-11-13,catch-up,37,2927,,55.7,5972,54255,0,1
+2026-12-20,thor-odinson,Thor Odinson,msh,2026-06-26,catch-up,177,5862,,21.7,5966,54255,0,1
+2026-12-20,cardassia-prime,Cardassia Prime,trk,2026-11-13,catch-up,37,2526,,62.9,5961,54255,0,1
+2026-12-20,dr-leonard-bones-mccoy,"Dr. Leonard ""Bones"" McCoy",trk,2026-11-13,catch-up,37,2561,,61.7,5933,54255,0,1
+2026-12-20,commander-william-riker,Commander William Riker,trc,2026-11-13,catch-up,37,2892,,55.6,5929,54255,0,1
+2026-12-20,dr-mccoy-surly-surgeon,"Dr. McCoy, Surly Surgeon",trk,2026-11-13,catch-up,37,2684,,59.1,5916,54255,0,1
+2026-12-20,medics-kitesail,Medic's Kitesail,fra,2026-10-02,catch-up,79,3783,,43.3,5914,54255,0,1
+2026-12-20,viv-vision-teen-synthezoid,"Viv Vision, Teen Synthezoid",msh,2026-06-26,catch-up,177,5800,,23.6,5913,54255,0,1
+2026-12-20,uss-farragut-bold-explorer,"U.S.S. Farragut, Bold Explorer",trc,2026-11-13,catch-up,37,3250,,48.3,5889,54255,0,1
+2026-12-20,chief-kyle-transporter-tech,"Chief Kyle, Transporter Tech",trc,2026-11-13,catch-up,37,2946,,53.7,5881,54255,0,1
+2026-12-20,hulk-strongest-there-is,"Hulk, Strongest There Is",msc,2026-06-26,catch-up,177,5729,,26.9,5858,54255,0,1
+2026-12-20,hulk-brutal-brawler,"Hulk, Brutal Brawler",msc,2026-06-26,catch-up,177,5686,,25.3,5807,54255,0,1
+2026-12-20,consider-the-prime-directive,Consider the Prime Directive,trk,2026-11-13,catch-up,37,3169,,48.1,5800,54255,0,1
+2026-12-20,korok-liberated-rage,"Korok, Liberated Rage",trc,2026-11-13,catch-up,37,3350,,44.1,5762,54255,0,1
+2026-12-20,thor-guardian-of-midgard,"Thor, Guardian of Midgard",msc,2026-06-26,catch-up,177,5601,,32.4,5757,54255,0,1
+2026-12-20,lucky-the-pizza-dog,Lucky the Pizza Dog,msc,2026-06-26,catch-up,177,5632,,25.3,5753,54255,0,1
+2026-12-20,exploratory-mission,Exploratory Mission,trk,2026-11-13,catch-up,37,2826,,53.4,5746,54255,0,1
+2026-12-20,arni-humble-scribe,"Arni, Humble Scribe",fra,2026-10-02,catch-up,79,3779,,39.9,5741,54255,0,1
+2026-12-20,quicksilver-speedster,"Quicksilver, Speedster",msc,2026-06-26,catch-up,177,5577,,25.7,5700,54255,0,1
+2026-12-20,wolverine-claws-out,"Wolverine, Claws Out",msc,2026-06-26,catch-up,177,5575,,25.1,5696,54255,0,1
+2026-12-20,thorin-king-of-durins-folk,"Thorin, King of Durin's Folk",hoc,2026-08-14,catch-up,128,5011,,19.1,5693,54255,0,1
+2026-12-20,edgar-ancient-bloodlord,"Edgar, Ancient Bloodlord",fra,2026-10-02,catch-up,79,3900,,36.3,5686,54255,0,1
+2026-12-20,vraska-the-cutting-glare,"Vraska, the Cutting Glare",fra,2026-10-02,catch-up,79,3865,,36.9,5679,54255,0,1
+2026-12-20,okoye-mighty-and-adored,"Okoye, Mighty and Adored",msc,2026-06-26,catch-up,177,5563,,23.7,5677,54255,0,1
+2026-12-20,the-chief-warg,The Chief Warg,hob,2026-08-14,catch-up,128,4838,,23.4,5672,54255,0,1
+2026-12-20,koloth-tribble-hunter,"Koloth, Tribble Hunter",trc,2026-11-13,catch-up,37,2498,,58.0,5668,54255,0,1
+2026-12-20,spider-man-to-the-rescue,"Spider-Man, To the Rescue",msh,2026-06-26,catch-up,177,5545,,25.0,5665,54255,0,1
+2026-12-20,vindictive-triumph,Vindictive Triumph,fra,2026-10-02,catch-up,79,3899,,35.7,5657,54255,0,1
+2026-12-20,luke-cage-hero-for-hire,"Luke Cage, Hero for Hire",msc,2026-06-26,catch-up,177,5520,,27.4,5652,54255,0,1
+2026-12-20,generous-revival,Generous Revival,fra,2026-10-02,catch-up,79,3705,,39.1,5632,54255,0,1
+2026-12-20,dragons-smile,Dragon's Smile,mbc,2026-10-19,catch-up,62,3412,,42.7,5628,54255,0,1
+2026-12-20,mabel-valley-hero,"Mabel, Valley Hero",fra,2026-10-02,catch-up,79,3700,,39.1,5627,54255,0,1
+2026-12-20,dghor-bloodletter,D'Ghor Bloodletter,trk,2026-11-13,catch-up,37,2371,,59.6,5626,54255,0,1
+2026-12-20,jefferies-tube,Jefferies Tube,trc,2026-11-13,catch-up,37,2885,,50.1,5625,54255,0,1
+2026-12-20,saheeli-consul-of-oversight,"Saheeli, Consul of Oversight",fra,2026-10-02,catch-up,79,4160,,29.3,5601,54255,0,1
+2026-12-20,shuri-the-black-panther,"Shuri, the Black Panther",msc,2026-06-26,catch-up,177,5482,,24.7,5601,54255,0,1
+2026-12-20,bilbo-baggins-burglar,"Bilbo Baggins, Burglar // Take a Glance",hob,2026-08-14,catch-up,128,4630,,26.1,5561,54255,0,1
+2026-12-20,ultron-drone,Ultron Drone,msh,2026-06-26,catch-up,177,5468,,19.3,5561,54255,0,1
+2026-12-20,prophesied-end,Prophesied End,fra,2026-10-02,catch-up,79,3676,,38.3,5560,54255,0,1
+2026-12-20,klaw-master-of-sound,"Klaw, Master of Sound",msc,2026-06-26,catch-up,177,5429,,24.6,5547,54255,0,1
+2026-12-20,crimson-cowl-master-of-evil,"Crimson Cowl, Master of Evil",msc,2026-06-26,catch-up,177,5411,,23.1,5522,54255,0,1
+2026-12-20,first-family,First Family,msc,2026-06-26,catch-up,177,5371,,25.6,5494,54255,0,1
+2026-12-20,stark-industries-executive,Stark Industries Executive,msh,2026-06-26,catch-up,177,5385,,21.9,5490,54255,0,1
+2026-12-20,futurist-forge,Futurist Forge,msh,2026-06-26,catch-up,177,5369,,23.6,5482,54255,0,1
+2026-12-20,well-worn-spatula,Well-Worn Spatula,hob,2026-08-14,catch-up,128,4495,,27.4,5472,54255,0,1
+2026-12-20,dark-deed,Dark Deed,msh,2026-06-26,catch-up,177,5301,,30.6,5448,54255,0,1
+2026-12-20,way-of-the-deathbringer,Way of the Deathbringer,fra,2026-10-02,catch-up,79,4174,,25.7,5440,54255,0,1
+2026-12-20,bard-heir-of-girion,"Bard, Heir of Girion",hoc,2026-08-14,catch-up,128,4552,,24.4,5422,54255,0,1
+2026-12-20,test-of-conviction,Test of Conviction,trk,2026-11-13,catch-up,37,2727,,48.7,5389,54255,0,1
+2026-12-20,julian-bashir-frontier-doctor,"Julian Bashir, Frontier Doctor",trc,2026-11-13,catch-up,37,2703,,49.1,5389,54255,0,1
+2026-12-20,captain-america-skybound,"Captain America, Skybound",msc,2026-06-26,catch-up,177,5261,,26.3,5387,54255,0,1
+2026-12-20,voq-torchbearer,"Voq, Torchbearer",trc,2026-11-13,catch-up,37,1898,,63.7,5380,54255,0,1
+2026-12-20,selenia-the-cursed-heart,"Selenia, the Cursed Heart",mbc,2026-10-19,catch-up,62,3139,,43.0,5370,54255,0,1
+2026-12-20,ant-man-colony-commander,"Ant-Man, Colony Commander",msh,2026-06-26,catch-up,177,5290,,16.1,5367,54255,0,1
+2026-12-20,worf-son-of-mogh,"Worf, Son of Mogh",trc,2026-11-13,catch-up,37,2923,,44.6,5359,54255,0,1
+2026-12-20,the-spear-of-bashenga,The Spear of Bashenga,msc,2026-06-26,catch-up,177,5240,,22.0,5346,54255,0,1
+2026-12-20,branching-timeline,Branching Timeline,trk,2026-11-13,catch-up,37,2655,,49.0,5333,54255,0,1
+2026-12-20,heroic-return,Heroic Return,msc,2026-06-26,catch-up,177,5226,,22.3,5333,54255,0,1
+2026-12-20,silver-surfer-galactuss-herald,"Silver Surfer, Galactus's Herald",msc,2026-06-26,catch-up,177,5210,,21.1,5311,54255,0,1
+2026-12-20,sound-the-trumpets,Sound the Trumpets,hob,2026-08-14,catch-up,128,4366,,26.1,5297,54255,0,1
+2026-12-20,khan-vengeful-heart,"Khan, Vengeful Heart",trk,2026-11-13,catch-up,37,2382,,53.3,5294,54255,0,1
+2026-12-20,balance-of-terror,Balance of Terror,trc,2026-11-13,catch-up,37,2622,,48.9,5292,54255,0,1
+2026-12-20,she-hulk-jade-defender,"She-Hulk, Jade Defender",msh,2026-06-26,catch-up,177,5194,,20.0,5290,54255,0,1
+2026-12-20,i-am-iron-man,I Am Iron Man,msh,2026-06-26,catch-up,177,5207,,17.0,5289,54255,0,1
+2026-12-20,screeching-soulbreaker,Screeching Soulbreaker,fra,2026-10-02,catch-up,79,3392,,37.7,5248,54255,0,1
+2026-12-20,wiccan-rising-magician,"Wiccan, Rising Magician",msh,2026-06-26,catch-up,177,5117,,25.1,5238,54255,0,1
+2026-12-20,on-the-shoulders-of-giants,On the Shoulders of Giants,trc,2026-11-13,catch-up,37,2621,,47.9,5236,54255,0,1
+2026-12-20,stolen-stark-tech,Stolen Stark Tech,msh,2026-06-26,catch-up,177,5106,,25.9,5230,54255,0,1
+2026-12-20,crude-bent-blade,Crude Bent Blade,hob,2026-08-14,catch-up,128,4273,,26.9,5229,54255,0,1
+2026-12-20,serpent-specialist,Serpent Specialist,msh,2026-06-26,catch-up,177,5078,,28.0,5212,54255,0,1
+2026-12-20,black-widow-intel-expert,"Black Widow, Intel Expert",msc,2026-06-26,catch-up,177,5082,,25.4,5204,54255,0,1
+2026-12-20,lt-arex-ever-adapting,"Lt. Arex, Ever-Adapting",trc,2026-11-13,catch-up,37,2606,,47.1,5182,54255,0,1
+2026-12-20,traxos-scourge-eternal,"Traxos, Scourge Eternal",fra,2026-10-02,catch-up,79,3457,,35.0,5180,54255,0,1
+2026-12-20,tigra-feline-fury,"Tigra, Feline Fury",msh,2026-06-26,catch-up,177,5052,,26.7,5180,54255,0,1
+2026-12-20,rok-tahk-budding-scientist,"Rok-Tahk, Budding Scientist",trk,2026-11-13,catch-up,37,2157,,55.3,5178,54255,0,1
+2026-12-20,starfleet-communicator,Starfleet Communicator,trc,2026-11-13,catch-up,37,2976,,40.3,5177,54255,0,1
+2026-12-20,bajor,Bajor,trk,2026-11-13,catch-up,37,2384,,51.0,5171,54255,0,1
+2026-12-20,blor-the-impervious,Blor the Impervious,mbc,2026-10-19,catch-up,62,3151,,38.0,5122,54255,0,1
+2026-12-20,andoria,Andoria,trk,2026-11-13,catch-up,37,2345,,50.7,5116,54255,0,1
+2026-12-20,the-thing,The Thing,msc,2026-06-26,catch-up,177,4979,,25.6,5102,54255,0,1
+2026-12-20,shang-chi-martial-mentor,"Shang-Chi, Martial Mentor",msc,2026-06-26,catch-up,177,4968,,25.7,5091,54255,0,1
+2026-12-20,pinecone-strike,Pinecone Strike,hob,2026-08-14,catch-up,128,4223,,23.7,5067,54255,0,1
+2026-12-20,nasty-little-rabbit,Nasty Little Rabbit,hob,2026-08-14,catch-up,128,4185,,24.7,5065,54255,0,1
+2026-12-20,zuri-warrior-of-wakanda,"Zuri, Warrior of Wakanda",msc,2026-06-26,catch-up,177,4926,,22.7,5035,54255,0,1
+2026-12-20,mister-fantastic,Mister Fantastic,msc,2026-06-26,catch-up,177,4941,,19.1,5033,54255,0,1
+2026-12-20,gaseous-anomaly,Gaseous Anomaly,trk,2026-11-13,catch-up,37,2316,,48.6,4970,54255,0,1
+2026-12-20,grand-nagus-zek,Grand Nagus Zek,trk,2026-11-13,catch-up,37,1941,,55.4,4970,54255,0,1
+2026-12-20,stilt-man-towering-terror,"Stilt-Man, Towering Terror",msc,2026-06-26,catch-up,177,4863,,21.1,4964,54255,0,1
+2026-12-20,ro-laren-double-agent,"Ro Laren, Double Agent",trc,2026-11-13,catch-up,37,2446,,46.0,4960,54255,0,1
+2026-12-20,captain-america-team-leader,"Captain America, Team Leader",msc,2026-06-26,catch-up,177,4857,,19.3,4950,54255,0,1
+2026-12-20,hulk-gamma-goliath,"Hulk, Gamma Goliath",msh,2026-06-26,catch-up,177,4849,,18.0,4935,54255,0,1
+2026-12-20,hatut-zeraze-strike-force,Hatut Zeraze Strike Force,msc,2026-06-26,catch-up,177,4816,,23.6,4929,54255,0,1
+2026-12-20,zefram-cochrane-warp-pioneer,"Zefram Cochrane, Warp Pioneer",trk,2026-11-13,catch-up,37,2654,,41.6,4926,54255,0,1
+2026-12-20,way-of-the-warlord,Way of the Warlord,fra,2026-10-02,catch-up,79,3783,,23.1,4922,54255,0,1
+2026-12-20,falcons-wing-harness,Falcon's Wing Harness,msh,2026-06-26,catch-up,177,4817,,21.0,4918,54255,0,1
+2026-12-20,return-of-the-mole-man,Return of the Mole Man,msc,2026-06-26,catch-up,177,4796,,23.3,4908,54255,0,1
+2026-12-20,human-torch,Human Torch,msc,2026-06-26,catch-up,177,4796,,23.0,4906,54255,0,1
+2026-12-20,meatsqueak-hoard-lord,"Meatsqueak, Hoard Lord",mbc,2026-10-19,catch-up,62,2777,,41.0,4904,54255,0,1
+2026-12-20,amanda-grayson-logics-link,"Amanda Grayson, Logic's Link",trc,2026-11-13,catch-up,37,2446,,44.4,4874,54255,0,1
+2026-12-20,team-tactics,Team Tactics,msh,2026-06-26,catch-up,177,4776,,20.1,4873,54255,0,1
+2026-12-20,malfunctioning-holodeck,Malfunctioning Holodeck,trk,2026-11-13,catch-up,37,2549,,42.4,4868,54255,0,1
+2026-12-20,guerrilla-gorilla,Guerrilla Gorilla,msh,2026-06-26,catch-up,177,4727,,26.7,4855,54255,0,1
+2026-12-20,scientist-supreme-of-aim,Scientist Supreme of A.I.M.,msh,2026-06-26,catch-up,177,4747,,22.1,4853,54255,0,1
+2026-12-20,okoye-dora-milaje-leader,"Okoye, Dora Milaje Leader",msh,2026-06-26,catch-up,177,4737,,23.9,4851,54255,0,1
+2026-12-20,nighthowl-pursuer,Nighthowl Pursuer,hob,2026-08-14,catch-up,128,4122,,20.1,4839,54255,0,1
+2026-12-20,icy-reception,Icy Reception,fra,2026-10-02,catch-up,79,2906,,39.0,4826,54255,0,1
+2026-12-20,iron-man-futurist-paragon,"Iron Man, Futurist Paragon",msc,2026-06-26,catch-up,177,4739,,18.1,4826,54255,0,1
+2026-12-20,undead-hand-ninja,Undead Hand Ninja,msc,2026-06-26,catch-up,177,4706,,23.9,4820,54255,0,1
+2026-12-20,lady-loki-agent-of-chaos,"Lady Loki, Agent of Chaos",msc,2026-06-26,catch-up,177,4703,,22.4,4811,54255,0,1
+2026-12-20,invisible-woman,Invisible Woman,msc,2026-06-26,catch-up,177,4695,,23.3,4807,54255,0,1
+2026-12-20,uss-cerritos-following-up,"U.S.S. Cerritos, Following Up",trk,2026-11-13,catch-up,37,2518,,41.9,4805,54255,0,1
+2026-12-20,make-it-so,Make It So,trk,2026-11-13,catch-up,37,2344,,45.0,4803,54255,0,1
+2026-12-20,vengeance-mission,Vengeance Mission,trk,2026-11-13,catch-up,37,1869,,53.6,4797,54255,0,1
+2026-12-20,way-of-the-wildspeaker,Way of the Wildspeaker,fra,2026-10-02,catch-up,79,3661,,23.0,4793,54255,0,1
+2026-12-20,hammerhead-maggia-boss,"Hammerhead, Maggia Boss",msc,2026-06-26,catch-up,177,4670,,25.0,4790,54255,0,1
+2026-12-20,murdocks-crusade,Murdock's Crusade,msh,2026-06-26,catch-up,177,4689,,17.7,4774,54255,0,1
+2026-12-20,lake-town-lookout,Lake-town Lookout,hob,2026-08-14,catch-up,128,4085,,19.3,4772,54255,0,1
+2026-12-20,compel-brutality,Compel Brutality,fra,2026-10-02,catch-up,79,3243,,31.0,4769,54255,0,1
+2026-12-20,white-widow-yelena-belova,"White Widow, Yelena Belova",msc,2026-06-26,catch-up,177,4642,,21.1,4743,54255,0,1
+2026-12-20,thanos-deaths-consort,"Thanos, Death's Consort",msc,2026-06-26,catch-up,177,4616,,25.6,4739,54255,0,1
+2026-12-20,traxos-academy-guardian,"Traxos, Academy Guardian",fra,2026-10-02,catch-up,79,3146,,32.3,4735,54255,0,1
+2026-12-20,hapatra-the-desert-frost,"Hapatra, the Desert Frost",fra,2026-10-02,catch-up,79,3229,,29.9,4699,54255,0,1
+2026-12-20,grim-reapers-scythe,Grim Reaper's Scythe,msc,2026-06-26,catch-up,177,4574,,23.0,4684,54255,0,1
+2026-12-20,midnight-angel-armor,Midnight Angel Armor,msc,2026-06-26,catch-up,177,4580,,20.9,4680,54255,0,1
+2026-12-20,artificial-anomaly,Artificial Anomaly,trk,2026-11-13,catch-up,37,1992,,49.1,4678,54255,0,1
+2026-12-20,own-the-day,Own the Day,trc,2026-11-13,catch-up,37,1952,,49.9,4677,54255,0,1
+2026-12-20,worf-intelligence-contractor,"Worf, Intelligence Contractor",trk,2026-11-13,catch-up,37,2100,,47.1,4676,54255,0,1
+2026-12-20,wakanda-forever,Wakanda Forever!,msc,2026-06-26,catch-up,177,4562,,20.9,4662,54255,0,1
+2026-12-20,silver-surfer-cosmic-voyager,"Silver Surfer, Cosmic Voyager",msc,2026-06-26,catch-up,177,4556,,21.0,4657,54255,0,1
+2026-12-20,tom-paris-risk-taker,"Tom Paris, Risk-Taker",trc,2026-11-13,catch-up,37,2349,,42.1,4652,54255,0,1
+2026-12-20,flame-on,Flame On!,msc,2026-06-26,catch-up,177,4532,,24.4,4649,54255,0,1
+2026-12-20,black-panther-most-dangerous,"Black Panther, Most Dangerous",msc,2026-06-26,catch-up,177,4544,,20.7,4643,54255,0,1
+2026-12-20,d-7-battle-cruiser,D-7 Battle Cruiser,trk,2026-11-13,catch-up,37,2291,,43.0,4641,54255,0,1
+2026-12-20,spot-felis-catus,"Spot, Felis catus",trc,2026-11-13,catch-up,37,2304,,42.4,4623,54255,0,1
+2026-12-20,bio-asset-allocator,Bio-Asset Allocator,trc,2026-11-13,catch-up,37,2849,,32.3,4613,54255,0,1
+2026-12-20,helmut-zemo-mastermind,"Helmut Zemo, Mastermind",msc,2026-06-26,catch-up,177,4504,,22.7,4613,54255,0,1
+2026-12-20,encounter-the-unknown,Encounter the Unknown,trk,2026-11-13,catch-up,37,2040,,47.0,4608,54255,0,1
+2026-12-20,ferenginar,Ferenginar,trk,2026-11-13,catch-up,37,2023,,47.3,4607,54255,0,1
+2026-12-20,moment-of-glory,Moment of Glory,hob,2026-08-14,catch-up,128,3798,,22.7,4607,54255,0,1
+2026-12-20,gnashing-of-teeth,Gnashing of Teeth,hob,2026-08-14,catch-up,128,3810,,22.3,4604,54255,0,1
+2026-12-20,subspace-anomaly,Subspace Anomaly,trk,2026-11-13,catch-up,37,2388,,40.0,4574,54255,0,1
+2026-12-20,hulk-always-angry,"Hulk, Always Angry",msc,2026-06-26,catch-up,177,4489,,16.4,4568,54255,0,1
+2026-12-20,kang-the-conqueror,Kang the Conqueror,msh,2026-06-26,catch-up,177,4452,,21.3,4554,54255,0,1
+2026-12-20,iron-man-tony-stark,"Iron Man, Tony Stark",msc,2026-06-26,catch-up,177,4463,,18.0,4549,54255,0,1
+2026-12-20,dreaded-bat-cloud,Dreaded Bat-Cloud,hob,2026-08-14,catch-up,128,3688,,24.1,4548,54255,0,1
+2026-12-20,proft-consulting-detective,"Proft, Consulting Detective",fra,2026-10-02,catch-up,79,3374,,23.7,4541,54255,0,1
+2026-12-20,punishing-punch,Punishing Punch,msh,2026-06-26,catch-up,177,4438,,21.3,4540,54255,0,1
+2026-12-20,gallia-the-merrymaker,"Gallia, the Merrymaker",fra,2026-10-02,catch-up,79,3143,,28.3,4535,54255,0,1
+2026-12-20,asgardian-inspiration,Asgardian Inspiration,msc,2026-06-26,catch-up,177,4441,,18.7,4531,54255,0,1
+2026-12-20,academy-instructor,Academy Instructor,trk,2026-11-13,catch-up,37,2134,,43.7,4523,54255,0,1
+2026-12-20,snowslope-hunter,Snowslope Hunter,hob,2026-08-14,catch-up,128,3810,,19.3,4497,54255,0,1
+2026-12-20,borg-queen-perfection-manifest,"Borg Queen, Perfection Manifest",trc,2026-11-13,catch-up,37,2732,,32.3,4496,54255,0,1
+2026-12-20,hydraulic-helper,Hydraulic Helper,msh,2026-06-26,catch-up,177,4407,,18.0,4493,54255,0,1
+2026-12-20,captain-america-unbowed,"Captain America, Unbowed",msc,2026-06-26,catch-up,177,4377,,22.6,4485,54255,0,1
+2026-12-20,nyota-uhura-communications,"Nyota Uhura, Communications",trk,2026-11-13,catch-up,37,2131,,43.0,4481,54255,0,1
+2026-12-20,marwyn-the-clearcutter,"Marwyn, the Clearcutter",fra,2026-10-02,catch-up,79,3015,,29.4,4463,54255,0,1
+2026-12-20,the-guardian-of-forever,The Guardian of Forever,trc,2026-11-13,catch-up,37,2033,,43.1,4391,54255,0,1
+2026-12-20,troi-winging-it,"Troi, Winging It",trc,2026-11-13,catch-up,37,1903,,45.1,4370,54255,0,1
+2026-12-20,great-fierce-bee,Great Fierce Bee,hob,2026-08-14,catch-up,128,3624,,20.7,4362,54255,0,1
+2026-12-20,the-fantasticar,The Fantasticar,msc,2026-06-26,catch-up,177,4247,,22.0,4353,54255,0,1
+2026-12-20,shield-spy-kit,S.H.I.E.L.D. Spy Kit,msh,2026-06-26,catch-up,177,4267,,17.7,4352,54255,0,1
+2026-12-20,sickbay,Sickbay,trk,2026-11-13,catch-up,37,1807,,46.3,4336,54255,0,1
+2026-12-20,patriot-shield-wielder,"Patriot, Shield Wielder",msh,2026-06-26,catch-up,177,4240,,16.4,4319,54255,0,1
+2026-12-20,namor-scourge-of-the-seas,"Namor, Scourge of the Seas",msc,2026-06-26,catch-up,177,4229,,17.9,4315,54255,0,1
+2026-12-20,queen-mother-ramonda,Queen Mother Ramonda,msc,2026-06-26,catch-up,177,4231,,16.6,4310,54255,0,1
+2026-12-20,extended-absence,Extended Absence,fra,2026-10-02,catch-up,79,2796,,30.7,4308,54255,0,1
+2026-12-20,getaway-barrel,Getaway Barrel,hob,2026-08-14,catch-up,128,3757,,14.4,4271,54255,0,1
+2026-12-20,sulu-heroic-helmsman,"Sulu, Heroic Helmsman",trc,2026-11-13,catch-up,37,2302,,36.0,4269,54255,0,1
+2026-12-20,medusa-inhuman-queen,"Medusa, Inhuman Queen",msc,2026-06-26,catch-up,177,4144,,26.1,4269,54255,0,1
+2026-12-20,romulus,Romulus,trk,2026-11-13,catch-up,37,1826,,44.6,4262,54255,0,1
+2026-12-20,doombot-harbinger,Doombot Harbinger,msc,2026-06-26,catch-up,177,4104,,30.6,4251,54255,0,1
+2026-12-20,kurn-son-of-mogh,"Kurn, Son of Mogh",trc,2026-11-13,catch-up,37,1977,,41.4,4241,54255,0,1
+2026-12-20,david-and-carol-marcus-creators,"David and Carol Marcus, Creators",trk,2026-11-13,catch-up,37,1858,,43.6,4239,54255,0,1
+2026-12-20,support-mission,Support Mission,trk,2026-11-13,catch-up,37,1940,,41.9,4227,54255,0,1
+2026-12-20,reg-barclay-fidgety-fantasist,"Reg Barclay, Fidgety Fantasist",trc,2026-11-13,catch-up,37,2213,,36.9,4227,54255,0,1
+2026-12-20,guardian-of-the-halls,Guardian of the Halls,hob,2026-08-14,catch-up,128,3561,,17.1,4171,54255,0,1
+2026-12-20,thomil-the-destroyer,"Thomil, the Destroyer",mbc,2026-10-19,catch-up,62,2405,,34.0,4169,54255,0,1
+2026-12-20,the-weaver-king,The Weaver King,mbc,2026-10-19,catch-up,62,2564,,30.9,4165,54255,0,1
+2026-12-20,wkabi-shield-of-the-nation,"W'Kabi, Shield of the Nation",msc,2026-06-26,catch-up,177,4065,,17.4,4149,54255,0,1
+2026-12-20,rescue-girl-first-responder,"Rescue Girl, First Responder",fra,2026-10-02,catch-up,79,2935,,24.6,4144,54255,0,1
+2026-12-20,captain-james-t-kirk,Captain James T. Kirk,trk,2026-11-13,catch-up,37,2331,,32.9,4127,54255,0,1
+2026-12-20,namor-atlantean-king,"Namor, Atlantean King",msc,2026-06-26,catch-up,177,4004,,24.7,4123,54255,0,1
+2026-12-20,syndicate-liquidators,Syndicate Liquidators,trk,2026-11-13,catch-up,37,2116,,36.7,4122,54255,0,1
+2026-12-20,hyperion-supreme-hero,"Hyperion, Supreme Hero",msc,2026-06-26,catch-up,177,4048,,15.4,4122,54255,0,1
+2026-12-20,kiora-of-salt-and-sand,Kiora of Salt and Sand,fra,2026-10-02,catch-up,79,3059,,21.6,4121,54255,0,1
+2026-12-20,the-holodeck,The Holodeck,trk,2026-11-13,catch-up,37,2082,,37.1,4112,54255,0,1
+2026-12-20,white-widow-free-agent,"White Widow, Free Agent",msh,2026-06-26,catch-up,177,4031,,16.9,4112,54255,0,1
+2026-12-20,ruric-thar-biomagus,"Ruric Thar, Biomagus",fra,2026-10-02,catch-up,79,2566,,31.3,4106,54255,0,1
+2026-12-20,decoy-ploy,Decoy Ploy,msh,2026-06-26,catch-up,177,4003,,20.9,4103,54255,0,1
+2026-12-20,super-suit,Super Suit,msh,2026-06-26,catch-up,177,4016,,16.3,4094,54255,0,1
+2026-12-20,boughside-wanderers,Boughside Wanderers,hob,2026-08-14,catch-up,128,3394,,19.3,4081,54255,0,1
+2026-12-20,hapatra-the-desert-fang,"Hapatra, the Desert Fang",fra,2026-10-02,catch-up,79,2694,,27.6,4051,54255,0,1
+2026-12-20,pavel-chekov-first-posting,"Pavel Chekov, First Posting",trc,2026-11-13,catch-up,37,2035,,36.9,4049,54255,0,1
+2026-12-20,command-chair,Command Chair,trc,2026-11-13,catch-up,37,2150,,34.6,4039,54255,0,1
+2026-12-20,break-under-pressure,Break Under Pressure,fra,2026-10-02,catch-up,79,2461,,31.9,4029,54255,0,1
+2026-12-20,old-fat-spider,Old Fat Spider,hob,2026-08-14,catch-up,128,3351,,19.0,4028,54255,0,1
+2026-12-20,geordi-la-forge-innovator,"Geordi La Forge, Innovator",trc,2026-11-13,catch-up,37,2270,,32.1,4027,54255,0,1
+2026-12-20,team-transmitter,Team Transmitter,msc,2026-06-26,catch-up,177,3938,,18.1,4025,54255,0,1
+2026-12-20,gollum-the-abandoned,Gollum the Abandoned,hob,2026-08-14,catch-up,128,3210,,22.4,4009,54255,0,1
+2026-12-20,paradox-shaper,Paradox Shaper // Omit Variables,fra,2026-10-02,catch-up,79,2901,,22.4,4005,54255,0,1
+2026-12-20,depower,Depower,msh,2026-06-26,catch-up,177,3878,,19.7,3973,54255,0,1
+2026-12-20,ss-botany-bay,S.S. Botany Bay,trc,2026-11-13,catch-up,37,2139,,33.0,3942,54255,0,1
+2026-12-20,esgaroth-garrison,Esgaroth Garrison,hob,2026-08-14,catch-up,128,3296,,18.1,3942,54255,0,1
+2026-12-20,test-of-loyalty,Test of Loyalty,trk,2026-11-13,catch-up,37,2021,,35.1,3941,54255,0,1
+2026-12-20,oberth-class-starship,Oberth-Class Starship,trk,2026-11-13,catch-up,37,2128,,33.1,3939,54255,0,1
+2026-12-20,captain-america-liberator,"Captain America, Liberator",msc,2026-06-26,catch-up,177,3855,,17.3,3938,54255,0,1
+2026-12-20,dominion-supervisor,Dominion Supervisor,trk,2026-11-13,catch-up,37,1999,,35.4,3935,54255,0,1
+2026-12-20,green-goblin-back-for-more,"Green Goblin, Back for More",msc,2026-06-26,catch-up,177,3858,,16.0,3935,54255,0,1
+2026-12-20,lrell-fierce-visionary,"L'Rell, Fierce Visionary",trk,2026-11-13,catch-up,37,1749,,39.7,3919,54255,0,1
+2026-12-20,fatehold-chronologist,Fatehold Chronologist // Peer Review,fra,2026-10-02,catch-up,79,2913,,20.3,3911,54255,0,1
+2026-12-20,wesley-crusher-starfleet-cadet,"Wesley Crusher, Starfleet Cadet",trk,2026-11-13,catch-up,37,1804,,38.3,3896,54255,0,1
+2026-12-20,the-naked-time,The Naked Time,trk,2026-11-13,catch-up,37,1722,,39.6,3884,54255,0,1
+2026-12-20,aerial-doombot,Aerial Doombot,msh,2026-06-26,catch-up,177,3779,,21.4,3882,54255,0,1
+2026-12-20,emergency-phytomedic,Emergency Phytomedic // Seed Suture,fra,2026-10-02,catch-up,79,2918,,19.6,3881,54255,0,1
+2026-12-20,gagh-slinger,Gagh Slinger,trc,2026-11-13,catch-up,37,1887,,36.4,3878,54255,0,1
+2026-12-20,uss-excelsior-cutting-edge,"U.S.S. Excelsior, Cutting Edge",trk,2026-11-13,catch-up,37,2226,,30.1,3873,54255,0,1
+2026-12-20,kiora-of-fire-and-ashes,Kiora of Fire and Ashes,fra,2026-10-02,catch-up,79,2746,,22.9,3871,54255,0,1
+2026-12-20,vash-freelance-archaeologist,"Vash, Freelance Archaeologist",trk,2026-11-13,catch-up,37,1440,,44.3,3860,54255,0,1
+2026-12-20,speed-young-avenger,"Speed, Young Avenger",msh,2026-06-26,catch-up,177,3773,,16.0,3850,54255,0,1
+2026-12-20,captain-janeway-endgame,"Captain Janeway, Endgame",trc,2026-11-13,catch-up,37,2028,,33.3,3847,54255,0,1
+2026-12-20,photon-blast-barrage,Photon Blast Barrage,msh,2026-06-26,catch-up,177,3765,,17.1,3847,54255,0,1
+2026-12-20,qonos,Qo'noS,trk,2026-11-13,catch-up,37,1706,,39.1,3845,54255,0,1
+2026-12-20,savage-land-dinosaur,Savage Land Dinosaur,msh,2026-06-26,catch-up,177,3747,,19.6,3841,54255,0,1
+2026-12-20,your-fate-ends-here,Your Fate Ends Here,fra,2026-10-02,catch-up,79,2565,,25.9,3838,54255,0,1
+2026-12-20,abomination-irradiated-brute,"Abomination, Irradiated Brute",msc,2026-06-26,catch-up,177,3763,,13.7,3829,54255,0,1
+2026-12-20,lakeshore-apothecary,Lakeshore Apothecary,hob,2026-08-14,catch-up,128,3129,,19.6,3826,54255,0,1
+2026-12-20,federation-probe,Federation Probe,trk,2026-11-13,catch-up,37,1950,,34.0,3808,54255,0,1
+2026-12-20,songbird-sonic-screamer,"Songbird, Sonic Screamer",msc,2026-06-26,catch-up,177,3696,,23.3,3808,54255,0,1
+2026-12-20,secret-invasion,Secret Invasion,msh,2026-06-26,catch-up,177,3737,,13.4,3801,54255,0,1
+2026-12-20,orion,Orion,trk,2026-11-13,catch-up,37,1703,,38.3,3795,54255,0,1
+2026-12-20,wonder-man-hollywood-hero,"Wonder Man, Hollywood Hero",msh,2026-06-26,catch-up,177,3741,,11.0,3794,54255,0,1
+2026-12-20,combadge,Combadge,trk,2026-11-13,catch-up,37,1776,,36.9,3790,54255,0,1
+2026-12-20,command-decision,Command Decision,trk,2026-11-13,catch-up,37,2138,,30.1,3785,54255,0,1
+2026-12-20,wiccan-young-avenger,"Wiccan, Young Avenger",msc,2026-06-26,catch-up,177,3695,,16.4,3774,54255,0,1
+2026-12-20,infinite-coursework,Infinite Coursework,fra,2026-10-02,catch-up,79,2304,,29.6,3760,54255,0,1
+2026-12-20,pet-avengers,Pet Avengers,msh,2026-06-26,catch-up,177,3654,,21.0,3755,54255,0,1
+2026-12-20,bolg-erebors-reckoning,"Bolg, Erebor's Reckoning",hoc,2026-08-14,catch-up,128,3124,,16.7,3719,54255,0,1
+2026-12-20,agents-of-hydra,Agents of HYDRA,msh,2026-06-26,catch-up,177,3632,,17.6,3716,54255,0,1
+2026-12-20,elvenkings-harper,Elvenking's Harper,hob,2026-08-14,catch-up,128,3084,,17.3,3699,54255,0,1
+2026-12-20,sam-kirk-xenoanthropologist,"Sam Kirk, Xenoanthropologist",trc,2026-11-13,catch-up,37,1705,,36.3,3688,54255,0,1
+2026-12-20,daredevil-fearless-fighter,"Daredevil, Fearless Fighter",msc,2026-06-26,catch-up,177,3599,,17.1,3681,54255,0,1
+2026-12-20,memory-trap,Memory Trap,fra,2026-10-02,catch-up,79,2386,,26.3,3680,54255,0,1
+2026-12-20,the-everforger,The Everforger,mbc,2026-10-19,catch-up,62,2557,,21.4,3669,54255,0,1
+2026-12-20,fleet-captain-christopher-pike,Fleet Captain Christopher Pike,trc,2026-11-13,catch-up,37,1707,,35.9,3666,54255,0,1
+2026-12-20,duskwatch-hunter,Duskwatch Hunter,hob,2026-08-14,catch-up,128,3136,,14.4,3650,54255,0,1
+2026-12-20,excalbian-gamemaster,Excalbian Gamemaster,trk,2026-11-13,catch-up,37,1930,,31.4,3647,54255,0,1
+2026-12-20,absorbing-man,Absorbing Man,msh,2026-06-26,catch-up,177,3580,,12.9,3642,54255,0,1
+2026-12-20,power-pack,Power Pack,msc,2026-06-26,catch-up,177,3559,,17.3,3642,54255,0,1
+2026-12-20,rikala-homarid-king,"Rikala, Homarid King",mbc,2026-10-19,catch-up,62,2618,,19.6,3633,54255,0,1
+2026-12-20,pia-determined-rebuilder,"Pia, Determined Rebuilder",fra,2026-10-02,catch-up,79,2719,,18.6,3633,54255,0,1
+2026-12-20,mysterios-mirage,Mysterio's Mirage,msc,2026-06-26,catch-up,177,3515,,23.3,3627,54255,0,1
+2026-12-20,hawkeye-avenging-archer,"Hawkeye, Avenging Archer",msc,2026-06-26,catch-up,177,3558,,13.7,3624,54255,0,1
+2026-12-20,nog-ambitious-cadet,"Nog, Ambitious Cadet",trk,2026-11-13,catch-up,37,1577,,37.4,3622,54255,0,1
+2026-12-20,mindseeker-oculus,Mindseeker Oculus,fra,2026-10-02,catch-up,79,2706,,18.3,3606,54255,0,1
+2026-12-20,lieutenant-hikaru-sulu,Lieutenant Hikaru Sulu,trc,2026-11-13,catch-up,37,1944,,30.1,3591,54255,0,1
+2026-12-20,chief-montgomery-scott,Chief Montgomery Scott,trc,2026-11-13,catch-up,37,2030,,28.4,3584,54255,0,1
+2026-12-20,hemmer-fixing-what-is-broken,"Hemmer, Fixing What Is Broken",trk,2026-11-13,catch-up,37,1970,,29.4,3578,54255,0,1
+2026-12-20,quake-agent-of-shield,"Quake, Agent of S.H.I.E.L.D.",msh,2026-06-26,catch-up,177,3493,,15.4,3567,54255,0,1
+2026-12-20,yoshimaru-scrappy-stray,"Yoshimaru, Scrappy Stray",fra,2026-10-02,catch-up,79,2541,,20.7,3561,54255,0,1
+2026-12-20,aim-synthoids,A.I.M. Synthoids,msh,2026-06-26,catch-up,177,3497,,11.3,3551,54255,0,1
+2026-12-20,isolinear-processor,Isolinear Processor,trk,2026-11-13,catch-up,37,1708,,33.7,3550,54255,0,1
+2026-12-20,bilbo-unexpected-adventurer,"Bilbo, Unexpected Adventurer",hoc,2026-08-14,catch-up,128,3013,,14.9,3542,54255,0,1
+2026-12-20,xenobotanist,Xenobotanist,trk,2026-11-13,catch-up,37,1582,,35.7,3534,54255,0,1
+2026-12-20,elim-garak-simple-tailor,"Elim Garak, Simple Tailor",trk,2026-11-13,catch-up,37,1910,,29.6,3526,54255,0,1
+2026-12-20,mirkwood-nurturer,Mirkwood Nurturer,hob,2026-08-14,catch-up,128,2993,,14.3,3502,54255,0,1
+2026-12-20,immortus-master-of-eternity,"Immortus, Master of Eternity",msc,2026-06-26,catch-up,177,3432,,13.9,3498,54255,0,1
+2026-12-20,tea-earl-grey-hot,"Tea, Earl Grey, Hot",trk,2026-11-13,catch-up,37,1883,,29.4,3491,54255,0,1
+2026-12-20,stature-size-shifter,"Stature, Size Shifter",msh,2026-06-26,catch-up,177,3426,,13.0,3488,54255,0,1
+2026-12-20,heroes-for-hire,Heroes for Hire,msc,2026-06-26,catch-up,177,3420,,13.6,3485,54255,0,1
+2026-12-20,solitary-cell,Solitary Cell,fra,2026-10-02,catch-up,79,2223,,25.6,3482,54255,0,1
+2026-12-20,nakia-wakandan-operative,"Nakia, Wakandan Operative",msc,2026-06-26,catch-up,177,3406,,14.9,3477,54255,0,1
+2026-12-20,mccoy-not-a-bricklayer,"McCoy, Not a Bricklayer",trc,2026-11-13,catch-up,37,1823,,30.1,3470,54255,0,1
+2026-12-20,eagle-of-the-great-shelf,Eagle of the Great Shelf,hob,2026-08-14,catch-up,128,2884,,16.1,3459,54255,0,1
+2026-12-20,quantum-entanglement,Quantum Entanglement,msc,2026-06-26,catch-up,177,3395,,12.4,3455,54255,0,1
+2026-12-20,gandalf-spark-starter,"Gandalf, Spark Starter",hob,2026-08-14,catch-up,128,2812,,18.0,3453,54255,0,1
+2026-12-20,kuroki-thief-of-talents,"Kuroki, Thief of Talents",mbc,2026-10-19,catch-up,62,2006,,27.9,3451,54255,0,1
+2026-12-20,spider-woman-secret-agent,"Spider-Woman, Secret Agent",msh,2026-06-26,catch-up,177,3371,,16.4,3450,54255,0,1
+2026-12-20,divining-duelist,Divining Duelist,fra,2026-10-02,catch-up,79,2258,,24.1,3446,54255,0,1
+2026-12-20,vulture-feathered-fiend,"Vulture, Feathered Fiend",msc,2026-06-26,catch-up,177,3369,,15.3,3442,54255,0,1
+2026-12-20,prudent-fateseer,Prudent Fateseer // Peer Review,fra,2026-10-02,catch-up,79,2721,,14.4,3431,54255,0,1
+2026-12-20,the-super-hero-civil-war,The Super Hero Civil War,msh,2026-06-26,catch-up,177,3364,,13.9,3430,54255,0,1
+2026-12-20,fblthp-knows-the-way,"Fblthp, Knows the Way",fra,2026-10-02,catch-up,79,2344,,21.9,3420,54255,0,1
+2026-12-20,magnificent-end,Magnificent End,hob,2026-08-14,catch-up,128,2876,,15.3,3420,54255,0,1
+2026-12-20,captain-kirk-boldly-going,"Captain Kirk, Boldly Going",trc,2026-11-13,catch-up,37,1939,,27.0,3414,54255,0,1
+2026-12-20,ruric-thar-magecrusher,"Ruric Thar, Magecrusher",fra,2026-10-02,catch-up,79,2401,,20.6,3414,54255,0,1
+2026-12-20,mbaku-jabari-chieftain,"M'Baku, Jabari Chieftain",msc,2026-06-26,catch-up,177,3337,,14.7,3408,54255,0,1
+2026-12-20,mabel-bitter-recluse,"Mabel, Bitter Recluse",fra,2026-10-02,catch-up,79,2183,,24.9,3406,54255,0,1
+2026-12-20,red-room-recruit,Red Room Recruit,msh,2026-06-26,catch-up,177,3313,,15.0,3385,54255,0,1
+2026-12-20,subcommander-tpol,Subcommander T'Pol,trk,2026-11-13,catch-up,37,1650,,31.7,3383,54255,0,1
+2026-12-20,rewrite-history,Rewrite History,msh,2026-06-26,catch-up,177,3301,,15.3,3374,54255,0,1
+2026-12-20,peggy-carter-secret-agent,"Peggy Carter, Secret Agent",msc,2026-06-26,catch-up,177,3308,,13.0,3370,54255,0,1
+2026-12-20,abomination-terrifying-titan,"Abomination, Terrifying Titan",msh,2026-06-26,catch-up,177,3307,,12.6,3367,54255,0,1
+2026-12-20,ultimo-civilizations-end,"Ultimo, Civilization's End",msc,2026-06-26,catch-up,177,3269,,17.9,3355,54255,0,1
+2026-12-20,jabs-mistress-of-mockery,"Jabs, Mistress of Mockery",mbc,2026-10-19,catch-up,62,2221,,21.6,3340,54255,0,1
+2026-12-20,rapid-rescue,Rapid Rescue,msh,2026-06-26,catch-up,177,3242,,17.9,3328,54255,0,1
+2026-12-20,organic-avulsion-unit,Organic Avulsion Unit,trk,2026-11-13,catch-up,37,1867,,26.7,3327,54255,0,1
+2026-12-20,the-beacon-of-kahless,The Beacon of Kahless,trc,2026-11-13,catch-up,37,1592,,31.7,3325,54255,0,1
+2026-12-20,dwarven-provisioner,Dwarven Provisioner,hob,2026-08-14,catch-up,128,2852,,13.3,3325,54255,0,1
+2026-12-20,alien-invasion,Alien Invasion,msh,2026-06-26,catch-up,177,3261,,13.3,3325,54255,0,1
+2026-12-20,atlantean-cavalry,Atlantean Cavalry,msh,2026-06-26,catch-up,177,3229,,18.4,3317,54255,0,1
+2026-12-20,spider-man-web-spinner,"Spider-Man, Web-Spinner",msc,2026-06-26,catch-up,177,3219,,19.1,3311,54255,0,1
+2026-12-20,origin-of-thor,Origin of Thor,msc,2026-06-26,catch-up,177,3221,,17.3,3304,54255,0,1
+2026-12-20,lieutenant-nyota-uhura,Lieutenant Nyota Uhura,trc,2026-11-13,catch-up,37,1788,,27.6,3295,54255,0,1
+2026-12-20,yume-chronicler-of-valor,"Yume, Chronicler of Valor",mbc,2026-10-19,catch-up,62,2135,,22.3,3291,54255,0,1
+2026-12-20,christine-chapel-combat-medic,"Christine Chapel, Combat Medic",trc,2026-11-13,catch-up,37,1882,,25.7,3287,54255,0,1
+2026-12-20,ambassador-kehleyr,Ambassador K'Ehleyr,trc,2026-11-13,catch-up,37,1888,,25.6,3285,54255,0,1
+2026-12-20,knight-of-wundagore,Knight of Wundagore,msh,2026-06-26,catch-up,177,3202,,16.6,3281,54255,0,1
+2026-12-20,armus-skin-of-evil,"Armus, Skin of Evil",trk,2026-11-13,catch-up,37,1226,,37.6,3279,54255,0,1
+2026-12-20,ensign-harry-kim-operations,"Ensign Harry Kim, Operations",trc,2026-11-13,catch-up,37,1825,,26.4,3269,54255,0,1
+2026-12-20,kobayashi-maru-scenario,Kobayashi Maru Scenario,trk,2026-11-13,catch-up,37,1608,,30.1,3255,54255,0,1
+2026-12-20,astonishing-spider-man,Astonishing Spider-Man,msc,2026-06-26,catch-up,177,3169,,17.3,3252,54255,0,1
+2026-12-20,dr-pulaski-cynical-clinician,"Dr. Pulaski, Cynical Clinician",trc,2026-11-13,catch-up,37,1618,,29.9,3250,54255,0,1
+2026-12-20,powerful-broker,Powerful Broker,msh,2026-06-26,catch-up,177,3166,,16.0,3243,54255,0,1
+2026-12-20,craftwork-crusher,Craftwork Crusher,fra,2026-10-02,catch-up,79,2379,,17.3,3230,54255,0,1
+2026-12-20,galion-elvenkings-butler,"Galion, Elvenking's Butler",hob,2026-08-14,catch-up,128,2758,,13.1,3226,54255,0,1
+2026-12-20,chandras-emberling,Chandra's Emberling,fra,2026-10-02,catch-up,79,2179,,21.1,3220,54255,0,1
+2026-12-20,hulkling-young-avenger,"Hulkling, Young Avenger",msc,2026-06-26,catch-up,177,3132,,18.1,3219,54255,0,1
+2026-12-20,obsidian-order-operative,Obsidian Order Operative,trk,2026-11-13,catch-up,37,1717,,27.1,3200,54255,0,1
+2026-12-20,black-widow-double-agent,"Black Widow, Double Agent",msh,2026-06-26,catch-up,177,3131,,14.1,3199,54255,0,1
+2026-12-20,chira-all-in,"Chira, All In",mbc,2026-10-19,catch-up,62,1679,,29.1,3191,54255,0,1
+2026-12-20,ultrons-auxiliary,Ultron's Auxiliary,msc,2026-06-26,catch-up,177,3099,,12.3,3158,54255,0,1
+2026-12-20,hulks-thunderclap,Hulk's Thunderclap,msc,2026-06-26,catch-up,177,3093,,12.9,3155,54255,0,1
+2026-12-20,jiang-yanggu-alone,"Jiang Yanggu, Alone",fra,2026-10-02,catch-up,79,2105,,21.3,3153,54255,0,1
+2026-12-20,deep-space-scan,Deep Space Scan,trk,2026-11-13,catch-up,37,1706,,26.4,3150,54255,0,1
+2026-12-20,grim-reaper-lethal-legionnaire,"Grim Reaper, Lethal Legionnaire",msh,2026-06-26,catch-up,177,3084,,11.7,3140,54255,0,1
+2026-12-20,shield-flying-car,S.H.I.E.L.D. Flying Car,msh,2026-06-26,catch-up,177,3075,,12.3,3134,54255,0,1
+2026-12-20,citizen-v-helmut-zemo,"Citizen V, Helmut Zemo",msc,2026-06-26,catch-up,177,3062,,12.0,3120,54255,0,1
+2026-12-20,collective-drone,Collective Drone,trk,2026-11-13,catch-up,37,1762,,24.7,3113,54255,0,1
+2026-12-20,no-admittance,No Admittance,fra,2026-10-02,catch-up,79,2287,,16.7,3110,54255,0,1
+2026-12-20,cmdr-troi-outgoing-empath,"Cmdr. Troi, Outgoing Empath",trc,2026-11-13,catch-up,37,1562,,28.1,3100,54255,0,1
+2026-12-20,the-best-of-both-worlds,The Best of Both Worlds,trc,2026-11-13,catch-up,37,1810,,23.4,3090,54255,0,1
+2026-12-20,boss-uramon-shadows-reach,"Boss Uramon, Shadow's Reach",mbc,2026-10-19,catch-up,62,1820,,24.3,3080,54255,0,1
+2026-12-20,giant-man-gargantuan-genius,"Giant-Man, Gargantuan Genius",msc,2026-06-26,catch-up,177,3014,,13.1,3077,54255,0,1
+2026-12-20,solve-for-disappointment,Solve for Disappointment,fra,2026-10-02,catch-up,79,2224,,17.3,3075,54255,0,1
+2026-12-20,arnim-zola-bio-fanatic,"Arnim Zola, Bio-Fanatic",msh,2026-06-26,catch-up,177,3002,,14.9,3073,54255,0,1
+2026-12-20,cloak-and-dagger-entwined,"Cloak and Dagger, Entwined",msh,2026-06-26,catch-up,177,2998,,14.0,3065,54255,0,1
+2026-12-20,rules-of-acquisition,Rules of Acquisition,trk,2026-11-13,catch-up,37,1528,,28.0,3058,54255,0,1
+2026-12-20,the-kingpin-of-crime,The Kingpin of Crime,msh,2026-06-26,catch-up,177,3003,,10.9,3055,54255,0,1
+2026-12-20,repulsor-blast,Repulsor Blast,msh,2026-06-26,catch-up,177,2998,,10.6,3049,54255,0,1
+2026-12-20,test-of-courage,Test of Courage,trk,2026-11-13,catch-up,37,1587,,26.7,3047,54255,0,1
+2026-12-20,arcane-amphisbaena,Arcane Amphisbaena,fra,2026-10-02,catch-up,79,2039,,20.3,3037,54255,0,1
+2026-12-20,mugato,Mugato,trk,2026-11-13,catch-up,37,1410,,29.6,3026,54255,0,1
+2026-12-20,masters-councillors,Master's Councillors,hob,2026-08-14,catch-up,128,2448,,16.0,3018,54255,0,1
+2026-12-20,jean-luc-picard-luminary,"Jean-Luc Picard, Luminary",trc,2026-11-13,catch-up,37,1574,,26.3,3010,54255,0,1
+2026-12-20,ensign-pavel-chekov,Ensign Pavel Chekov,trk,2026-11-13,catch-up,37,1477,,27.7,2991,54255,0,1
+2026-12-20,blossom-blessed-angel,Blossom-Blessed Angel // Seed Suture,fra,2026-10-02,catch-up,79,2300,,14.0,2989,54255,0,1
+2026-12-20,kang-suspicious-captain,"Kang, Suspicious Captain",trc,2026-11-13,catch-up,37,1426,,28.6,2987,54255,0,1
+2026-12-20,jake-sisko-war-correspondent,"Jake Sisko, War Correspondent",trk,2026-11-13,catch-up,37,1495,,27.3,2986,54255,0,1
+2026-12-20,qonos-quartermaster,Qo'noS Quartermaster,trc,2026-11-13,catch-up,37,1425,,28.4,2979,54255,0,1
+2026-12-20,captain-america-steve-rogers,"Captain America, Steve Rogers",msc,2026-06-26,catch-up,177,2904,,15.7,2979,54255,0,1
+2026-12-20,stone-giant-of-high-pass,Stone-Giant of High Pass,hob,2026-08-14,catch-up,128,2550,,11.7,2967,54255,0,1
+2026-12-20,jessica-jones-private-eye,"Jessica Jones, Private Eye",msh,2026-06-26,catch-up,177,2926,,7.0,2960,54255,0,1
+2026-12-20,romulan-bird-of-prey,Romulan Bird-of-Prey,trk,2026-11-13,catch-up,37,1619,,24.0,2931,54255,0,1
+2026-12-20,tethermages-advantage,Tethermage's Advantage,fra,2026-10-02,catch-up,79,1857,,21.7,2926,54255,0,1
+2026-12-20,super-speed,Super Speed,msh,2026-06-26,catch-up,177,2861,,13.6,2926,54255,0,1
+2026-12-20,the-caretaker,The Caretaker,trk,2026-11-13,catch-up,37,1486,,25.9,2899,54255,0,1
+2026-12-20,wrath-of-the-bloodmane,Wrath of the Bloodmane,fra,2026-10-02,catch-up,79,1840,,21.4,2895,54255,0,1
+2026-12-20,crossover-collaboration,Crossover Collaboration,msc,2026-06-26,catch-up,177,2827,,12.7,2888,54255,0,1
+2026-12-20,ronin-shadow-stalker,"Ronin, Shadow Stalker",msh,2026-06-26,catch-up,177,2827,,12.0,2885,54255,0,1
+2026-12-20,sauron-dino-devotee,"Sauron, Dino Devotee",msc,2026-06-26,catch-up,177,2827,,10.9,2879,54255,0,1
+2026-12-20,open-communications,Open Communications,trk,2026-11-13,catch-up,37,1422,,26.4,2866,54255,0,1
+2026-12-20,roxxon-brutes,Roxxon Brutes,msh,2026-06-26,catch-up,177,2797,,13.9,2863,54255,0,1
+2026-12-20,criminal-enterprise,Criminal Enterprise,msc,2026-06-26,catch-up,177,2798,,10.9,2850,54255,0,1
+2026-12-20,origin-of-iron-man,Origin of Iron Man,msc,2026-06-26,catch-up,177,2771,,10.9,2823,54255,0,1
+2026-12-20,surveillance-phantasm,Surveillance Phantasm,fra,2026-10-02,catch-up,79,2012,,16.4,2821,54255,0,1
+2026-12-20,project-deathlok-soldier,Project Deathlok Soldier,msh,2026-06-26,catch-up,177,2735,,16.0,2812,54255,0,1
+2026-12-20,love-on-the-battlefield,Love on the Battlefield,msc,2026-06-26,catch-up,177,2750,,12.1,2808,54255,0,1
+2026-12-20,ezri-dax-newly-joined,"Ezri Dax, Newly Joined",trc,2026-11-13,catch-up,37,1394,,25.9,2807,54255,0,1
+2026-12-20,dominion-infiltration,Dominion Infiltration,trk,2026-11-13,catch-up,37,1111,,31.0,2805,54255,0,1
+2026-12-20,agent-13-sharon-carter,"Agent 13, Sharon Carter",msh,2026-06-26,catch-up,177,2750,,11.1,2803,54255,0,1
+2026-12-20,tchaka-venerable-king,"T'Chaka, Venerable King",msc,2026-06-26,catch-up,177,2745,,11.1,2798,54255,0,1
+2026-12-20,gandalf-wandering-wizard,"Gandalf, Wandering Wizard",hob,2026-08-14,catch-up,128,2319,,13.4,2797,54255,0,1
+2026-12-20,batroc-the-leaper,Batroc the Leaper,msc,2026-06-26,catch-up,177,2740,,9.6,2786,54255,0,1
+2026-12-20,gollum-silent-slinker,"Gollum, Silent Slinker // Meager Meal",hob,2026-08-14,catch-up,128,2245,,15.1,2784,54255,0,1
+2026-12-20,rite-of-ascension,Rite of Ascension,trc,2026-11-13,catch-up,37,1366,,25.9,2779,54255,0,1
+2026-12-20,fulminous-forte,Fulminous Forte,fra,2026-10-02,catch-up,79,1911,,17.6,2776,54255,0,1
+2026-12-20,colleen-wing-street-samurai,"Colleen Wing, Street Samurai",msh,2026-06-26,catch-up,177,2730,,8.0,2768,54255,0,1
+2026-12-20,hexhaven-battalion,Hexhaven Battalion,fra,2026-10-02,catch-up,79,2025,,15.0,2763,54255,0,1
+2026-12-20,phlox-unorthodox-doctor,"Phlox, Unorthodox Doctor",trk,2026-11-13,catch-up,37,1380,,25.3,2762,54255,0,1
+2026-12-20,spatial-anomaly,Spatial Anomaly,trk,2026-11-13,catch-up,37,1371,,25.4,2761,54255,0,1
+2026-12-20,tal-shiar-analyst,Tal Shiar Analyst,trk,2026-11-13,catch-up,37,1104,,30.0,2743,54255,0,1
+2026-12-20,gundabad-opportunist,Gundabad Opportunist,hob,2026-08-14,catch-up,128,2283,,12.9,2741,54255,0,1
+2026-12-20,the-ruinous-wrecking-crew,The Ruinous Wrecking Crew,msh,2026-06-26,catch-up,177,2664,,14.6,2734,54255,0,1
+2026-12-20,swordsman-sharp-scoundrel,"Swordsman, Sharp Scoundrel",msh,2026-06-26,catch-up,177,2652,,12.9,2714,54255,0,1
+2026-12-20,tricorder,Tricorder,trk,2026-11-13,catch-up,37,1221,,27.1,2704,54255,0,1
+2026-12-20,q-stacking-the-deck,"Q, Stacking the Deck",trk,2026-11-13,catch-up,37,1321,,24.9,2679,54255,0,1
+2026-12-20,edgar-moonlit-sovereign,"Edgar, Moonlit Sovereign",fra,2026-10-02,catch-up,79,1788,,17.9,2667,54255,0,1
+2026-12-20,suurok-class-science-vessel,Suurok-Class Science Vessel,trk,2026-11-13,catch-up,37,1501,,21.3,2664,54255,0,1
+2026-12-20,scotty-miracle-worker,"Scotty, Miracle Worker",trk,2026-11-13,catch-up,37,1219,,26.4,2663,54255,0,1
+2026-12-20,bilbos-burglaring,Bilbo's Burglaring,hoc,2026-08-14,catch-up,128,2224,,12.1,2656,54255,0,1
+2026-12-20,apex-witchstalker,Apex Witchstalker,fra,2026-10-02,catch-up,79,1691,,19.6,2654,54255,0,1
+2026-12-20,hydra-infiltration,HYDRA Infiltration,msh,2026-06-26,catch-up,177,2585,,13.7,2651,54255,0,1
+2026-12-20,nivea-beloved-battlemage,"Nivea, Beloved Battlemage",mbc,2026-10-19,catch-up,62,1596,,20.0,2634,54255,0,1
+2026-12-20,enterprise-nx-01,Enterprise NX-01,trk,2026-11-13,catch-up,37,1417,,22.1,2627,54255,0,1
+2026-12-20,academic-ascent,Academic Ascent,fra,2026-10-02,catch-up,79,1901,,14.7,2625,54255,0,1
+2026-12-20,stick-fearless-mentor,"Stick, Fearless Mentor",msc,2026-06-26,catch-up,177,2565,,10.1,2614,54255,0,1
+2026-12-20,hour-of-defeat,Hour of Defeat,msh,2026-06-26,catch-up,177,2548,,12.7,2609,54255,0,1
+2026-12-20,karolina-dean-runaway,"Karolina Dean, Runaway",msc,2026-06-26,catch-up,177,2519,,13.6,2584,54255,0,1
+2026-12-20,maular-the-next-evolution,"Maular, the Next Evolution",mbc,2026-10-19,catch-up,62,1503,,20.6,2570,54255,0,1
+2026-12-20,super-villain-lockup,Super Villain Lockup,msh,2026-06-26,catch-up,177,2510,,11.1,2563,54255,0,1
+2026-12-20,panther-pounce,Panther Pounce,msh,2026-06-26,catch-up,177,2500,,12.6,2560,54255,0,1
+2026-12-20,troll-negotiations,Troll Negotiations,hob,2026-08-14,catch-up,128,2102,,12.6,2550,54255,0,1
+2026-12-20,uss-reliant-from-hells-heart,"U.S.S. Reliant, From Hell's Heart",trk,2026-11-13,catch-up,37,1250,,23.7,2546,54255,0,1
+2026-12-20,feroz-ulgrothas-warden,"Feroz, Ulgrotha's Warden",mbc,2026-10-19,catch-up,62,1788,,14.6,2544,54255,0,1
+2026-12-20,balefang-the-unslayable,Balefang the Unslayable,mbc,2026-10-19,catch-up,62,1443,,21.1,2540,54255,0,1
+2026-12-20,hallway-heckler,Hallway Heckler // Vicious Verse,fra,2026-10-02,catch-up,79,1927,,12.3,2532,54255,0,1
+2026-12-20,black-tom-cassidy,Black Tom Cassidy,msc,2026-06-26,catch-up,177,2478,,11.3,2532,54255,0,1
+2026-12-20,keeper-of-the-quiet-hour,Keeper of the Quiet Hour,fra,2026-10-02,catch-up,79,1868,,13.3,2522,54255,0,1
+2026-12-20,assembly-specialist,Assembly Specialist,trk,2026-11-13,catch-up,37,1303,,22.3,2521,54255,0,1
+2026-12-20,cruel-alliance,Cruel Alliance,msh,2026-06-26,catch-up,177,2470,,9.9,2517,54255,0,1
+2026-12-20,theres-coffee-in-that-nebula,There's Coffee in that Nebula,trk,2026-11-13,catch-up,37,1292,,22.3,2510,54255,0,1
+2026-12-20,falcon-joaquin-torres,"Falcon, Joaquin Torres",msc,2026-06-26,catch-up,177,2451,,10.4,2501,54255,0,1
+2026-12-20,black-bolt-inhuman-king,"Black Bolt, Inhuman King",msc,2026-06-26,catch-up,177,2440,,12.1,2498,54255,0,1
+2026-12-20,awaken-the-inferno,Awaken the Inferno,fra,2026-10-02,catch-up,79,1534,,19.6,2497,54255,0,1
+2026-12-20,ghost-spectral-saboteur,"Ghost, Spectral Saboteur",msh,2026-06-26,catch-up,177,2436,,12.0,2494,54255,0,1
+2026-12-20,jett-reno-problem-solver,"Jett Reno, Problem Solver",trk,2026-11-13,catch-up,37,1278,,22.1,2488,54255,0,1
+2026-12-20,grilka-widowed-warrior,"Grilka, Widowed Warrior",trc,2026-11-13,catch-up,37,1255,,22.4,2481,54255,0,1
+2026-12-20,yellowjacket-heartless-marauder,"Yellowjacket, Heartless Marauder",msh,2026-06-26,catch-up,177,2437,,7.4,2473,54255,0,1
+2026-12-20,sarcophagus-ship-of-the-dead,"Sarcophagus, Ship of the Dead",trk,2026-11-13,catch-up,37,1275,,21.9,2469,54255,0,1
+2026-12-20,test-of-identity,Test of Identity,trk,2026-11-13,catch-up,37,1142,,24.0,2454,54255,0,1
+2026-12-20,tricksters-stratagem,Trickster's Stratagem,msh,2026-06-26,catch-up,177,2394,,11.0,2447,54255,0,1
+2026-12-20,hero-in-training,Hero in Training,msc,2026-06-26,catch-up,177,2391,,11.0,2444,54255,0,1
+2026-12-20,sulu-space-swashbuckler,"Sulu, Space Swashbuckler",trk,2026-11-13,catch-up,37,1379,,19.4,2441,54255,0,1
+2026-12-20,silence-the-echo,Silence the Echo,fra,2026-10-02,catch-up,79,1582,,17.3,2433,54255,0,1
+2026-12-20,seven-of-nine,Seven of Nine,trk,2026-11-13,catch-up,37,1334,,20.0,2427,54255,0,1
+2026-12-20,kingpins-enforcers,Kingpin's Enforcers,msh,2026-06-26,catch-up,177,2375,,10.6,2426,54255,0,1
+2026-12-20,moopsy,Moopsy,trk,2026-11-13,catch-up,37,1073,,24.7,2424,54255,0,1
+2026-12-20,tal-shiar-operative,Tal Shiar Operative,trk,2026-11-13,catch-up,37,1170,,22.9,2419,54255,0,1
+2026-12-20,daredevils-billy-club,Daredevil's Billy Club,msc,2026-06-26,catch-up,177,2364,,9.1,2408,54255,0,1
+2026-12-20,gray-and-adira-forever-joined,"Gray and Adira, Forever Joined",trk,2026-11-13,catch-up,37,949,,26.6,2401,54255,0,1
+2026-12-20,dathon-his-heart-open,"Dathon, His Heart Open",trk,2026-11-13,catch-up,37,941,,26.6,2393,54255,0,1
+2026-12-20,hms-bounty-unlikely-timeship,"H.M.S. Bounty, Unlikely Timeship",trk,2026-11-13,catch-up,37,1344,,19.1,2390,54255,0,1
+2026-12-20,precise-redaction,Precise Redaction,fra,2026-10-02,catch-up,79,1538,,17.1,2382,54255,0,1
+2026-12-20,commander-spock,Commander Spock,trc,2026-11-13,catch-up,37,1147,,22.6,2380,54255,0,1
+2026-12-20,alex-wilder-runaway,"Alex Wilder, Runaway",msc,2026-06-26,catch-up,177,2319,,12.0,2377,54255,0,1
+2026-12-20,winter-team-player,"Winter, Team Player",fra,2026-10-02,catch-up,79,1644,,14.7,2368,54255,0,1
+2026-12-20,aim-scientists,A.I.M. Scientists,msh,2026-06-26,catch-up,177,2310,,9.1,2354,54255,0,1
+2026-12-20,the-sword-of-kahless,The Sword of Kahless,trc,2026-11-13,catch-up,37,1216,,20.7,2348,54255,0,1
+2026-12-20,black-panther-claws-of-bast,"Black Panther, Claws of Bast",msc,2026-06-26,catch-up,177,2299,,10.1,2348,54255,0,1
+2026-12-20,tell-me-what-you-see,Tell Me What You See,trk,2026-11-13,catch-up,37,1331,,18.6,2346,54255,0,1
+2026-12-20,war-machine-legacy-of-iron,"War Machine, Legacy of Iron",msh,2026-06-26,catch-up,177,2298,,9.6,2344,54255,0,1
+2026-12-20,borough-backup,Borough Backup,msh,2026-06-26,catch-up,177,2279,,8.7,2321,54255,0,1
+2026-12-20,wondrous-revival,Wondrous Revival,msc,2026-06-26,catch-up,177,2266,,11.4,2321,54255,0,1
+2026-12-20,unification,Unification,trc,2026-11-13,catch-up,37,1249,,19.6,2319,54255,0,1
+2026-12-20,violent-echoes,Violent Echoes,fra,2026-10-02,catch-up,79,1727,,12.0,2318,54255,0,1
+2026-12-20,x-23-deadly-weapon,"X-23, Deadly Weapon",msc,2026-06-26,catch-up,177,2269,,9.7,2316,54255,0,1
+2026-12-20,ninja-of-the-hand,Ninja of the Hand,msh,2026-06-26,catch-up,177,2249,,13.9,2315,54255,0,1
+2026-12-20,impossible-man,Impossible Man,msc,2026-06-26,catch-up,177,2254,,12.4,2314,54255,0,1
+2026-12-20,semester-foreseer,Semester Foreseer // Peer Review,fra,2026-10-02,catch-up,79,1758,,11.3,2313,54255,0,1
+2026-12-20,patient-instructor,Patient Instructor,hob,2026-08-14,catch-up,128,1996,,8.9,2311,54255,0,1
+2026-12-20,infinite-diversity,Infinite Diversity,trk,2026-11-13,catch-up,37,1069,,22.7,2310,54255,0,1
+2026-12-20,radioactive-man,Radioactive Man,msc,2026-06-26,catch-up,177,2260,,10.1,2309,54255,0,1
+2026-12-20,the-inner-light,The Inner Light,trk,2026-11-13,catch-up,37,966,,24.1,2285,54255,0,1
+2026-12-20,miss-highwater,Miss Highwater,mbc,2026-10-19,catch-up,62,1284,,19.3,2285,54255,0,1
+2026-12-20,inspired-tethermage,Inspired Tethermage,fra,2026-10-02,catch-up,79,1692,,12.0,2283,54255,0,1
+2026-12-20,moon-girl-and-devil-dinosaur,Moon Girl and Devil Dinosaur,msh,2026-06-26,catch-up,177,2244,,7.6,2280,54255,0,1
+2026-12-20,elektra-femme-fatale,"Elektra, Femme Fatale",msc,2026-06-26,catch-up,177,2245,,6.6,2277,54255,0,1
+2026-12-20,stray-from-history,Stray from History,trk,2026-11-13,catch-up,37,1034,,22.6,2267,54255,0,1
+2026-12-20,stinging-vitriol,Stinging Vitriol,fra,2026-10-02,catch-up,79,1514,,15.3,2266,54255,0,1
+2026-12-20,evils-thrall,Evil's Thrall,msh,2026-06-26,catch-up,177,2219,,9.9,2266,54255,0,1
+2026-12-20,desolation-prowler,Desolation Prowler,hob,2026-08-14,catch-up,128,1951,,8.7,2261,54255,0,1
+2026-12-20,dathon-and-picard-at-el-adrel,Dathon and Picard at El-Adrel,trk,2026-11-13,catch-up,37,1146,,20.3,2255,54255,0,1
+2026-12-20,iron-fist-living-weapon,"Iron Fist, Living Weapon",msh,2026-06-26,catch-up,177,2228,,5.7,2255,54255,0,1
+2026-12-20,graviton-fundamental-force,"Graviton, Fundamental Force",msc,2026-06-26,catch-up,177,2168,,16.0,2245,54255,0,1
+2026-12-20,gamma-grotesque,Gamma Grotesque,msc,2026-06-26,catch-up,177,2163,,10.1,2212,54255,0,1
+2026-12-20,tuvok-chief-tactical-officer,"Tuvok, Chief Tactical Officer",trc,2026-11-13,catch-up,37,1181,,18.9,2211,54255,0,1
+2026-12-20,clash-of-elements,Clash of Elements,fra,2026-10-02,catch-up,79,1358,,17.3,2209,54255,0,1
+2026-12-20,hydra-troopers,HYDRA Troopers,msh,2026-06-26,catch-up,177,2169,,7.6,2205,54255,0,1
+2026-12-20,warriors-blades,Warrior's Blades,fra,2026-10-02,catch-up,79,1438,,15.6,2204,54255,0,1
+2026-12-20,advancing-the-spirit,Advancing the Spirit,msc,2026-06-26,catch-up,177,2158,,9.6,2204,54255,0,1
+2026-12-20,blessed-ghoul,Blessed Ghoul,fra,2026-10-02,catch-up,79,1470,,14.9,2201,54255,0,1
+2026-12-20,ant-mans-army,Ant-Man's Army,msh,2026-06-26,catch-up,177,2137,,13.4,2201,54255,0,1
+2026-12-20,glory-to-the-empire,Glory to the Empire!,trc,2026-11-13,catch-up,37,1190,,18.4,2197,54255,0,1
+2026-12-20,nick-fury-spymaster,"Nick Fury, Spymaster",msc,2026-06-26,catch-up,177,2146,,9.9,2193,54255,0,1
+2026-12-20,mirror-universe-intrusion,Mirror Universe Intrusion,trk,2026-11-13,catch-up,37,896,,23.7,2192,54255,0,1
+2026-12-20,lake-town-mariners,Lake-town Mariners // Gone Fishing,hob,2026-08-14,catch-up,128,1848,,9.6,2189,54255,0,1
+2026-12-20,olinda-the-oblivious,Olinda the Oblivious,mbc,2026-10-19,catch-up,62,1249,,17.9,2175,54255,0,1
+2026-12-20,martok-hero-of-the-empire,"Martok, Hero of the Empire",trc,2026-11-13,catch-up,37,1120,,19.3,2174,54255,0,1
+2026-12-20,ekthi-contaminator-priest,"Ekthi, Contaminator Priest",mbc,2026-10-19,catch-up,62,1536,,12.3,2173,54255,0,1
+2026-12-20,the-wrath-of-khan,The Wrath of Khan,trk,2026-11-13,catch-up,37,1164,,18.4,2171,54255,0,1
+2026-12-20,vic-fontaine-one-night-only,"Vic Fontaine, One Night Only",trc,2026-11-13,catch-up,37,1146,,18.7,2169,54255,0,1
+2026-12-20,front-porch-sentries,Front Porch Sentries,hob,2026-08-14,catch-up,128,1812,,9.9,2163,54255,0,1
+2026-12-20,arzakon,Arzakon,mbc,2026-10-19,catch-up,62,1391,,14.9,2162,54255,0,1
+2026-12-20,budding-insurgent,Budding Insurgent,fra,2026-10-02,catch-up,79,1458,,14.3,2161,54255,0,1
+2026-12-20,the-promise-of-kahless,The Promise of Kahless,trc,2026-11-13,catch-up,37,1109,,19.1,2155,54255,0,1
+2026-12-20,iks-neghvar-imperial-flagship,"I.K.S. Negh'Var, Imperial Flagship",trc,2026-11-13,catch-up,37,1138,,18.6,2153,54255,0,1
+2026-12-20,giant-sized-flying-ant,Giant-Sized Flying Ant,msh,2026-06-26,catch-up,177,2085,,11.7,2141,54255,0,1
+2026-12-20,saurian-explorer,Saurian Explorer,trk,2026-11-13,catch-up,37,1135,,18.1,2126,54255,0,1
+2026-12-20,tolabow-loch-rascal,"Tolabow, Loch Rascal",mbc,2026-10-19,catch-up,62,1289,,16.1,2126,54255,0,1
+2026-12-20,kor-cause-of-vengeance,"Kor, Cause of Vengeance",trc,2026-11-13,catch-up,37,1066,,19.1,2112,54255,0,1
+2026-12-20,ultimate-nullification,Ultimate Nullification,msc,2026-06-26,catch-up,177,2053,,11.9,2110,54255,0,1
+2026-12-20,imperial-hullbreachers,Imperial Hullbreachers,trc,2026-11-13,catch-up,37,1091,,18.6,2106,54255,0,1
+2026-12-20,black-panther-vanguard,"Black Panther, Vanguard",msh,2026-06-26,catch-up,177,2073,,6.3,2103,54255,0,1
+2026-12-20,dooms-servo-guards,Doom's Servo-Guards,msc,2026-06-26,catch-up,177,2031,,15.0,2103,54255,0,1
+2026-12-20,guinan-ancient-advisor,"Guinan, Ancient Advisor",trc,2026-11-13,catch-up,37,1286,,14.9,2098,54255,0,1
+2026-12-20,luke-cage-power-man,"Luke Cage, Power Man",msh,2026-06-26,catch-up,177,2064,,6.1,2093,54255,0,1
+2026-12-20,black-widow-daring-operative,"Black Widow, Daring Operative",msc,2026-06-26,catch-up,177,2056,,7.7,2093,54255,0,1
+2026-12-20,chief-magistrate-of-mercadia,Chief Magistrate of Mercadia,mbc,2026-10-19,catch-up,62,1297,,15.3,2090,54255,0,1
+2026-12-20,colossal-collision,Colossal Collision,msc,2026-06-26,catch-up,177,2046,,9.1,2090,54255,0,1
+2026-12-20,rutherford-upgraded-ensign,"Rutherford, Upgraded Ensign",trk,2026-11-13,catch-up,37,1259,,14.6,2055,54255,0,1
+2026-12-20,sash-and-waistcoat-unmen,"Sash and Waistcoat, Unmen",mbc,2026-10-19,catch-up,62,1203,,16.3,2048,54255,0,1
+2026-12-20,sifa-grent,Sifa Grent,mbc,2026-10-19,catch-up,62,1193,,16.4,2045,54255,0,1
+2026-12-20,indelicate-healer,Indelicate Healer,trc,2026-11-13,catch-up,37,1075,,17.6,2035,54255,0,1
+2026-12-20,hulkling-burgeoning-bruiser,"Hulkling, Burgeoning Bruiser",msh,2026-06-26,catch-up,177,1990,,8.1,2029,54255,0,1
+2026-12-20,galvanizing-tenor,Galvanizing Tenor,trc,2026-11-13,catch-up,37,1060,,17.7,2028,54255,0,1
+2026-12-20,viper-cruel-conspirator,"Viper, Cruel Conspirator",msc,2026-06-26,catch-up,177,1968,,10.7,2019,54255,0,1
+2026-12-20,assault-drone,Assault Drone,trk,2026-11-13,catch-up,37,1111,,16.4,2009,54255,0,1
+2026-12-20,photon-lady-of-light,"Photon, Lady of Light",msc,2026-06-26,catch-up,177,1956,,10.7,2007,54255,0,1
+2026-12-20,tams-resistance,Tam's Resistance,fra,2026-10-02,catch-up,79,1451,,11.1,1999,54255,0,1
+2026-12-20,amok-time,Amok Time,trk,2026-11-13,catch-up,37,1050,,17.3,1995,54255,0,1
+2026-12-20,repulsor-bots,Repulsor Bots,msc,2026-06-26,catch-up,177,1958,,7.1,1992,54255,0,1
+2026-12-20,hulk-bruce-banner,"Hulk, Bruce Banner",msc,2026-06-26,catch-up,177,1950,,7.9,1988,54255,0,1
+2026-12-20,vinelasher-adept,Vinelasher Adept,fra,2026-10-02,catch-up,79,1126,,17.3,1977,54255,0,1
+2026-12-20,shield-helicarrier,S.H.I.E.L.D. Helicarrier,msh,2026-06-26,catch-up,177,1949,,5.7,1976,54255,0,1
+2026-12-20,zagorka-mother-of-sanctum,"Zagorka, Mother of Sanctum",mbc,2026-10-19,catch-up,62,1148,,15.9,1971,54255,0,1
+2026-12-20,captain-jonathan-archer,Captain Jonathan Archer,trk,2026-11-13,catch-up,37,1071,,16.4,1969,54255,0,1
+2026-12-20,whiplash-wordsmith,Whiplash Wordsmith // Vicious Verse,fra,2026-10-02,catch-up,79,1425,,11.0,1966,54255,0,1
+2026-12-20,cleveland-booker-empath,"Cleveland Booker, Empath",trk,2026-11-13,catch-up,37,962,,18.1,1953,54255,0,1
+2026-12-20,tam-the-possibility,"Tam, the Possibility",fra,2026-10-02,catch-up,79,1321,,12.7,1947,54255,0,1
+2026-12-20,arni-renowned-champion,"Arni, Renowned Champion",fra,2026-10-02,catch-up,79,1352,,11.9,1936,54255,0,1
+2026-12-20,melkotian-adjudicator,Melkotian Adjudicator,trk,2026-11-13,catch-up,37,928,,18.3,1927,54255,0,1
+2026-12-20,brawn-amadeus-cho,"Brawn, Amadeus Cho",msc,2026-06-26,catch-up,177,1886,,7.7,1923,54255,0,1
+2026-12-20,valentina-allegra-de-fontaine,Valentina Allegra de Fontaine,msc,2026-06-26,catch-up,177,1863,,9.3,1908,54255,0,1
+2026-12-20,fin-fang-foom,Fin Fang Foom,msh,2026-06-26,catch-up,177,1862,,8.4,1902,54255,0,1
+2026-12-20,thranduil-the-elvenking,"Thranduil, the Elvenking",hob,2026-08-14,catch-up,128,1544,,10.0,1900,54255,0,1
+2026-12-20,loot-the-anomaly,"Loot, the Anomaly",fra,2026-10-02,catch-up,79,1312,,11.9,1896,54255,0,1
+2026-12-20,bullseye-death-dealer,"Bullseye, Death Dealer",msh,2026-06-26,catch-up,177,1863,,6.3,1893,54255,0,1
+2026-12-20,justice-vance-astrovik,"Justice, Vance Astrovik",msh,2026-06-26,catch-up,177,1846,,6.0,1875,54255,0,1
+2026-12-20,khaaaaaaaaaaaannn,Khaaaaaaaaaaaannn!,trk,2026-11-13,catch-up,37,867,,18.4,1874,54255,0,1
+2026-12-20,bucky-barnes-eager-ally,"Bucky Barnes, Eager Ally",msc,2026-06-26,catch-up,177,1836,,7.4,1872,54255,0,1
+2026-12-20,graft-surgeon,Graft Surgeon,fra,2026-10-02,catch-up,79,1213,,13.1,1860,54255,0,1
+2026-12-20,madame-hydra-reanimated,"Madame Hydra, Reanimated",msc,2026-06-26,catch-up,177,1824,,7.3,1859,54255,0,1
+2026-12-20,tactical-officer,Tactical Officer,trk,2026-11-13,catch-up,37,1054,,14.7,1858,54255,0,1
+2026-12-20,perils-of-the-past,Perils of the Past,trk,2026-11-13,catch-up,37,979,,16.0,1853,54255,0,1
+2026-12-20,hellcat-undying-vigilante,"Hellcat, Undying Vigilante",msh,2026-06-26,catch-up,177,1804,,9.9,1851,54255,0,1
+2026-12-20,whiplash-vengeful-engineer,"Whiplash, Vengeful Engineer",msh,2026-06-26,catch-up,177,1811,,7.7,1848,54255,0,1
+2026-12-20,kes-evolving-telepath,"Kes, Evolving Telepath",trc,2026-11-13,catch-up,37,985,,15.7,1844,54255,0,1
+2026-12-20,loki-god-of-lies,"Loki, God of Lies",msc,2026-06-26,catch-up,177,1802,,8.7,1844,54255,0,1
+2026-12-20,rhino-terrible-trampler,"Rhino, Terrible Trampler",msc,2026-06-26,catch-up,177,1800,,8.4,1840,54255,0,1
+2026-12-20,dismissive-denial,Dismissive Denial,msc,2026-06-26,catch-up,177,1794,,9.1,1838,54255,0,1
+2026-12-20,voltaic-whip,Voltaic Whip,msc,2026-06-26,catch-up,177,1785,,10.6,1836,54255,0,1
+2026-12-20,frostbite-pyromental,Frostbite Pyromental,fra,2026-10-02,catch-up,79,1256,,11.6,1826,54255,0,1
+2026-12-20,refute-destiny,Refute Destiny,fra,2026-10-02,catch-up,79,1380,,9.0,1823,54255,0,1
+2026-12-20,dyfed-the-guiding-hand,"Dyfed, the Guiding Hand",mbc,2026-10-19,catch-up,62,1099,,13.9,1818,54255,0,1
+2026-12-20,salt-vampire,Salt Vampire,trk,2026-11-13,catch-up,37,763,,19.3,1817,54255,0,1
+2026-12-20,tribble-cluster,Tribble Cluster,trc,2026-11-13,catch-up,37,988,,15.1,1816,54255,0,1
+2026-12-20,giant-space-amoeba,Giant Space Amoeba,trc,2026-11-13,catch-up,37,848,,17.6,1808,54255,0,1
+2026-12-20,mirkwood-meditator,Mirkwood Meditator,hob,2026-08-14,catch-up,128,1579,,6.4,1808,54255,0,1
+2026-12-20,gowron-eager-for-battle,"Gowron, Eager for Battle",trk,2026-11-13,catch-up,37,879,,16.9,1800,54255,0,1
+2026-12-20,boomerang-blade-flinger,"Boomerang, Blade Flinger",msc,2026-06-26,catch-up,177,1744,,9.3,1789,54255,0,1
+2026-12-20,victor-mancha-runaway,"Victor Mancha, Runaway",msc,2026-06-26,catch-up,177,1752,,7.6,1788,54255,0,1
+2026-12-20,minotaur-roxxon-ceo,"Minotaur, Roxxon CEO",msc,2026-06-26,catch-up,177,1744,,6.9,1777,54255,0,1
+2026-12-20,emergency-medical-hologram,Emergency Medical Hologram,trk,2026-11-13,catch-up,37,980,,14.6,1776,54255,0,1
+2026-12-20,goliath-mass-manipulator,"Goliath, Mass Manipulator",msc,2026-06-26,catch-up,177,1725,,10.3,1774,54255,0,1
+2026-12-20,kree-sentinel,Kree Sentinel,msh,2026-06-26,catch-up,177,1739,,7.0,1773,54255,0,1
+2026-12-20,agents-of-shield,Agents of S.H.I.E.L.D.,msh,2026-06-26,catch-up,177,1739,,6.4,1770,54255,0,1
+2026-12-20,red-guardian-super-soldier,"Red Guardian, Super-Soldier",msh,2026-06-26,catch-up,177,1731,,7.9,1769,54255,0,1
+2026-12-20,long-lake-nuisance,Long Lake Nuisance,hob,2026-08-14,catch-up,128,1548,,6.1,1767,54255,0,1
+2026-12-20,lady-spider-maybelle-reilly,"Lady Spider, Maybelle Reilly",msc,2026-06-26,catch-up,177,1726,,8.1,1765,54255,0,1
+2026-12-20,atlantis-attacks,Atlantis Attacks,msh,2026-06-26,catch-up,177,1712,,8.0,1750,54255,0,1
+2026-12-20,iron-fist-hero-for-hire,"Iron Fist, Hero for Hire",msc,2026-06-26,catch-up,177,1723,,5.4,1749,54255,0,1
+2026-12-20,worf-still-not-merry,"Worf, Still Not Merry",trc,2026-11-13,catch-up,37,966,,14.3,1747,54255,0,1
+2026-12-20,vger-the-intruder,"V'Ger, the Intruder",trk,2026-11-13,catch-up,37,950,,14.6,1746,54255,0,1
+2026-12-20,killmonger-scourge-of-wakanda,"Killmonger, Scourge of Wakanda",msh,2026-06-26,catch-up,177,1695,,9.1,1739,54255,0,1
+2026-12-20,theoretical-necromancer,Theoretical Necromancer,fra,2026-10-02,catch-up,79,1088,,13.1,1735,54255,0,1
+2026-12-20,the-traveler,The Traveler,trk,2026-11-13,catch-up,37,874,,15.7,1733,54255,0,1
+2026-12-20,super-skrull,Super-Skrull,msh,2026-06-26,catch-up,177,1696,,7.7,1733,54255,0,1
+2026-12-20,flourishing-grapple,Flourishing Grapple,fra,2026-10-02,catch-up,79,1118,,12.4,1730,54255,0,1
+2026-12-20,chase-stein-runaway,"Chase Stein, Runaway",msc,2026-06-26,catch-up,177,1690,,8.1,1729,54255,0,1
+2026-12-20,mockingbird-ace-agent,"Mockingbird, Ace Agent",msh,2026-06-26,catch-up,177,1701,,5.4,1727,54255,0,1
+2026-12-20,kirk-man-of-action,"Kirk, Man of Action",trc,2026-11-13,catch-up,37,942,,14.3,1723,54255,0,1
+2026-12-20,picard-leading-by-example,"Picard, Leading by Example",trk,2026-11-13,catch-up,37,1003,,13.1,1721,54255,0,1
+2026-12-20,wakandan-royal-guard,Wakandan Royal Guard,msh,2026-06-26,catch-up,177,1677,,8.9,1719,54255,0,1
+2026-12-20,karn-gilded-guardian,"Karn, Gilded Guardian",fra,2026-10-02,catch-up,79,1155,,11.4,1718,54255,0,1
+2026-12-20,xindi-surveyors,Xindi Surveyors,trk,2026-11-13,catch-up,37,766,,17.3,1711,54255,0,1
+2026-12-20,widows-bite,Widow's Bite,msh,2026-06-26,catch-up,177,1673,,7.6,1709,54255,0,1
+2026-12-20,a-good-day-to-die,A Good Day to Die,trk,2026-11-13,catch-up,37,913,,14.4,1701,54255,0,1
+2026-12-20,gustha-ebbasdotter,Gustha Ebbasdotter,mbc,2026-10-19,catch-up,62,1028,,12.9,1695,54255,0,1
+2026-12-20,la-forge-thoughtful-as-ever,"La Forge, Thoughtful as Ever",trc,2026-11-13,catch-up,37,891,,14.6,1687,54255,0,1
+2026-12-20,infernal-rebirth,Infernal Rebirth,msc,2026-06-26,catch-up,177,1627,,12.1,1685,54255,0,1
+2026-12-20,villainous-syndication,Villainous Syndication,msc,2026-06-26,catch-up,177,1640,,9.1,1684,54255,0,1
+2026-12-20,beast-erudite-aerialist,"Beast, Erudite Aerialist",msh,2026-06-26,catch-up,177,1645,,7.9,1683,54255,0,1
+2026-12-20,negative-zone-portal,Negative Zone Portal,msc,2026-06-26,catch-up,177,1643,,8.1,1682,54255,0,1
+2026-12-20,velvetwing-butterflies,Velvetwing Butterflies // Gaze in Wonder,hob,2026-08-14,catch-up,128,1322,,9.7,1668,54255,0,1
+2026-12-20,sela-tal-shiar-paradox,"Sela, Tal Shiar Paradox",trk,2026-11-13,catch-up,37,714,,17.4,1666,54255,0,1
+2026-12-20,highly-illogical,Highly Illogical,trk,2026-11-13,catch-up,37,869,,14.3,1650,54255,0,1
+2026-12-20,curzon-dax-bound-by-blood,"Curzon Dax, Bound by Blood",trc,2026-11-13,catch-up,37,881,,14.0,1646,54255,0,1
+2026-12-20,ktinga-class-battle-cruiser,K't'inga-Class Battle Cruiser,trc,2026-11-13,catch-up,37,903,,13.6,1645,54255,0,1
+2026-12-20,quinjet-technician,Quinjet Technician,msc,2026-06-26,catch-up,177,1609,,7.3,1644,54255,0,1
+2026-12-20,wall-off,Wall Off,msc,2026-06-26,catch-up,177,1612,,6.4,1643,54255,0,1
+2026-12-20,dvana-tendi-optimistic-ensign,"D'Vana Tendi, Optimistic Ensign",trk,2026-11-13,catch-up,37,718,,16.7,1631,54255,0,1
+2026-12-20,vulcan-mind-meld,Vulcan Mind-Meld,trk,2026-11-13,catch-up,37,654,,17.9,1630,54255,0,1
+2026-12-20,belanna-torres-scrapper,"B'Elanna Torres, Scrapper",trc,2026-11-13,catch-up,37,893,,13.3,1619,54255,0,1
+2026-12-20,predictive-preparations,Predictive Preparations,fra,2026-10-02,catch-up,79,1071,,10.7,1598,54255,0,1
+2026-12-20,those-old-scientists,Those Old Scientists,trk,2026-11-13,catch-up,37,768,,15.1,1596,54255,0,1
+2026-12-20,white-tiger-ava-ayala,"White Tiger, Ava Ayala",msh,2026-06-26,catch-up,177,1565,,6.4,1596,54255,0,1
+2026-12-20,yargle-goliath-of-otaria,"Yargle, Goliath of Otaria",fra,2026-10-02,catch-up,79,1047,,11.1,1595,54255,0,1
+2026-12-20,smashing-spree,Smashing Spree,msc,2026-06-26,catch-up,177,1557,,7.4,1593,54255,0,1
+2026-12-20,kirk-commanding-officer,"Kirk, Commanding Officer",trk,2026-11-13,catch-up,37,799,,14.4,1587,54255,0,1
+2026-12-20,fateshaper-aspirant,Fateshaper Aspirant,fra,2026-10-02,catch-up,79,1061,,10.6,1581,54255,0,1
+2026-12-20,seluma-light-of-aysen,"Seluma, Light of Aysen",mbc,2026-10-19,catch-up,62,909,,12.9,1576,54255,0,1
+2026-12-20,terminal-criticism,Terminal Criticism,fra,2026-10-02,catch-up,79,1012,,11.4,1575,54255,0,1
+2026-12-20,amazing-spider-girl,Amazing Spider-Girl,msc,2026-06-26,catch-up,177,1532,,8.4,1572,54255,0,1
+2026-12-20,puppet-crafting,Puppet Crafting,fra,2026-10-02,catch-up,79,1100,,9.4,1564,54255,0,1
+2026-12-20,tenacious-drone,Tenacious Drone,trk,2026-11-13,catch-up,37,774,,14.4,1562,54255,0,1
+2026-12-20,origin-of-black-widow,Origin of Black Widow,msc,2026-06-26,catch-up,177,1528,,6.9,1561,54255,0,1
+2026-12-20,uneasy-partings,Uneasy Partings,hob,2026-08-14,catch-up,128,1321,,6.3,1545,54255,0,1
+2026-12-20,moon-boy-dino-rider,"Moon-Boy, Dino Rider",msc,2026-06-26,catch-up,177,1504,,8.0,1542,54255,0,1
+2026-12-20,tetsuko-umezawa-pursuer,"Tetsuko Umezawa, Pursuer",fra,2026-10-02,catch-up,79,1056,,9.9,1541,54255,0,1
+2026-12-20,big-bertha,Big Bertha,msc,2026-06-26,catch-up,177,1502,,7.9,1540,54255,0,1
+2026-12-20,gnarling-targ,Gnarling Targ,trc,2026-11-13,catch-up,37,819,,13.1,1537,54255,0,1
+2026-12-20,hire-a-crew,Hire a Crew,msh,2026-06-26,catch-up,177,1502,,6.7,1534,54255,0,1
+2026-12-20,experimental-armor,Experimental Armor,msc,2026-06-26,catch-up,177,1504,,6.1,1533,54255,0,1
+2026-12-20,thing-swing,Thing Swing,msc,2026-06-26,catch-up,177,1502,,5.3,1527,54255,0,1
+2026-12-20,essence-burn,Essence Burn,fra,2026-10-02,catch-up,79,1009,,10.4,1522,54255,0,1
+2026-12-20,general-chang-cold-warrior,"General Chang, Cold Warrior",trk,2026-11-13,catch-up,37,832,,12.6,1519,54255,0,1
+2026-12-20,worf-honor-bound-warrior,"Worf, Honor-Bound Warrior",trk,2026-11-13,catch-up,37,851,,12.1,1515,54255,0,1
+2026-12-20,cryogenic-stasis,Cryogenic Stasis,trc,2026-11-13,catch-up,37,789,,13.3,1515,54255,0,1
+2026-12-20,flatman,Flatman,msc,2026-06-26,catch-up,177,1490,,5.1,1515,54255,0,1
+2026-12-20,ferocious-colonist,Ferocious Colonist,trc,2026-11-13,catch-up,37,849,,12.1,1513,54255,0,1
+2026-12-20,twisted-fates,Twisted Fates,fra,2026-10-02,catch-up,79,986,,10.7,1513,54255,0,1
+2026-12-20,crimson-operative,Crimson Operative,msc,2026-06-26,catch-up,177,1484,,5.6,1511,54255,0,1
+2026-12-20,danitha-spear-of-agony,"Danitha, Spear of Agony",fra,2026-10-02,catch-up,79,966,,11.0,1507,54255,0,1
+2026-12-20,year-of-hell,Year of Hell,trk,2026-11-13,catch-up,37,841,,12.1,1505,54255,0,1
+2026-12-20,sins-of-the-father,Sins of the Father,trc,2026-11-13,catch-up,37,802,,12.9,1505,54255,0,1
+2026-12-20,desperate-futurescribe,Desperate Futurescribe,fra,2026-10-02,catch-up,79,1060,,8.9,1496,54255,0,1
+2026-12-20,alexander-ships-fool,"Alexander, Ship's Fool",trc,2026-11-13,catch-up,37,746,,13.7,1495,54255,0,1
+2026-12-20,cybernetic-specialist,Cybernetic Specialist,trk,2026-11-13,catch-up,37,867,,11.4,1492,54255,0,1
+2026-12-20,helicarrier-strike,Helicarrier Strike,msh,2026-06-26,catch-up,177,1462,,4.3,1483,54255,0,1
+2026-12-20,origin-of-the-hulk,Origin of the Hulk,msc,2026-06-26,catch-up,177,1452,,5.7,1479,54255,0,1
+2026-12-20,foggy-nelson-on-retainer,"Foggy Nelson, On Retainer",msc,2026-06-26,catch-up,177,1459,,4.1,1479,54255,0,1
+2026-12-20,constable-odo,Constable Odo,trk,2026-11-13,catch-up,37,840,,11.4,1465,54255,0,1
+2026-12-20,gumato,Gumato,trc,2026-11-13,catch-up,37,885,,10.4,1455,54255,0,1
+2026-12-20,theorix-metamage,Theorix Metamage // Omit Variables,fra,2026-10-02,catch-up,79,1099,,7.1,1451,54255,0,1
+2026-12-20,the-destruction-of-praxis,The Destruction of Praxis,trk,2026-11-13,catch-up,37,687,,13.9,1444,54255,0,1
+2026-12-20,she-hulk-jennifer-walters,"She-Hulk, Jennifer Walters",msc,2026-06-26,catch-up,177,1409,,6.6,1441,54255,0,1
+2026-12-20,hercules-prince-of-power,"Hercules, Prince of Power",msh,2026-06-26,catch-up,177,1410,,5.3,1435,54255,0,1
+2026-12-20,blastoneuron,Blastoneuron,trk,2026-11-13,catch-up,37,708,,13.3,1434,54255,0,1
+2026-12-20,agent-maria-hill,Agent Maria Hill,msh,2026-06-26,catch-up,177,1410,,3.4,1426,54255,0,1
+2026-12-20,living-lies-of-loki,Living Lies of Loki,msc,2026-06-26,catch-up,177,1389,,7.0,1423,54255,0,1
+2026-12-20,iron-suitcase,Iron Suitcase,msc,2026-06-26,catch-up,177,1394,,4.4,1415,54255,0,1
+2026-12-20,large-bear,Large Bear,hob,2026-08-14,catch-up,128,1220,,5.4,1413,54255,0,1
+2026-12-20,afterthought-sentry,Afterthought Sentry,fra,2026-10-02,catch-up,79,939,,9.6,1410,54255,0,1
+2026-12-20,kira-nerys-firebrand,"Kira Nerys, Firebrand",trk,2026-11-13,catch-up,37,703,,12.9,1406,54255,0,1
+2026-12-20,sifs-spearmaster,Sif's Spearmaster,msc,2026-06-26,catch-up,177,1364,,8.1,1403,54255,0,1
+2026-12-20,living-library,Living Library,fra,2026-10-02,catch-up,79,1022,,7.7,1402,54255,0,1
+2026-12-20,erica-ortegas-plucky-pilot,"Erica Ortegas, Plucky Pilot",trk,2026-11-13,catch-up,37,774,,11.4,1399,54255,0,1
+2026-12-20,kun-lun-warrior,K'un-Lun Warrior,msh,2026-06-26,catch-up,177,1363,,5.7,1390,54255,0,1
+2026-12-20,emergency-holographic-crew,Emergency Holographic Crew,trk,2026-11-13,catch-up,37,730,,11.9,1378,54255,0,1
+2026-12-20,charge-the-sanctum,Charge the Sanctum,fra,2026-10-02,catch-up,79,926,,9.1,1376,54255,0,1
+2026-12-20,rampart-hunter,Rampart Hunter,fra,2026-10-02,catch-up,79,840,,10.9,1374,54255,0,1
+2026-12-20,genesis-effect,Genesis Effect,trk,2026-11-13,catch-up,37,680,,12.6,1367,54255,0,1
+2026-12-20,blue-marvel-adam-brashear,"Blue Marvel, Adam Brashear",msc,2026-06-26,catch-up,177,1322,,9.0,1365,54255,0,1
+2026-12-20,first-contact,First Contact,trk,2026-11-13,catch-up,37,684,,12.4,1363,54255,0,1
+2026-12-20,proft-sinister-mastermind,"Proft, Sinister Mastermind",fra,2026-10-02,catch-up,79,1001,,7.3,1360,54255,0,1
+2026-12-20,the-duras-sisters,The Duras Sisters,trk,2026-11-13,catch-up,37,707,,11.9,1355,54255,0,1
+2026-12-20,automated-warfare-system,Automated Warfare System,trk,2026-11-13,catch-up,37,726,,11.3,1343,54255,0,1
+2026-12-20,federation-field-medic,Federation Field Medic,trk,2026-11-13,catch-up,37,783,,10.1,1337,54255,0,1
+2026-12-20,blood-sport-champion,Blood-Sport Champion,trc,2026-11-13,catch-up,37,736,,11.0,1337,54255,0,1
+2026-12-20,common-goal,Common Goal,trk,2026-11-13,catch-up,37,647,,12.6,1334,54255,0,1
+2026-12-20,colossus-steel-stalwart,"Colossus, Steel Stalwart",msc,2026-06-26,catch-up,177,1305,,6.0,1334,54255,0,1
+2026-12-20,winter-soldier-icy-assassin,"Winter Soldier, Icy Assassin",msh,2026-06-26,catch-up,177,1303,,6.3,1333,54255,0,1
+2026-12-20,hologram-janeway,Hologram Janeway,trk,2026-11-13,catch-up,37,762,,10.3,1324,54255,0,1
+2026-12-20,dragon-man-reformed-robot,"Dragon Man, Reformed Robot",msc,2026-06-26,catch-up,177,1281,,7.4,1317,54255,0,1
+2026-12-20,rogue-artificial-intelligence,Rogue Artificial Intelligence,trk,2026-11-13,catch-up,37,753,,10.3,1315,54255,0,1
+2026-12-20,null-summoner,Null Summoner,fra,2026-10-02,catch-up,79,823,,10.0,1315,54255,0,1
+2026-12-20,campus-crier,Campus Crier,fra,2026-10-02,catch-up,79,1055,,5.3,1315,54255,0,1
+2026-12-20,humpback-whales,Humpback Whales,trk,2026-11-13,catch-up,37,754,,10.1,1308,54255,0,1
+2026-12-20,teyo-diamondblade-mage,"Teyo, Diamondblade Mage",fra,2026-10-02,catch-up,79,963,,6.9,1301,54255,0,1
+2026-12-20,iconic-shield,Iconic Shield,msc,2026-06-26,catch-up,177,1277,,4.3,1298,54255,0,1
+2026-12-20,the-fantastic-four,The Fantastic Four,msc,2026-06-26,catch-up,177,1270,,5.0,1294,54255,0,1
+2026-12-20,atlantean-skirmisher,Atlantean Skirmisher,msc,2026-06-26,catch-up,177,1266,,5.4,1292,54255,0,1
+2026-12-20,pah-wraith,Pah-Wraith,trk,2026-11-13,catch-up,37,611,,12.4,1290,54255,0,1
+2026-12-20,brave-brawler,Brave Brawler,msh,2026-06-26,catch-up,177,1269,,4.3,1290,54255,0,1
+2026-12-20,tiger-shark-abyssal-hunter,"Tiger Shark, Abyssal Hunter",msc,2026-06-26,catch-up,177,1266,,4.6,1288,54255,0,1
+2026-12-20,bob-reluctant-hydra-agent,"Bob, Reluctant HYDRA Agent",msc,2026-06-26,catch-up,177,1261,,5.3,1286,54255,0,1
+2026-12-20,commander-raffi-musiker,Commander Raffi Musiker,trk,2026-11-13,catch-up,37,637,,11.9,1285,54255,0,1
+2026-12-20,tpring-never-parted,"T'Pring, Never Parted",trc,2026-11-13,catch-up,37,731,,10.1,1285,54255,0,1
+2026-12-20,hawkeye-bowslinger,"Hawkeye, Bowslinger",msc,2026-06-26,catch-up,177,1259,,5.1,1284,54255,0,1
+2026-12-20,cetacean-ops,Cetacean Ops,trk,2026-11-13,catch-up,37,658,,11.4,1283,54255,0,1
+2026-12-20,unliving-legionnaire,Unliving Legionnaire,msh,2026-06-26,catch-up,177,1245,,7.7,1282,54255,0,1
+2026-12-20,gert-and-old-lace-runaways,"Gert and Old Lace, Runaways",msc,2026-06-26,catch-up,177,1251,,6.3,1281,54255,0,1
+2026-12-20,falcon-winged-wonder,"Falcon, Winged Wonder",msh,2026-06-26,catch-up,177,1249,,6.3,1279,54255,0,1
+2026-12-20,she-hulk-attorney-at-law,"She-Hulk, Attorney-at-Law",msc,2026-06-26,catch-up,177,1240,,7.6,1276,54255,0,1
+2026-12-20,accelerated-evolution,Accelerated Evolution,msc,2026-06-26,catch-up,177,1246,,6.3,1276,54255,0,1
+2026-12-20,sadistic-slash,Sadistic Slash,msc,2026-06-26,catch-up,177,1245,,4.9,1268,54255,0,1
+2026-12-20,pick-up-the-pace,Pick Up the Pace,msc,2026-06-26,catch-up,177,1234,,6.7,1266,54255,0,1
+2026-12-20,right-of-vengeance,Right of Vengeance,trc,2026-11-13,catch-up,37,734,,9.7,1265,54255,0,1
+2026-12-20,repulsor-rays,Repulsor Rays,msc,2026-06-26,catch-up,177,1243,,4.4,1264,54255,0,1
+2026-12-20,general-thunderbolt-ross,General Thunderbolt Ross,msc,2026-06-26,catch-up,177,1239,,5.0,1263,54255,0,1
+2026-12-20,jean-luc-mon-capitaine,"Jean-Luc, Mon Capitaine",trc,2026-11-13,catch-up,37,730,,9.7,1261,54255,0,1
+2026-12-20,worlds-within-worlds,Worlds Within Worlds,msh,2026-06-26,catch-up,177,1239,,4.4,1260,54255,0,1
+2026-12-20,mjolnirs-might,Mjölnir's Might,msc,2026-06-26,catch-up,177,1227,,5.9,1255,54255,0,1
+2026-12-20,klaw-sonic-subjugator,"Klaw, Sonic Subjugator",msh,2026-06-26,catch-up,177,1212,,8.0,1250,54255,0,1
+2026-12-20,pattern-buffer-preservation,Pattern Buffer Preservation,trk,2026-11-13,catch-up,37,546,,12.7,1241,54255,0,1
+2026-12-20,venser-visionary-traveler,"Venser, Visionary Traveler",mbc,2026-10-19,catch-up,62,715,,10.1,1241,54255,0,1
+2026-12-20,eagles-rescue,Eagle's Rescue,hob,2026-08-14,catch-up,128,1015,,6.3,1239,54255,0,1
+2026-12-20,flora-colossus,Flora Colossus,msc,2026-06-26,catch-up,177,1191,,8.6,1232,54255,0,1
+2026-12-20,the-doctor-emh,"The Doctor, EMH",trk,2026-11-13,catch-up,37,716,,9.4,1231,54255,0,1
+2026-12-20,void-extrapolator,Void Extrapolator // Omit Variables,fra,2026-10-02,catch-up,79,1005,,4.6,1230,54255,0,1
+2026-12-20,infinity-formula,Infinity Formula,msc,2026-06-26,catch-up,177,1207,,4.7,1230,54255,0,1
+2026-12-20,shield-deployment-drone,S.H.I.E.L.D. Deployment Drone,msh,2026-06-26,catch-up,177,1205,,4.4,1226,54255,0,1
+2026-12-20,type-2-phaser,Type-2 Phaser,trk,2026-11-13,catch-up,37,636,,10.7,1222,54255,0,1
+2026-12-20,eject-the-warp-core,Eject the Warp Core,trk,2026-11-13,catch-up,37,611,,11.1,1220,54255,0,1
+2026-12-20,greensleeves,Greensleeves,mbc,2026-10-19,catch-up,62,708,,9.9,1219,54255,0,1
+2026-12-20,operations-officer,Operations Officer,trc,2026-11-13,catch-up,37,859,,6.4,1210,54255,0,1
+2026-12-20,grakk-the-pacifist,Grakk the Pacifist,mbc,2026-10-19,catch-up,62,744,,8.9,1204,54255,0,1
+2026-12-20,autumn-willow-harmony,"Autumn Willow, Harmony",mbc,2026-10-19,catch-up,62,736,,8.9,1196,54255,0,1
+2026-12-20,wrecking-gecko,Wrecking Gecko,fra,2026-10-02,catch-up,79,858,,6.9,1196,54255,0,1
+2026-12-20,marooned,Marooned,trk,2026-11-13,catch-up,37,546,,11.9,1194,54255,0,1
+2026-12-20,lake-town-toymaker,Lake-town Toymaker,hob,2026-08-14,catch-up,128,1038,,4.3,1191,54255,0,1
+2026-12-20,bestial-incursion,Bestial Incursion,fra,2026-10-02,catch-up,79,777,,8.1,1178,54255,0,1
+2026-12-20,fantastic-bounce,Fantastic Bounce,msc,2026-06-26,catch-up,177,1145,,5.4,1171,54255,0,1
+2026-12-20,chancellor-gorkon,Chancellor Gorkon,trc,2026-11-13,catch-up,37,611,,10.0,1157,54255,0,1
+2026-12-20,doctor-jane-foster,Doctor Jane Foster,msc,2026-06-26,catch-up,177,1122,,6.0,1151,54255,0,1
+2026-12-20,the-measure-of-a-man,The Measure of a Man,trk,2026-11-13,catch-up,37,565,,10.4,1135,54255,0,1
+2026-12-20,de-evolve,De-evolve,trk,2026-11-13,catch-up,37,507,,11.4,1132,54255,0,1
+2026-12-20,minion-missile,Minion Missile,msc,2026-06-26,catch-up,177,1101,,6.4,1132,54255,0,1
+2026-12-20,in-the-pale-moonlight,In the Pale Moonlight,trk,2026-11-13,catch-up,37,569,,10.3,1131,54255,0,1
+2026-12-20,neelix-moral-support,"Neelix, Moral Support",trk,2026-11-13,catch-up,37,466,,12.1,1130,54255,0,1
+2026-12-20,volcanic-villain,Volcanic Villain,msh,2026-06-26,catch-up,177,1107,,4.6,1129,54255,0,1
+2026-12-20,thanos-the-mad-titan,"Thanos, the Mad Titan",msh,2026-06-26,catch-up,177,1090,,7.6,1126,54255,0,1
+2026-12-20,miles-obrien-transporter-ops,"Miles O'Brien, Transporter Ops",trk,2026-11-13,catch-up,37,703,,7.7,1125,54255,0,1
+2026-12-20,istvan-butcher-of-eln,"Istvan, Butcher of Eln",mbc,2026-10-19,catch-up,62,678,,8.6,1123,54255,0,1
+2026-12-20,feral-ferocity,Feral Ferocity,msc,2026-06-26,catch-up,177,1098,,5.1,1123,54255,0,1
+2026-12-20,mister-immortal,Mister Immortal,msc,2026-06-26,catch-up,177,1087,,5.9,1115,54255,0,1
+2026-12-20,battle-scarred-survivalist,Battle-Scarred Survivalist,trk,2026-11-13,catch-up,37,621,,9.0,1113,54255,0,1
+2026-12-20,captains-defense,Captain's Defense,msc,2026-06-26,catch-up,177,1084,,4.3,1105,54255,0,1
+2026-12-20,voracious-brood,Voracious Brood,msc,2026-06-26,catch-up,177,1079,,5.1,1104,54255,0,1
+2026-12-20,plasma-cascade,Plasma Cascade,trk,2026-11-13,catch-up,37,547,,10.0,1093,54255,0,1
+2026-12-20,crowd-of-true-believers,Crowd of True Believers,msh,2026-06-26,catch-up,177,1072,,2.9,1086,54255,0,1
+2026-12-20,gwyndala-the-progeny,"Gwyndala, the Progeny",trk,2026-11-13,catch-up,37,526,,10.1,1080,54255,0,1
+2026-12-20,reptil-dinomorpher,"Reptil, Dinomorpher",msh,2026-06-26,catch-up,177,1050,,4.0,1069,54255,0,1
+2026-12-20,the-falcon-sam-wilson,"The Falcon, Sam Wilson",msc,2026-06-26,catch-up,177,1035,,4.3,1056,54255,0,1
+2026-12-20,truck-toss,Truck Toss,msh,2026-06-26,catch-up,177,1031,,4.9,1054,54255,0,1
+2026-12-20,relentless-drednok,Relentless Drednok,trk,2026-11-13,catch-up,37,518,,9.7,1049,54255,0,1
+2026-12-20,hes-dead-jim,"He's Dead, Jim",trk,2026-11-13,catch-up,37,548,,9.1,1048,54255,0,1
+2026-12-20,zarda-the-power-princess,"Zarda, the Power Princess",msc,2026-06-26,catch-up,177,1025,,4.0,1044,54255,0,1
+2026-12-20,wakandan-tusker,Wakandan Tusker,msc,2026-06-26,catch-up,177,1008,,7.0,1042,54255,0,1
+2026-12-20,namora-the-sea-queen,"Namora, the Sea Queen",msc,2026-06-26,catch-up,177,1022,,4.1,1042,54255,0,1
+2026-12-20,ultimate-alliance,Ultimate Alliance,msc,2026-06-26,catch-up,177,1030,,2.4,1042,54255,0,1
+2026-12-20,storm-shaker-of-skies,"Storm, Shaker of Skies",msc,2026-06-26,catch-up,177,1023,,3.7,1041,54255,0,1
+2026-12-20,cold-blooded-crew,Cold-Blooded Crew,trk,2026-11-13,catch-up,37,591,,8.1,1036,54255,0,1
+2026-12-20,origin-of-captain-america,Origin of Captain America,msc,2026-06-26,catch-up,177,1011,,4.1,1031,54255,0,1
+2026-12-20,tchalla-the-black-panther,"T'Challa, the Black Panther",msc,2026-06-26,catch-up,177,1007,,4.1,1027,54255,0,1
+2026-12-20,recursive-recruitment,Recursive Recruitment,fra,2026-10-02,catch-up,79,736,,5.7,1017,54255,0,1
+2026-12-20,quantum-reduction,Quantum Reduction,msc,2026-06-26,catch-up,177,988,,3.3,1004,54255,0,1
+2026-12-20,strategic-intervention,Strategic Intervention,msc,2026-06-26,catch-up,177,981,,4.3,1002,54255,0,1
+2026-12-20,timeline-inquiry,Timeline Inquiry,msc,2026-06-26,catch-up,177,975,,5.4,1001,54255,0,1
+2026-12-20,the-city-on-the-edge-of-forever,The City on the Edge of Forever,trk,2026-11-13,catch-up,37,529,,8.6,997,54255,0,1
+2026-12-20,the-immortal-weapons,The Immortal Weapons,msc,2026-06-26,catch-up,177,976,,3.6,993,54255,0,1
+2026-12-20,species-8472,Species 8472,trk,2026-11-13,catch-up,37,459,,9.6,982,54255,0,1
+2026-12-20,boarding-action,Boarding Action,trk,2026-11-13,catch-up,37,488,,9.0,980,54255,0,1
+2026-12-20,jack-of-hearts-volatile-hero,"Jack of Hearts, Volatile Hero",msc,2026-06-26,catch-up,177,952,,4.3,973,54255,0,1
+2026-12-20,machine-man-model-x-51,"Machine Man, Model X-51",msc,2026-06-26,catch-up,177,952,,3.4,968,54255,0,1
+2026-12-20,elda-conjurer-of-spectacle,"Elda, Conjurer of Spectacle",mbc,2026-10-19,catch-up,62,558,,7.9,966,54255,0,1
+2026-12-20,agent-of-atlas,Agent of Atlas,msh,2026-06-26,catch-up,177,947,,3.3,963,54255,0,1
+2026-12-20,stunning-shot,Stunning Shot,msc,2026-06-26,catch-up,177,940,,4.4,961,54255,0,1
+2026-12-20,saru-unthreatened,"Saru, Unthreatened",trk,2026-11-13,catch-up,37,447,,9.3,954,54255,0,1
+2026-12-20,shuttle-crew,Shuttle Crew,trc,2026-11-13,catch-up,37,620,,6.0,948,54255,0,1
+2026-12-20,darwin-adaptive-mutant,"Darwin, Adaptive Mutant",msc,2026-06-26,catch-up,177,928,,3.9,947,54255,0,1
+2026-12-20,lyna-veil-of-vengeance,"Lyna, Veil of Vengeance",mbc,2026-10-19,catch-up,62,477,,9.0,944,54255,0,1
+2026-12-20,ghost-of-illyria,Ghost of Illyria,trk,2026-11-13,catch-up,37,396,,10.0,942,54255,0,1
+2026-12-20,culber-and-stamets-star-crossed,"Culber and Stamets, Star-Crossed",trk,2026-11-13,catch-up,37,512,,7.9,941,54255,0,1
+2026-12-20,tasha-yar-out-of-time,"Tasha Yar, Out of Time",trk,2026-11-13,catch-up,37,501,,8.0,938,54255,0,1
+2026-12-20,the-unluckiest-planeswalker,The Unluckiest Planeswalker,mbc,2026-10-19,catch-up,62,655,,5.4,937,54255,0,1
+2026-12-20,iceman-and-firestar,Iceman and Firestar,msc,2026-06-26,catch-up,177,912,,5.1,937,54255,0,1
+2026-12-20,collectors-case,Collector's Case,msc,2026-06-26,catch-up,177,912,,5.0,936,54255,0,1
+2026-12-20,furious-strength,Furious Strength,msc,2026-06-26,catch-up,177,911,,4.1,931,54255,0,1
+2026-12-20,pure-energy,Pure Energy,trk,2026-11-13,catch-up,37,442,,8.9,926,54255,0,1
+2026-12-20,blur-of-heroism,Blur of Heroism,msc,2026-06-26,catch-up,177,915,,2.3,926,54255,0,1
+2026-12-20,molly-hayes-runaway,"Molly Hayes, Runaway",msc,2026-06-26,catch-up,177,908,,3.0,922,54255,0,1
+2026-12-20,shuri-vibranium-technologist,"Shuri, Vibranium Technologist",msc,2026-06-26,catch-up,177,897,,4.7,920,54255,0,1
+2026-12-20,pharaoh-rama-tut,Pharaoh Rama-Tut,msc,2026-06-26,catch-up,177,901,,3.0,915,54255,0,1
+2026-12-20,fixer-techno-terror,"Fixer, Techno Terror",msc,2026-06-26,catch-up,177,889,,5.0,913,54255,0,1
+2026-12-20,eardrum-rattler,Eardrum Rattler,fra,2026-10-02,catch-up,79,580,,6.7,910,54255,0,1
+2026-12-20,storied-veteran,Storied Veteran,trk,2026-11-13,catch-up,37,494,,7.6,908,54255,0,1
+2026-12-20,wakandan-drone-flock,Wakandan Drone Flock,msh,2026-06-26,catch-up,177,882,,3.7,900,54255,0,1
+2026-12-20,gabriel-lorca-mirror-menace,"Gabriel Lorca, Mirror Menace",trk,2026-11-13,catch-up,37,452,,8.1,897,54255,0,1
+2026-12-20,heartstring-puller,Heartstring Puller,fra,2026-10-02,catch-up,79,621,,5.4,888,54255,0,1
+2026-12-20,doctor-spectrum,Doctor Spectrum,msc,2026-06-26,catch-up,177,874,,2.9,888,54255,0,1
+2026-12-20,spock-always-your-friend,"Spock, Always Your Friend",trk,2026-11-13,catch-up,37,428,,8.3,881,54255,0,1
+2026-12-20,fugitive-listener,Fugitive Listener,trk,2026-11-13,catch-up,37,333,,10.0,879,54255,0,1
+2026-12-20,lore-positronic-provocateur,"Lore, Positronic Provocateur",trk,2026-11-13,catch-up,37,440,,8.0,877,54255,0,1
+2026-12-20,mach-1-swooping-scoundrel,"MACH-1, Swooping Scoundrel",msc,2026-06-26,catch-up,177,860,,3.6,877,54255,0,1
+2026-12-20,benjamin-sisko-besieged,"Benjamin Sisko, Besieged",trc,2026-11-13,catch-up,37,607,,4.9,872,54255,0,1
+2026-12-20,shatterwing-pegasus,Shatterwing Pegasus,fra,2026-10-02,catch-up,79,578,,5.7,859,54255,0,1
+2026-12-20,worf-defiant-commander,"Worf, Defiant Commander",trc,2026-11-13,catch-up,37,490,,6.7,857,54255,0,1
+2026-12-20,dot-7-repair-squad,DOT-7 Repair Squad,trk,2026-11-13,catch-up,37,472,,6.9,847,54255,0,1
+2026-12-20,extrapolate-the-impossible,Extrapolate the Impossible,fra,2026-10-02,catch-up,79,595,,5.0,841,54255,0,1
+2026-12-20,cloistered-telepath,Cloistered Telepath,trk,2026-11-13,catch-up,37,417,,7.7,839,54255,0,1
+2026-12-20,beckett-mariner-impetuous-ensign,"Beckett Mariner, Impetuous Ensign",trk,2026-11-13,catch-up,37,523,,5.6,827,54255,0,1
+2026-12-20,vexing-drone,Vexing Drone,trk,2026-11-13,catch-up,37,467,,6.6,826,54255,0,1
+2026-12-20,picard-steadfast-captain,"Picard, Steadfast Captain",trc,2026-11-13,catch-up,37,573,,4.6,823,54255,0,1
+2026-12-20,rick-jones-destined-sidekick,"Rick Jones, Destined Sidekick",msh,2026-06-26,catch-up,177,790,,5.3,815,54255,0,1
+2026-12-20,concentrated-fire,Concentrated Fire,msc,2026-06-26,catch-up,177,798,,3.6,815,54255,0,1
+2026-12-20,una-chin-riley-number-one,"Una Chin-Riley, Number One",trk,2026-11-13,catch-up,37,434,,6.7,801,54255,0,1
+2026-12-20,marvel-boy-noh-varr,"Marvel Boy, Noh-Varr",msc,2026-06-26,catch-up,177,769,,4.0,788,54255,0,1
+2026-12-20,usagent-john-walker,"U.S.Agent, John Walker",msh,2026-06-26,catch-up,177,772,,2.9,786,54255,0,1
+2026-12-20,molten-lavamancer,Molten Lavamancer,msc,2026-06-26,catch-up,177,770,,3.1,785,54255,0,1
+2026-12-20,maco-strike-team,MACO Strike Team,trk,2026-11-13,catch-up,37,337,,8.1,782,54255,0,1
+2026-12-20,ant-man-reformed-rogue,"Ant-Man, Reformed Rogue",msc,2026-06-26,catch-up,177,763,,3.6,780,54255,0,1
+2026-12-20,speedball-new-warrior,"Speedball, New Warrior",msh,2026-06-26,catch-up,177,765,,2.0,775,54255,0,1
+2026-12-20,energize,Energize,trk,2026-11-13,catch-up,37,396,,6.9,771,54255,0,1
+2026-12-20,sureshot-sower,Sureshot Sower,fra,2026-10-02,catch-up,79,528,,4.9,767,54255,0,1
+2026-12-20,glava-five-advents-mage,"Glava, Five-Advents Mage",mbc,2026-10-19,catch-up,62,490,,5.3,764,54255,0,1
+2026-12-20,fall-to-earth,Fall to Earth,msc,2026-06-26,catch-up,177,748,,3.0,762,54255,0,1
+2026-12-20,bold-biochemist,Bold Biochemist,msh,2026-06-26,catch-up,177,748,,2.3,759,54255,0,1
+2026-12-20,holo-engineer,Holo-Engineer,trk,2026-11-13,catch-up,37,382,,6.9,757,54255,0,1
+2026-12-20,planetary-bombardment,Planetary Bombardment,trk,2026-11-13,catch-up,37,337,,7.6,751,54255,0,1
+2026-12-20,marvelous-melee,Marvelous Melee,msc,2026-06-26,catch-up,177,726,,5.3,751,54255,0,1
+2026-12-20,scotty-chief-engineer,"Scotty, Chief Engineer",trc,2026-11-13,catch-up,37,367,,7.0,750,54255,0,1
+2026-12-20,flitwing-lyev-detective,"Flitwing, Lyev Detective",mbc,2026-10-19,catch-up,62,454,,5.7,750,54255,0,1
+2026-12-20,starfleet-security,Starfleet Security,trk,2026-11-13,catch-up,37,359,,7.1,749,54255,0,1
+2026-12-20,kree-commandos,Kree Commandos,msh,2026-06-26,catch-up,177,735,,2.9,749,54255,0,1
+2026-12-20,temporal-conqueror,Temporal Conqueror,trk,2026-11-13,catch-up,37,378,,6.7,745,54255,0,1
+2026-12-20,hologram-stalker,Hologram Stalker,trk,2026-11-13,catch-up,37,382,,6.6,741,54255,0,1
+2026-12-20,gallia-tragic-host,"Gallia, Tragic Host",fra,2026-10-02,catch-up,79,495,,5.0,741,54255,0,1
+2026-12-20,uugguu-the-omniplasm,"Uugguu, the Omniplasm",mbc,2026-10-19,catch-up,62,350,,7.4,735,54255,0,1
+2026-12-20,undulating-witness,Undulating Witness,fra,2026-10-02,catch-up,79,508,,4.6,733,54255,0,1
+2026-12-20,victor-timely-wily-tycoon,"Victor Timely, Wily Tycoon",msc,2026-06-26,catch-up,177,717,,3.4,733,54255,0,1
+2026-12-20,spider-man-hometown-hero,"Spider-Man, Hometown Hero",msc,2026-06-26,catch-up,177,709,,4.1,729,54255,0,1
+2026-12-20,cloak-and-phaser,Cloak and Phaser,trk,2026-11-13,catch-up,37,357,,6.7,724,54255,0,1
+2026-12-20,cryotheory-adept,Cryotheory Adept,fra,2026-10-02,catch-up,79,484,,4.9,723,54255,0,1
+2026-12-20,worf-chief-tactical-officer,"Worf, Chief Tactical Officer",trc,2026-11-13,catch-up,37,525,,3.6,720,54255,0,1
+2026-12-20,davvol-evincar-of-rath,"Davvol, Evincar of Rath",mbc,2026-10-19,catch-up,62,414,,5.9,718,54255,0,1
+2026-12-20,sarek-federation-ambassador,"Sarek, Federation Ambassador",trk,2026-11-13,catch-up,37,350,,6.7,717,54255,0,1
+2026-12-20,munitions-enthusiast,Munitions Enthusiast,trk,2026-11-13,catch-up,37,434,,5.1,715,54255,0,1
+2026-12-20,free-borg-revolutionaries,Free Borg Revolutionaries,trk,2026-11-13,catch-up,37,444,,4.9,709,54255,0,1
+2026-12-20,inspired-fire,Inspired Fire,msc,2026-06-26,catch-up,177,684,,3.6,701,54255,0,1
+2026-12-20,beast-mode,Beast Mode,msc,2026-06-26,catch-up,177,686,,1.9,695,54255,0,1
+2026-12-20,horta,Horta,trk,2026-11-13,catch-up,37,361,,6.0,689,54255,0,1
+2026-12-20,saavik-stoic-student,"Saavik, Stoic Student",trk,2026-11-13,catch-up,37,413,,5.0,686,54255,0,1
+2026-12-20,chief-of-the-wilds,Chief of the Wilds,hoc,2026-08-14,catch-up,128,589,,2.6,681,54255,0,1
+2026-12-20,power-boost,Power Boost,msc,2026-06-26,catch-up,177,663,,3.7,681,54255,0,1
+2026-12-20,wolfsbane-highland-hero,"Wolfsbane, Highland Hero",msc,2026-06-26,catch-up,177,665,,2.1,675,54255,0,1
+2026-12-20,matoc-lavamancer,"Matoc, Lavamancer",mbc,2026-10-19,catch-up,62,362,,6.0,673,54255,0,1
+2026-12-20,all-good-things,All Good Things...,trk,2026-11-13,catch-up,37,380,,5.1,661,54255,0,1
+2026-12-20,gandalf-party-guest,"Gandalf, Party Guest",hoc,2026-08-14,catch-up,128,558,,2.9,660,54255,0,1
+2026-12-20,itazura-lingering-wick,"Itazura, Lingering Wick",mbc,2026-10-19,catch-up,62,400,,5.0,659,54255,0,1
+2026-12-20,donald-blake-guise-of-thor,"Donald Blake, Guise of Thor",msc,2026-06-26,catch-up,177,636,,3.3,652,54255,0,1
+2026-12-20,titanium-man,Titanium Man,msc,2026-06-26,catch-up,177,632,,3.7,650,54255,0,1
+2026-12-20,raft-security-officer,Raft Security Officer,msh,2026-06-26,catch-up,177,644,,1.1,649,54255,0,1
+2026-12-20,bionic-blow,Bionic Blow,msc,2026-06-26,catch-up,177,637,,2.6,649,54255,0,1
+2026-12-20,chadich-investigator,Cha'DIch Investigator,trk,2026-11-13,catch-up,37,457,,3.4,644,54255,0,1
+2026-12-20,winter-soldier-bucky-barnes,"Winter Soldier, Bucky Barnes",msc,2026-06-26,catch-up,177,621,,4.1,641,54255,0,1
+2026-12-20,valkyrior-skyrider,Valkyrior Skyrider,msc,2026-06-26,catch-up,177,620,,3.7,638,54255,0,1
+2026-12-20,wakandan-shield-guard,Wakandan Shield Guard,msc,2026-06-26,catch-up,177,620,,3.6,637,54255,0,1
+2026-12-20,ms-marvel-elastic-ally,"Ms. Marvel, Elastic Ally",msc,2026-06-26,catch-up,177,623,,2.7,636,54255,0,1
+2026-12-20,sky-cycle,Sky Cycle,msc,2026-06-26,catch-up,177,624,,2.3,635,54255,0,1
+2026-12-20,the-wasp-janet-van-dyne,"The Wasp, Janet Van Dyne",msc,2026-06-26,catch-up,177,614,,2.9,628,54255,0,1
+2026-12-20,war-machine-james-rhodes,"War Machine, James Rhodes",msc,2026-06-26,catch-up,177,611,,2.9,625,54255,0,1
+2026-12-20,spock-logical-choice,"Spock, Logical Choice",trc,2026-11-13,catch-up,37,419,,3.7,622,54255,0,1
+2026-12-20,starfleet-crew,Starfleet Crew,trc,2026-11-13,catch-up,37,430,,3.3,610,54255,0,1
+2026-12-20,chekov-and-mccoy,Chekov and McCoy,trc,2026-11-13,catch-up,37,319,,5.1,600,54255,0,1
+2026-12-20,grim-repriser,Grim Repriser,fra,2026-10-02,catch-up,79,417,,3.7,600,54255,0,1
+2026-12-20,titania-rugged-rumbler,"Titania, Rugged Rumbler",msh,2026-06-26,catch-up,177,587,,1.6,595,54255,0,1
+2026-12-20,tether-technician,Tether Technician,fra,2026-10-02,catch-up,79,396,,4.0,593,54255,0,1
+2026-12-20,batleth,Bat'leth,trk,2026-11-13,catch-up,37,360,,4.1,586,54255,0,1
+2026-12-20,kai-winn-faithless-leader,"Kai Winn, Faithless Leader",trk,2026-11-13,catch-up,37,317,,4.9,582,54255,0,1
+2026-12-20,nick-fury-agent-of-shield,"Nick Fury, Agent of S.H.I.E.L.D.",msh,2026-06-26,catch-up,177,571,,2.3,582,54255,0,1
+2026-12-20,shuttle-ace,Shuttle Ace,trk,2026-11-13,catch-up,37,291,,5.3,580,54255,0,1
+2026-12-20,grandmother-goby,Grandmother Goby,mbc,2026-10-19,catch-up,62,333,,4.7,578,54255,0,1
+2026-12-20,hydra-disintegrator,HYDRA Disintegrator,msc,2026-06-26,catch-up,177,562,,2.6,574,54255,0,1
+2026-12-20,scarlet-witch-wanda-maximoff,"Scarlet Witch, Wanda Maximoff",msc,2026-06-26,catch-up,177,549,,3.7,567,54255,0,1
+2026-12-20,the-madcap-jester,The Madcap Jester,mbc,2026-10-19,catch-up,62,314,,4.9,566,54255,0,1
+2026-12-20,khan-despot-by-design,"Khan, Despot by Design",trk,2026-11-13,catch-up,37,299,,4.9,564,54255,0,1
+2026-12-20,hoshi-sato-exolinguist,"Hoshi Sato, Exolinguist",trk,2026-11-13,catch-up,37,330,,4.3,564,54255,0,1
+2026-12-20,whirlwind-killer-cyclone,"Whirlwind, Killer Cyclone",msc,2026-06-26,catch-up,177,544,,2.3,555,54255,0,1
+2026-12-20,captain-americas-motorcycle,Captain America's Motorcycle,msc,2026-06-26,catch-up,177,541,,2.3,552,54255,0,1
+2026-12-20,spock-voice-of-reason,"Spock, Voice of Reason",trc,2026-11-13,catch-up,37,288,,4.6,538,54255,0,1
+2026-12-20,soldier-on,Soldier On,msc,2026-06-26,catch-up,177,525,,1.0,530,54255,0,1
+2026-12-20,evasive-maneuvers,Evasive Maneuvers,trc,2026-11-13,catch-up,37,432,,1.7,526,54255,0,1
+2026-12-20,virtuous-variant,Virtuous Variant,msc,2026-06-26,catch-up,177,517,,1.9,526,54255,0,1
+2026-12-20,aim-bot,A.I.M. Bot,msc,2026-06-26,catch-up,177,506,,2.3,517,54255,0,1
+2026-12-20,homer-the-hermit,"Homer, the Hermit",mbc,2026-10-19,catch-up,62,311,,3.9,511,54255,0,1
+2026-12-20,nephilim-epochal,Nephilim Epochal,mbc,2026-10-19,catch-up,62,278,,4.4,508,54255,0,1
+2026-12-20,flying-drone,Flying Drone,msc,2026-06-26,catch-up,177,503,,1.0,508,54255,0,1
+2026-12-20,captains-tutelage,Captain's Tutelage,trk,2026-11-13,catch-up,37,232,,5.0,505,54255,0,1
+2026-12-20,doorman,Doorman,msc,2026-06-26,catch-up,177,492,,1.9,501,54255,0,1
+2026-12-20,wasp-shrinking-savior,"Wasp, Shrinking Savior",msc,2026-06-26,catch-up,177,489,,1.9,498,54255,0,1
+2026-12-20,la-forge-perceptive-engineer,"La Forge, Perceptive Engineer",trc,2026-11-13,catch-up,37,345,,2.7,493,54255,0,1
+2026-12-20,mockingbird-bobbi-morse,"Mockingbird, Bobbi Morse",msc,2026-06-26,catch-up,177,482,,2.3,493,54255,0,1
+2026-12-20,tsagan-raider-warlord,"Tsagan, Raider Warlord",mbc,2026-10-19,catch-up,62,257,,4.4,487,54255,0,1
+2026-12-20,laan-noonien-singh-security,"La'An Noonien-Singh, Security",trk,2026-11-13,catch-up,37,226,,4.7,484,54255,0,1
+2026-12-20,happy-hogan-dauntless-driver,"Happy Hogan, Dauntless Driver",msc,2026-06-26,catch-up,177,473,,2.0,483,54255,0,1
+2026-12-20,big-wheel,Big Wheel,msc,2026-06-26,catch-up,177,463,,1.7,471,54255,0,1
+2026-12-20,contract-hero,Contract Hero,msc,2026-06-26,catch-up,177,454,,2.1,464,54255,0,1
+2026-12-20,the-muckslinger-gang,The Muckslinger Gang,mbc,2026-10-19,catch-up,62,298,,3.1,461,54255,0,1
+2026-12-20,suus-mahna-practitioner,Suus Mahna Practitioner,trk,2026-11-13,catch-up,37,241,,4.0,460,54255,0,1
+2026-12-20,will-riker-assuming-command,"Will Riker, Assuming Command",trc,2026-11-13,catch-up,37,353,,1.9,454,54255,0,1
+2026-12-20,red-alert,Red Alert!,trk,2026-11-13,catch-up,37,224,,4.1,450,54255,0,1
+2026-12-20,grizzlegom-hurloon-hero,"Grizzlegom, Hurloon Hero",mbc,2026-10-19,catch-up,62,295,,2.9,443,54255,0,1
+2026-12-20,uhura-xenolinguist,"Uhura, Xenolinguist",trc,2026-11-13,catch-up,37,267,,3.1,439,54255,0,1
+2026-12-20,hyperions-atomic-vision,Hyperion's Atomic Vision,msc,2026-06-26,catch-up,177,425,,1.6,433,54255,0,1
+2026-12-20,valko-indorian,Valko Indorian,mbc,2026-10-19,catch-up,62,278,,2.9,426,54255,0,1
+2026-12-20,nighthawk-dark-defender,"Nighthawk, Dark Defender",msc,2026-06-26,catch-up,177,413,,1.4,420,54255,0,1
+2026-12-20,heroic-teamwork,Heroic Teamwork,msc,2026-06-26,catch-up,177,415,,1.1,420,54255,0,1
+2026-12-20,ant-man-scott-lang,"Ant-Man, Scott Lang",msc,2026-06-26,catch-up,177,411,,1.7,419,54255,0,1
+2026-12-20,badgey-malicious-glitch,"Badgey, Malicious Glitch",trc,2026-11-13,catch-up,37,234,,3.3,414,54255,0,1
+2026-12-20,quicksilver-pietro-maximoff,"Quicksilver, Pietro Maximoff",msc,2026-06-26,catch-up,177,402,,2.4,414,54255,0,1
+2026-12-20,secure-detention,Secure Detention,msc,2026-06-26,catch-up,177,402,,1.7,410,54255,0,1
+2026-12-20,dominion-assault-force,Dominion Assault Force,trk,2026-11-13,catch-up,37,225,,3.3,405,54255,0,1
+2026-12-20,cantankerous-captain,Cantankerous Captain,trk,2026-11-13,catch-up,37,238,,3.0,402,54255,0,1
+2026-12-20,photosynthetic-physician,Photosynthetic Physician,trk,2026-11-13,catch-up,37,213,,3.4,400,54255,0,1
+2026-12-20,hawkeyes-shot,Hawkeye's Shot,msc,2026-06-26,catch-up,177,394,,0.7,397,54255,0,1
+2026-12-20,ant-mans-air-force,Ant-Man's Air Force,msc,2026-06-26,catch-up,177,384,,0.4,386,54255,0,1
+2026-12-20,intrepid-ace,Intrepid Ace,msc,2026-06-26,catch-up,177,376,,1.7,384,54255,0,1
+2026-12-20,transporter-malfunction,Transporter Malfunction,trk,2026-11-13,catch-up,37,230,,2.7,378,54255,0,1
+2026-12-20,mind-meanderer,Mind Meanderer,fra,2026-10-02,catch-up,79,241,,2.7,375,54255,0,1
+2026-12-20,planetary-patrol,Planetary Patrol,trk,2026-11-13,catch-up,37,224,,2.7,372,54255,0,1
+2026-12-20,guidance-failure,Guidance Failure,trk,2026-11-13,catch-up,37,189,,3.3,369,54255,0,1
+2026-12-20,atlas-sizable-stooge,"Atlas, Sizable Stooge",msc,2026-06-26,catch-up,177,360,,1.4,367,54255,0,1
+2026-12-20,living-lightning-charged-up,"Living Lightning, Charged Up",msc,2026-06-26,catch-up,177,356,,2.0,366,54255,0,1
+2026-12-20,sylvia-tilly-joy-of-discovery,"Sylvia Tilly, Joy of Discovery",trk,2026-11-13,catch-up,37,201,,3.0,365,54255,0,1
+2026-12-20,daniels-temporal-agent,"Daniels, Temporal Agent",trk,2026-11-13,catch-up,37,157,,3.7,360,54255,0,1
+2026-12-20,skilled-battlecarver,Skilled Battlecarver,fra,2026-10-02,catch-up,79,253,,2.1,358,54255,0,1
+2026-12-20,black-widow-natasha-romanoff,"Black Widow, Natasha Romanoff",msc,2026-06-26,catch-up,177,344,,2.3,355,54255,0,1
+2026-12-20,happy-hogan-bodyguard,"Happy Hogan, Bodyguard",msc,2026-06-26,catch-up,177,342,,0.7,345,54255,0,1
+2026-12-20,extremis-elite,Extremis Elite,msc,2026-06-26,catch-up,177,340,,0.7,343,54255,0,1
+2026-12-20,the-howling-commandos,The Howling Commandos,msc,2026-06-26,catch-up,177,325,,2.1,335,54255,0,1
+2026-12-20,vault-guardsman,Vault Guardsman,msc,2026-06-26,catch-up,177,323,,1.4,330,54255,0,1
+2026-12-20,the-fabulous-frog-man,The Fabulous Frog-Man,msc,2026-06-26,catch-up,177,318,,2.3,329,54255,0,1
+2026-12-20,dahar-master,Dahar Master,trk,2026-11-13,catch-up,37,227,,1.9,328,54255,0,1
+2026-12-20,targ-wrangler,Targ Wrangler,trk,2026-11-13,catch-up,37,210,,2.1,327,54255,0,1
+2026-12-20,sickbay-orderly,Sickbay Orderly,trc,2026-11-13,catch-up,37,214,,2.0,323,54255,0,1
+2026-12-20,shipwreck-patrol,Shipwreck Patrol,msc,2026-06-26,catch-up,177,316,,1.4,323,54255,0,1
+2026-12-20,astute-terraformer,Astute Terraformer,trk,2026-11-13,catch-up,37,179,,2.6,320,54255,0,1
+2026-12-20,zero-incorporeal-sensate,"Zero, Incorporeal Sensate",trk,2026-11-13,catch-up,37,142,,3.1,314,54255,0,1
+2026-12-20,klingon-strike-force,Klingon Strike Force,trc,2026-11-13,catch-up,37,242,,1.3,312,54255,0,1
+2026-12-20,patriot-young-avenger,"Patriot, Young Avenger",msc,2026-06-26,catch-up,177,302,,0.9,306,54255,0,1
+2026-12-20,interstellar-effigy,Interstellar Effigy,trk,2026-11-13,catch-up,37,171,,2.4,304,54255,0,1
+2026-12-20,void-helix,Void Helix,msc,2026-06-26,catch-up,177,298,,1.1,303,54255,0,1
+2026-12-20,captain-benjamin-sisko,Captain Benjamin Sisko,trk,2026-11-13,catch-up,37,83,,4.0,302,54255,0,1
+2026-12-20,kruge-genesis-seeker,"Kruge, Genesis Seeker",trc,2026-11-13,catch-up,37,232,,1.3,302,54255,0,1
+2026-12-20,count-nefaria,Count Nefaria,msc,2026-06-26,catch-up,177,286,,2.4,298,54255,0,1
+2026-12-20,hawkeye-clint-barton,"Hawkeye, Clint Barton",msc,2026-06-26,catch-up,177,281,,1.3,287,54255,0,1
+2026-12-20,imperial-cosmographer,Imperial Cosmographer,msc,2026-06-26,catch-up,177,278,,1.1,283,54255,0,1
+2026-12-20,shiar-soldier,Shi'ar Soldier,msc,2026-06-26,catch-up,177,280,,0.4,282,54255,0,1
+2026-12-20,mandroid-squadron,Mandroid Squadron,msc,2026-06-26,catch-up,177,270,,1.3,276,54255,0,1
+2026-12-20,kirk-enterprising-captain,"Kirk, Enterprising Captain",trc,2026-11-13,catch-up,37,244,,0.6,275,54255,0,1
+2026-12-20,joven-and-chandler,Joven and Chandler,mbc,2026-10-19,catch-up,62,149,,2.4,275,54255,0,1
+2026-12-20,tva-bureaucrat,TVA Bureaucrat,msc,2026-06-26,catch-up,177,263,,0.7,266,54255,0,1
+2026-12-20,sahir-visitor-in-darkness,"Sahir, Visitor in Darkness",mbc,2026-10-19,catch-up,62,150,,2.1,261,54255,0,1
+2026-12-20,virtual-assistant,Virtual Assistant,msc,2026-06-26,catch-up,177,249,,1.0,254,54255,0,1
+2026-12-20,white-tiger-amulet-keeper,"White Tiger, Amulet Keeper",msc,2026-06-26,catch-up,177,241,,1.3,247,54255,0,1
+2026-12-20,defense-force-aggressor,Defense Force Aggressor,trc,2026-11-13,catch-up,37,153,,1.6,239,54255,0,1
+2026-12-20,stature-young-avenger,"Stature, Young Avenger",msc,2026-06-26,catch-up,177,227,,0.7,230,54255,0,1
+2026-12-20,armed-assailant,Armed Assailant,msc,2026-06-26,catch-up,177,218,,1.9,227,54255,0,1
+2026-12-20,tresserhorns-lord-returned,"Tresserhorn's Lord, Returned",mbc,2026-10-19,catch-up,62,136,,1.7,225,54255,0,1
+2026-12-20,gintak-charge,Gin'tak Charge,trc,2026-11-13,catch-up,37,99,,2.0,208,54255,0,1
+2026-12-20,the-whizzer-classic-speedster,"The Whizzer, Classic Speedster",msc,2026-06-26,catch-up,177,194,,0.6,197,54255,0,1
+2026-12-20,glamorous-grapplers,Glamorous Grapplers,msc,2026-06-26,catch-up,177,194,,0.7,197,54255,0,1
+2026-12-20,adversary-by-algorithm,Adversary by Algorithm,trk,2026-11-13,catch-up,37,106,,1.6,192,54255,0,1
+2026-12-20,ceti-eel,Ceti Eel,trc,2026-11-13,catch-up,37,122,,1.3,192,54255,0,1
+2026-12-20,q-your-illustrious-host,"Q, Your Illustrious Host",trc,2026-11-13,catch-up,37,61,,2.3,186,54255,0,1
+2026-12-20,silicate-surveyor,Silicate Surveyor,trk,2026-11-13,catch-up,37,96,,1.6,182,54255,0,1
+2026-12-20,pelia-immortal-innovator,"Pelia, Immortal Innovator",trc,2026-11-13,catch-up,37,96,,1.4,174,54255,0,1
+2026-12-20,ashayas-enduring-bond,Ashaya's Enduring Bond,mbc,2026-10-19,catch-up,62,137,,0.7,174,54255,0,1
+2026-12-20,tpol-vulcan-representative,"T'Pol, Vulcan Representative",trc,2026-11-13,catch-up,37,100,,1.3,170,54255,0,1
+2026-12-20,codie-ravenous-codex,"Codie, Ravenous Codex",fra,2026-10-02,catch-up,79,110,,1.0,159,54255,0,1
+2026-12-20,massimo-the-magician,"Massimo, the Magician",mbc,2026-10-19,catch-up,62,118,,0.7,155,54255,0,1
+2026-12-20,warriors-of-wakanda,Warriors of Wakanda,msc,2026-06-26,catch-up,177,146,,1.0,151,54255,0,1
+2026-12-20,disruptor-pistol,Disruptor Pistol,trc,2026-11-13,catch-up,37,131,,0.1,139,54255,0,1
+2026-12-20,starfleet-spanner-jockey,Starfleet Spanner Jockey,trk,2026-11-13,catch-up,37,79,,1.0,134,54255,0,1
+2026-12-20,direct-hit,Direct Hit,trc,2026-11-13,catch-up,37,103,,0.6,134,54255,0,1
+2026-12-20,mekleth-berserker,Mek'leth Berserker,trc,2026-11-13,catch-up,37,101,,0.6,132,54255,0,1
+2026-12-20,trelane-squire-of-gothos,"Trelane, Squire of Gothos",trc,2026-11-13,catch-up,37,67,,1.1,129,54255,0,1
+2026-12-20,pet-sehlat,Pet Sehlat,trk,2026-11-13,catch-up,37,77,,0.7,116,54255,0,1
+2026-12-20,olag-and-miau-new-friends,"Olag and Miau, New Friends",mbc,2026-10-19,catch-up,62,71,,0.7,108,54255,0,1
+2026-12-20,talarian-hook-spider,Talarian Hook Spider,trc,2026-11-13,catch-up,37,65,,0.7,104,54255,0,1
+2026-12-20,ravenous-cosmozoan,Ravenous Cosmozoan,trk,2026-11-13,catch-up,37,71,,0.4,94,54255,0,1
+2026-12-20,jandor-fortuned-traveler,"Jandor, Fortuned Traveler",mbc,2026-10-19,catch-up,62,71,,0.4,93,54255,0,1
+2026-12-20,warship-flight-crew,Warship Flight Crew,trc,2026-11-13,catch-up,37,84,,0.1,92,54255,0,1
+2026-12-20,head-of-security,Head of Security,trc,2026-11-13,catch-up,37,65,,0.3,81,54255,0,1
+2026-12-20,andromedan-automatons,Andromedan Automatons,trk,2026-11-13,catch-up,37,48,,0.3,64,54255,0,1
+2026-12-20,tenacious-tosk,Tenacious Tosk,trc,2026-11-13,catch-up,37,65,,-0.1,57,54255,0,1
+2026-12-20,exocomp,Exocomp,trc,2026-11-13,catch-up,37,37,,0.3,53,54255,0,1
+2026-12-20,gorn-captain,Gorn Captain,trc,2026-11-13,catch-up,37,20,,0.4,43,54255,0,1
+2026-12-20,kolinahr-priest,Kolinahr Priest,trc,2026-11-13,catch-up,37,22,,0.3,38,54255,0,1
+2026-12-20,whtz-the-bibliophile,"Whtz, the Bibliophile",mbc,2026-10-19,catch-up,62,15,,0.1,22,54255,0,1
