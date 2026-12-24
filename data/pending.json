@@ -20,6 +20,15 @@
 "decision": "2027-01-04"
 },
 {
+"oracle_id": "dfd5939e-a71a-4e16-9b93-752162be4ccd",
+"slug": "seam-rip",
+"name": "Seam Rip",
+"set": "pwcs",
+"release": "2027-01-01",
+"status": "spoiled",
+"decision": "2027-01-22"
+},
+{
 "oracle_id": "3424cd7f-4fe8-4ab5-8e24-fb2eb2478d1b",
 "slug": "abyssal-lotus",
 "name": "Abyssal Lotus",
